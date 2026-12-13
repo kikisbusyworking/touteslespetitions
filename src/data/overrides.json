@@ -1,0 +1,15 @@
+{
+  "bloom:measure-33m": { "scope": "Europe" },
+  "bloom:loi-urgence-climatique": { "scope": "France" },
+  "bloom:ingerence-americaine-europe": { "scope": "Europe" },
+  "bloom:quotas-peche-francaise": { "scope": "France" },
+  "bloom:danger-omnibus": { "scope": "Europe" },
+  "bloom:non-proliferation": { "scope": "International" },
+  "bloom:fossilfuelsubsidies": { "scope": "Europe" },
+  "bloom:mercure": { "scope": "France" },
+  "bloom:letter-vonderleyen": { "scope": "Europe" },
+  "bloom:protection-houat": { "scope": "France" },
+  "bloom:region-bretagne": { "scope": "France" },
+  "bloom:carrefour": { "scope": "France" },
+  "bloom:ocean-total-destruction": { "scope": "International" }
+}

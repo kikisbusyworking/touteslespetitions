@@ -1,0 +1,15 @@
+---
+import Base from "../layouts/Base.astro";
+const mail = import.meta.env.PUBLIC_CONTACT_EMAIL || "contact@touteslespetitions.fr";
+---
+<Base title="Ajouter ou retirer une source" description="Vous publiez des pétitions ? Faites-les apparaître ici, ou demandez leur retrait.">
+  <article class="prose">
+    <h1>Ajouter ou retirer une source</h1>
+    <p>Ce site liste des pétitions publiées ailleurs (associations, plateformes, institutions) et renvoie vers la page d’origine : c’est là que l’on signe, et que les données des signataires restent.</p>
+    <h2>Vous publiez des pétitions ?</h2>
+    <p>Écrivez-nous l’adresse de votre page de pétitions. Si vous avez un flux (RSS ou Atom), c’est le plus simple. Nous affichons le titre, un court résumé, la date, le nombre de signatures et un lien vers votre page.</p>
+    <h2>Vous voulez être retiré ?</h2>
+    <p>Dites-le-nous, nous retirons vos pétitions rapidement.</p>
+    <p>Contact : <a href={`mailto:${mail}`}>{mail}</a></p>
+  </article>
+</Base>

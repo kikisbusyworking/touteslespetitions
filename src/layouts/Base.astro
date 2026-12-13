@@ -1,0 +1,48 @@
+---
+const { title, description = "Toutes les pétitions au même endroit, sans pub : recherche, filtres et tri.", } = Astro.props;
+const siteName = import.meta.env.PUBLIC_SITE_NAME || "Toutes les pétitions";
+const indexable = import.meta.env.PUBLIC_INDEXABLE === "true";
+const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les pétitions au même endroit`;
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%231f5f4a%27/%3E%3Cpath d=%27M9 17l5 5 9-12%27 stroke=%27white%27 stroke-width=%273.5%27 fill=%27none%27/%3E%3C/svg%3E" />
+    {!indexable && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content="fr_FR" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">{siteName}</a>
+      <nav><a href="/proposer-une-source/">Ajouter une source</a></nav>
+    </header>
+    <main><slot /></main>
+    <footer class="foot">
+      <p>Les pétitions restent hébergées chez leurs auteurs : ce site liste et renvoie vers l’original, sans publicité ni collecte de signatures.</p>
+      <p><a href="/proposer-une-source/">Ajouter ou retirer une source</a> · <a href="/mentions-legales/">Mentions légales</a></p>
+    </footer>
+    <style is:global>
+      :root { --bg:#f7f4ee; --card:#fff; --ink:#1d1d1b; --muted:#6b675f; --line:#e4dfd3; --accent:#1f5f4a; --accent-ink:#fff; }
+      * { box-sizing: border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+      a { color:var(--accent); }
+      main { max-width:760px; margin:0 auto; padding:0 16px 48px; }
+      .top { max-width:760px; margin:0 auto; padding:16px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+      .brand { font-weight:800; font-size:1.25rem; color:var(--ink); text-decoration:none; letter-spacing:-.01em; }
+      .top nav a { font-size:.9rem; }
+      .foot { max-width:760px; margin:0 auto; padding:24px 16px 40px; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); }
+      h1 { font-size:1.75rem; line-height:1.2; margin:8px 0 8px; letter-spacing:-.02em; }
+      .lead { color:var(--muted); margin:0 0 20px; }
+      .prose h2 { margin-top:28px; font-size:1.15rem; }
+      .prose p, .prose li { max-width:65ch; }
+      .todo { background:#fff3cd; border:1px solid #f0d98a; padding:2px 6px; border-radius:4px; }
+    </style>
+  </body>
+</html>

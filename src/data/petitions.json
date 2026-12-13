@@ -1,0 +1,169 @@
+{
+  "generatedAt": "2026-12-13T19:30:43.000Z",
+  "status": {
+    "bloom": {
+      "ok": true,
+      "count": 16,
+      "at": "2026-12-13T19:30:42.988Z"
+    }
+  },
+  "petitions": [
+    {
+      "id": "bloom:measure-33m",
+      "org": "bloom",
+      "title": "Stoppons les 1 % des géants de la pêche qui détruisent 99 % des pêcheurs !",
+      "url": "https://petitions.bloomassociation.org/fr/measure-33m",
+      "date": "2026-11-02",
+      "summary": "Seulement 1% des navires de l’UE capturent 55 % des poissons. Exigeons l’adoption de la Mesure 33 et le démantèlement des navires de plus de 33 mètres",
+      "signatures": 660,
+      "scope": "Europe"
+    },
+    {
+      "id": "bloom:loi-urgence-climatique",
+      "org": "bloom",
+      "title": "Exigeons une loi d’urgence pour empêcher l’hécatombe climatique",
+      "url": "https://petitions.bloomassociation.org/fr/loi-urgence-climatique",
+      "date": "2026-06-27",
+      "summary": "Combien de morts encore avant que le gouvernement n’adopte une loi d’urgence nous protégeant de l'hécatombe climatique? Signez cette pétition cruciale",
+      "signatures": 185000,
+      "scope": "France"
+    },
+    {
+      "id": "bloom:ingerence-americaine-europe",
+      "org": "bloom",
+      "title": "Ingérence américaine en Europe : exigeons une commission d’enquête parlementaire",
+      "url": "https://petitions.bloomassociation.org/fr/ingerence-americaine-europe",
+      "date": "2026-02-05",
+      "summary": "L’heure est grave. La droite européenne s’est alliée à l’extrême droite et à l’administration Trump pour démanteler les lois qui protègent nos droits, notre santé, notre économie, nos démocraties et le climat. La droite a trahi les…",
+      "signatures": 32583,
+      "scope": "Europe"
+    },
+    {
+      "id": "bloom:quotas-peche-francaise",
+      "org": "bloom",
+      "title": "Urgence sociale : sauvons la pêche artisanale",
+      "url": "https://petitions.bloomassociation.org/fr/quotas-peche-francaise",
+      "date": "2026-02-04",
+      "summary": "Dans la pêche, les plus gros navires, qui ne représentent que 3% de la flotte française accaparent… 50% de tous les poissons capturés chaque année ! Une poignée d’industriels confisquent la ressource, détruisent l’océan et les emplois…",
+      "signatures": 8831,
+      "scope": "France"
+    },
+    {
+      "id": "bloom:danger-omnibus",
+      "org": "bloom",
+      "title": "Non à une Europe soumise à Trump et aux lobbies pétroliers !",
+      "url": "https://petitions.bloomassociation.org/fr/danger-omnibus",
+      "date": "2025-11-21",
+      "summary": "Pendant que les dirigeants du monde actaient la démolition de notre avenir climatique à la COP30 au Brésil, les lobbies pétroliers et les multinationales passaient à l’attaque en Europe. Ursula von der Leyen a offert sur un plateau la tête…",
+      "signatures": 22473,
+      "scope": "Europe"
+    },
+    {
+      "id": "bloom:non-proliferation",
+      "org": "bloom",
+      "title": "Pour un traité international de non-prolifération des énergies fossiles",
+      "url": "https://petitions.bloomassociation.org/fr/non-proliferation",
+      "date": "2025-05-15",
+      "summary": "Aujourd’hui, démarrer un nouveau projet d’énergies fossiles, c’est condamner la biosphère et l’humanité à une destruction irréversible. Sortir des énergies fossiles, de façon juste et équitable, st un impératif collectif vital. Demandons…",
+      "signatures": 5422,
+      "scope": "International"
+    },
+    {
+      "id": "bloom:fossilfuelsubsidies",
+      "org": "bloom",
+      "title": "Mettons fin au chaos climatique : éliminons les subventions aux énergies fossiles dans l'UE !",
+      "url": "https://petitions.bloomassociation.org/fr/fossilfuelsubsidies",
+      "date": "2025-02-04",
+      "summary": "Nous appelons les États membres de l'Union européenne à mettre fin aux subventions aux énergies fossiles dans l'UE. La combustion des énergies fossiles est la principale cause du réchauffement climatique. Alors qu'ils le savent depuis des…",
+      "signatures": 10006,
+      "scope": "Europe"
+    },
+    {
+      "id": "bloom:mercure",
+      "org": "bloom",
+      "title": "Thon et mercure : la grande distribution doit retirer le poison de ses rayons",
+      "url": "https://petitions.bloomassociation.org/fr/mercure",
+      "date": "2024-10-29",
+      "summary": "Le thon est un des poissons les plus contaminés au mercure. Or, les normes sur le mercure aujourd’hui en vigueur sont de véritables permis de contaminer : elles protègent les ventes de thon au détriment de la santé publique. Demandez aux…",
+      "signatures": 64009,
+      "scope": "France"
+    },
+    {
+      "id": "bloom:letter-vonderleyen",
+      "org": "bloom",
+      "title": "Lettre ouverte à Ursula von der Leyen",
+      "url": "https://petitions.bloomassociation.org/fr/letter-vonderleyen",
+      "date": "2024-10-16",
+      "summary": "Nous vous appelons à mettre fin aux bulldozers de l’océan. Nous vous demandons d’imposer l’abandon de la pêche industrielle et la fin des subventions néfastes qui soutiennent et encouragent la destruction de l’océan. De veiller à ce que…",
+      "signatures": 33558,
+      "scope": "Europe"
+    },
+    {
+      "id": "bloom:protection-houat",
+      "org": "bloom",
+      "title": "Sauvez les pêcheurs artisans face au lobby du chalut",
+      "url": "https://petitions.bloomassociation.org/fr/protection-houat",
+      "date": "2024-03-18",
+      "summary": "Aidez-nous à préserver les écosystèmes marins fabuleux de Bretagne et ce qu’il reste de pêche artisanale en France en signant notre pétition adressée au préfet de la région Bretagne pour qu’il fasse interdire le chalutage autour des îles…",
+      "signatures": 8386,
+      "scope": "France"
+    },
+    {
+      "id": "bloom:region-bretagne",
+      "org": "bloom",
+      "title": "Retirez la « feuille de route pêche » pour protéger l’océan, le climat et les pêcheurs artisans",
+      "url": "https://petitions.bloomassociation.org/fr/region-bretagne",
+      "date": "2024-02-13",
+      "summary": "Vendredi 16 février, le Conseil régional de Bretagne votera une « feuille de route » pour le secteur de la pêche et l’aquaculture à l’horizon 2027 qui déroule un tapis rouge à la pêche industrielle à fort impact écologique et social, sans…",
+      "signatures": 46199,
+      "scope": "France"
+    },
+    {
+      "id": "bloom:carrefour",
+      "org": "bloom",
+      "title": "Pour que nos supermarchés cessent de nous rendre complices de la destruction de l’océan",
+      "url": "https://petitions.bloomassociation.org/fr/carrefour",
+      "date": "2023-11-08",
+      "summary": "Travail forcé, violences physiques et verbales, privations de liberté, méthodes de pêche destructrices, carnage d’animaux marins, de requins, de raies, de tortues et de récifs coralliens : voilà ce que cachent les boîtes de thon vendues…",
+      "signatures": 49088,
+      "scope": "France"
+    },
+    {
+      "id": "bloom:stop-mega-trawlers",
+      "org": "bloom",
+      "title": "Stop aux méga chalutiers !",
+      "url": "https://petitions.bloomassociation.org/fr/stop-mega-trawlers",
+      "date": "2023-03-13",
+      "summary": "Saviez-vous que 1% de la flotte de pêche européenne capture la moitié des poissons en Europe ? Ces navires-usines peuvent mesurer jusqu’à 144 mètres de long et capturer 400 000 kilos de poissons par jour ! C’est autant que 1000 navires de…",
+      "signatures": 97763
+    },
+    {
+      "id": "bloom:ocean-total-destruction",
+      "org": "bloom",
+      "title": "TotalEnergies veut détruire l’océan et le climat en Afrique du Sud",
+      "url": "https://petitions.bloomassociation.org/fr/ocean-total-destruction",
+      "date": "2022-10-17",
+      "summary": "INEDIT : TotalEnergies lance une nouvelle bombe climatique. La major pétrolière irresponsable veut exploiter deux immenses champs gaziers en Afrique du Sud dans des eaux d'une richesse marine spectaculaire, fréquentées par des milliers de…",
+      "signatures": 109543,
+      "scope": "International"
+    },
+    {
+      "id": "bloom:interdiction-senne",
+      "org": "bloom",
+      "title": "Exit la senne démersale",
+      "url": "https://petitions.bloomassociation.org/fr/interdiction-senne",
+      "date": "2022-09-14",
+      "summary": "La senne démersale est une technique de pêche dévastatrice, fruit de l’hyper-efficacité technologique des industriels néerlandais de la pêche. Cinq senneurs ratissent en une seule journée une surface équivalente à celle de Paris. Demandez…",
+      "signatures": 68481
+    },
+    {
+      "id": "bloom:protect-mpa",
+      "org": "bloom",
+      "title": "Pour des aires marines VRAIMENT protégées",
+      "url": "https://petitions.bloomassociation.org/fr/protect-mpa",
+      "date": "2022-04-22",
+      "summary": "Les aires marines dites « protégées » ne le sont pas du tout. Il est parfaitement possible d’y extraire des ressources ou d’y pêcher avec des engins tractés qui raclent les fonds marins. Demandez au président de la république d'interdire…",
+      "signatures": 311182
+    }
+  ]
+}

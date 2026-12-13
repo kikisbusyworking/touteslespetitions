@@ -1,0 +1,32 @@
+name: Mise à jour des pétitions
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # tous les jours (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Scraper les sources
+        run: node scrapers/run.mjs
+      - name: Commit si les données ont changé
+        run: |
+          git config user.name "petitions-bot"
+          git config user.email "petitions-bot@users.noreply.github.com"
+          # generatedAt change à chaque run : on ne commit que si les pétitions ou statuts ont changé
+          if git diff --quiet -I'"generatedAt"' -I'"at":' -- src/data/petitions.json; then
+            echo "Aucun changement."
+          else
+            git add src/data/petitions.json
+            git commit -m "Mise à jour des pétitions"
+            git push
+          fi
