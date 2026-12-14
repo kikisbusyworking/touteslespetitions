@@ -44,6 +44,14 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
       <p>Les pétitions restent hébergées chez leurs auteurs : ce site liste et renvoie vers l’original, sans collecte de signatures.</p>
       <p><a href="/associations/">Associations</a> · <a href="/proposer-une-source/">Ajouter ou retirer une source</a> · <a href="/mentions-legales/">Mentions légales</a></p>
     </footer>
+    <script is:inline>
+      (() => {
+        const m = document.querySelector(".menu");
+        if (!m) return;
+        document.addEventListener("click", (e) => { if (m.open && !m.contains(e.target)) m.open = false; });
+        document.addEventListener("keydown", (e) => { if (e.key === "Escape") m.open = false; });
+      })();
+    </script>
     <style is:global>
       :root { --bg:#fff; --card:#fff; --ink:#14110f; --muted:#6b6b6b; --line:#e7e7e7; --accent:#1b5fa8; --accent-ink:#fff; --hero:#dcebfa; --tint:#eef5fc; --display:"Bricolage Grotesque Variable","Bricolage Grotesque",system-ui,sans-serif; }
       * { box-sizing: border-box; }
