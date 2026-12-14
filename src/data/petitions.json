@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T19:30:43.000Z",
+  "generatedAt": "2026-12-14T07:13:59.650Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-13T19:30:42.988Z"
+      "at": "2026-12-14T07:13:59.634Z"
     }
   },
   "petitions": [
@@ -15,7 +15,7 @@
       "url": "https://petitions.bloomassociation.org/fr/measure-33m",
       "date": "2026-11-02",
       "summary": "Seulement 1% des navires de l’UE capturent 55 % des poissons. Exigeons l’adoption de la Mesure 33 et le démantèlement des navires de plus de 33 mètres",
-      "signatures": 660,
+      "signatures": 664,
       "scope": "Europe"
     },
     {
@@ -85,7 +85,7 @@
       "url": "https://petitions.bloomassociation.org/fr/mercure",
       "date": "2024-10-29",
       "summary": "Le thon est un des poissons les plus contaminés au mercure. Or, les normes sur le mercure aujourd’hui en vigueur sont de véritables permis de contaminer : elles protègent les ventes de thon au détriment de la santé publique. Demandez aux…",
-      "signatures": 64009,
+      "signatures": 64010,
       "scope": "France"
     },
     {
@@ -135,7 +135,7 @@
       "url": "https://petitions.bloomassociation.org/fr/stop-mega-trawlers",
       "date": "2023-03-13",
       "summary": "Saviez-vous que 1% de la flotte de pêche européenne capture la moitié des poissons en Europe ? Ces navires-usines peuvent mesurer jusqu’à 144 mètres de long et capturer 400 000 kilos de poissons par jour ! C’est autant que 1000 navires de…",
-      "signatures": 97763
+      "signatures": 97764
     },
     {
       "id": "bloom:ocean-total-destruction",
