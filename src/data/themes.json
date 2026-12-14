@@ -1,11 +1,56 @@
 [
-  { "slug": "climat-energie", "name": "Climat et énergie", "intro": "Pétitions sur le dérèglement climatique, les énergies fossiles et les politiques énergétiques, en France, en Europe et dans le monde." },
-  { "slug": "oceans-peche", "name": "Océans et pêche", "intro": "Pétitions pour la protection des océans, des aires marines et de la pêche artisanale, face à la pêche industrielle." },
-  { "slug": "democratie", "name": "Démocratie", "intro": "Pétitions sur les institutions, le rôle des lobbies et la protection des droits et des lois qui nous protègent." },
-  { "slug": "consommation-sante", "name": "Consommation et santé", "intro": "Pétitions sur les produits du quotidien, la grande distribution et la santé des consommateurs." },
-  { "slug": "social-travail", "name": "Social et travail", "intro": "Pétitions sur les conditions de vie et de travail, et sur l’avenir des métiers et des territoires." },
-  { "slug": "animaux", "name": "Animaux", "intro": "Pétitions pour la protection des animaux." },
-  { "slug": "droits-des-femmes", "name": "Droits des femmes", "intro": "Pétitions pour l’égalité et contre les violences faites aux femmes." },
-  { "slug": "lgbtqi", "name": "LGBTQI+", "intro": "Pétitions pour les droits des personnes LGBTQI+." },
-  { "slug": "droits-humains", "name": "Droits humains", "intro": "Pétitions pour les libertés fondamentales et les droits humains dans le monde." }
+  {
+    "slug": "climat-energie",
+    "name": "Climat et énergie",
+    "intro": "Pétitions sur le dérèglement climatique, les énergies fossiles et les politiques énergétiques, en France, en Europe et dans le monde.",
+    "color": "#F2A900"
+  },
+  {
+    "slug": "oceans-peche",
+    "name": "Océans et pêche",
+    "intro": "Pétitions pour la protection des océans, des aires marines et de la pêche artisanale, face à la pêche industrielle.",
+    "color": "#0891B2"
+  },
+  {
+    "slug": "democratie",
+    "name": "Démocratie",
+    "intro": "Pétitions sur les institutions, le rôle des lobbies et la protection des droits et des lois qui nous protègent.",
+    "color": "#7C3AED"
+  },
+  {
+    "slug": "consommation-sante",
+    "name": "Consommation et santé",
+    "intro": "Pétitions sur les produits du quotidien, la grande distribution et la santé des consommateurs.",
+    "color": "#E8590C"
+  },
+  {
+    "slug": "social-travail",
+    "name": "Social et travail",
+    "intro": "Pétitions sur les conditions de vie et de travail, et sur l’avenir des métiers et des territoires.",
+    "color": "#DB2777"
+  },
+  {
+    "slug": "animaux",
+    "name": "Animaux",
+    "intro": "Pétitions pour la protection des animaux.",
+    "color": "#16A34A"
+  },
+  {
+    "slug": "droits-des-femmes",
+    "name": "Droits des femmes",
+    "intro": "Pétitions pour l’égalité et contre les violences faites aux femmes.",
+    "color": "#C026D3"
+  },
+  {
+    "slug": "lgbtqi",
+    "name": "LGBTQI+",
+    "intro": "Pétitions pour les droits des personnes LGBTQI+.",
+    "color": "#EF4444"
+  },
+  {
+    "slug": "droits-humains",
+    "name": "Droits humains",
+    "intro": "Pétitions pour les libertés fondamentales et les droits humains dans le monde.",
+    "color": "#1B5FA8"
+  }
 ]

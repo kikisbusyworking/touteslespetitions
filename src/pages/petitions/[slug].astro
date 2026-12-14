@@ -25,7 +25,7 @@ const desc = `${p.summary} Pétition de ${p.orgName}${p.signatures != null ? `, 
   {p.signatures != null && <p class="big"><strong>{nf.format(p.signatures)}</strong> signatures au dernier relevé</p>}
   <p><a class="btn" href={p.url} target="_blank" rel="noopener">Lire et signer chez {p.orgName}</a></p>
   <p class="note">La pétition est hébergée par {p.orgName} : la signature se fait sur leur site, nous ne collectons aucune donnée.</p>
-  {p.themes.length > 0 && <ul class="chips">{p.themes.map((t) => <li><a href={`/themes/${t.slug}/`}>{t.name}</a></li>)}</ul>}
+  {p.themes.length > 0 && <ul class="chips">{p.themes.map((t) => <li><a href={`/themes/${t.slug}/`}><span class="dot" style={`--c:${t.color}`}></span>{t.name}</a></li>)}</ul>}
 
   {related.length > 0 && <>
     <h2>Pétitions du même thème</h2>

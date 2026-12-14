@@ -14,73 +14,114 @@ const scopes = unique(petitions.map((p) => p.scope));
 const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" });
 ---
 <Base>
-  <h1>Toutes les pétitions, au même endroit.</h1>
-  {showCounter
-    ? <p class="lead">{nf.format(petitions.length)} pétitions, {sources.length} associations, {nf.format(totalSignatures)} signatures au total. Mis à jour le {updated}.</p>
-    : <p class="lead">Les pétitions des associations, classées par thème. Mis à jour le {updated}.</p>}
-
-  <ul class="chips" aria-label="Thèmes">
-    {themes.map((t) => <li><a href={`/themes/${t.slug}/`}>{t.name} ({t.petitions.length})</a></li>)}
-  </ul>
-
-  <div id="featured">
-    {rails.map((r) => (
-      <section class="rail" aria-labelledby={`rail-${r.id}`}>
-        <h2 id={`rail-${r.id}`}>{r.title}</h2>
-        <ul class="track">
-          {r.items.map((p) => (
-            <li class="mini">
-              <span class="mini-org">{p.orgName}{p.scope ? ` · ${p.scope}` : ""}</span>
-              <a class="mini-title" href={`/petitions/${p.slug}/`}>{p.title}</a>
-              <span class="mini-foot">{r.id === "top" && p.signatures ? `${nf.format(p.signatures)} signatures` : fmtDate(p.date)}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
-    ))}
+  <div slot="hero" class="hero">
+    <div class="hero-in">
+      <h1>Toutes les pétitions, au même endroit.</h1>
+      {showCounter
+        ? <p class="lead">{nf.format(petitions.length)} pétitions, {sources.length} associations, {nf.format(totalSignatures)} signatures au total. Mis à jour le {updated}.</p>
+        : <p class="lead">Les pétitions des associations, classées par thème. Nous ne récoltons aucune signature : chaque pétition renvoie vers l’association qui la porte. Mis à jour le {updated}.</p>}
+      <input type="search" id="q" placeholder="Rechercher : océan, climat, logement…" aria-label="Rechercher" />
+    </div>
   </div>
 
-  <form class="filters" id="filters" onsubmit="return false">
-    <input type="search" id="q" placeholder="Rechercher (océan, climat, logement…)" aria-label="Rechercher" />
-    <div class="row">
-      <select id="theme" aria-label="Thème">
-        <option value="">Tous les thèmes</option>
-        {themes.map((t) => <option value={t.slug}>{t.name}</option>)}
-      </select>
-      <select id="scope" aria-label="Portée">
-        <option value="">Toute portée</option>
-        {scopes.map((s) => <option value={s}>{s}</option>)}
-      </select>
-      <select id="source" aria-label="Source">
-        <option value="">Toutes les sources</option>
-        {sources.map((o) => <option value={o.id}>{o.name}</option>)}
-      </select>
-      <select id="sort" aria-label="Tri">
-        <option value="date">Plus récentes</option>
-        <option value="sig">Plus signées</option>
-      </select>
-    </div>
-    <p class="count" id="count" aria-live="polite"></p>
-  </form>
+  <div class="layout">
+    <aside class="side">
+      <h2 class="side-t">Thèmes</h2>
+      <ul class="themes">
+        {themes.map((t) => (
+          <li><a href={`/themes/${t.slug}/`}><span class="dot" style={`--c:${t.color}`}></span><span class="tn">{t.name}</span><span class="tc">{t.petitions.length}</span></a></li>
+        ))}
+      </ul>
+    </aside>
+
+    <div class="content">
+      <div id="featured">
+        {rails.map((r) => (
+          <section class="rank" aria-labelledby={`rail-${r.id}`}>
+            <h2 id={`rail-${r.id}`}>{r.title}</h2>
+            <ol>
+              {r.items.map((p, i) => (
+                <li>
+                  {r.id === "top" && <span class="num">{i + 1}</span>}
+                  <div class="rt">
+                    <a class="rtitle" href={`/petitions/${p.slug}/`}>{p.title}</a>
+                    <div class="rmeta">{p.orgName}{p.themes[0] && <> · <a class="pill" style={`--c:${p.themes[0].color}`} href={`/themes/${p.themes[0].slug}/`}><span class="dot"></span>{p.themes[0].name}</a></>}</div>
+                  </div>
+                  <div class="rv">{r.id === "top" && p.signatures ? <><strong>{nf.format(p.signatures)}</strong><span>signatures</span></> : <strong>{fmtDate(p.date)}</strong>}</div>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ))}
+      </div>
+
+      <h2 class="all-t">Toutes les pétitions</h2>
+      <form class="filters" id="filters" onsubmit="return false">
+        <div class="row">
+          <select id="theme" aria-label="Thème">
+            <option value="">Tous les thèmes</option>
+            {themes.map((t) => <option value={t.slug}>{t.name}</option>)}
+          </select>
+          <select id="scope" aria-label="Portée">
+            <option value="">Toute portée</option>
+            {scopes.map((s) => <option value={s}>{s}</option>)}
+          </select>
+          <select id="source" aria-label="Source">
+            <option value="">Toutes les sources</option>
+            {sources.map((o) => <option value={o.id}>{o.name}</option>)}
+          </select>
+          <select id="sort" aria-label="Tri">
+            <option value="date">Plus récentes</option>
+            <option value="sig">Plus signées</option>
+          </select>
+        </div>
+        <p class="count" id="count" aria-live="polite"></p>
+      </form>
 
   <ul class="list" id="list">
     {petitions.map((p) => <PetitionCard p={p} />)}
   </ul>
   <p class="empty" id="empty" hidden>Aucune pétition ne correspond. Essayez d’élargir les filtres.</p>
+    </div>
+  </div>
 
-  <style>
-    .rail h2 { font-size:1rem; margin:20px 0 8px; }
-    .track { list-style:none; margin:0 -16px; padding:2px 16px 10px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 16px; -webkit-overflow-scrolling:touch; }
-    .mini { flex:0 0 78%; max-width:300px; scroll-snap-align:start; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:8px; }
-    @media (min-width:640px) { .mini { flex-basis:300px; } }
-    .mini-org { color:var(--muted); font-size:.8rem; }
-    .mini-title { color:var(--ink); font-weight:600; line-height:1.3; text-decoration:none; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
-    .mini-title:hover { text-decoration:underline; }
-    .mini-foot { margin-top:auto; font-size:.85rem; color:var(--accent); font-weight:600; }
+  <style is:global>
+    .hero { background:var(--hero); }
+    .hero-in { max-width:1180px; margin:0 auto; padding:36px 20px 32px; }
+    .hero h1 { margin-top:0; max-width:18ch; }
+    @media (min-width:760px) { .hero-in { padding:56px 20px 48px; } .hero h1 { max-width:20ch; } }
+    #q { width:100%; max-width:560px; font:inherit; padding:14px 18px; border:2px solid var(--accent); border-radius:10px; background:#fff; color:var(--ink); }
+    .layout { display:block; padding-top:20px; }
+    @media (min-width:900px) { .layout { display:grid; grid-template-columns:220px 1fr; gap:56px; padding-top:32px; } }
+    .side-t { font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:0 0 10px; }
+    .themes { list-style:none; margin:0; padding:0; display:flex; gap:8px; overflow-x:auto; margin:0 -20px; padding:2px 20px 12px; }
+    .themes a { display:flex; align-items:center; white-space:nowrap; padding:8px 14px; border-radius:99px; border:1px solid var(--line); text-decoration:none; color:var(--ink); font-size:.9rem; background:#fff; }
+    .themes .tc { display:none; }
+    @media (max-width:899px) { .side-t { display:none; } }
+    @media (min-width:900px) {
+      .themes { display:block; margin:0; padding:0; overflow:visible; }
+      .themes a { border:0; border-top:1px solid var(--line); border-radius:0; padding:9px 0; background:none; }
+      .themes .tn { flex:1; }
+      .themes .tc { display:inline; color:var(--muted); }
+      .themes a:hover .tn { color:var(--accent); }
+    }
+    .rank h2, .all-t { font-size:1.6rem; font-weight:800; letter-spacing:-.01em; margin:0 0 4px; }
+    .rank { margin-bottom:36px; }
+    .all-t { margin-top:8px; }
+    .rank ol { list-style:none; margin:0; padding:0; }
+    .rank li { display:flex; gap:14px; align-items:center; padding:16px 0; border-top:1px solid var(--line); }
+    .num { font-family:var(--display); font-weight:800; font-size:1.6rem; color:var(--accent); width:34px; flex:none; }
+    .rt { flex:1; min-width:0; }
+    .rtitle { font-family:var(--display); font-weight:600; font-size:1.1rem; line-height:1.25; color:var(--ink); text-decoration:none; }
+    .rtitle:hover { color:var(--accent); }
+    .rmeta { margin-top:6px; font-size:.82rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:4px 6px; align-items:center; }
+    .rv { text-align:right; flex:none; }
+    .rv strong { display:block; font-family:var(--display); font-size:1.1rem; }
+    .rv span { font-size:.75rem; color:var(--muted); }
+    @media (min-width:760px) { .rtitle { font-size:1.25rem; } .rv strong { font-size:1.35rem; } .num { font-size:1.8rem; width:44px; } }
     .filters { position:sticky; top:0; background:var(--bg); padding:8px 0 4px; z-index:2; }
-    input[type=search], select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
-    input[type=search] { width:100%; }
-    .row { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin-top:8px; }
+    select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
+    .row { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; }
     @media (min-width:640px) { .row { grid-template-columns:repeat(4,1fr); } }
     .count { color:var(--muted); font-size:.85rem; margin:8px 0 0; }
     .empty { color:var(--muted); text-align:center; padding:32px 0; }
