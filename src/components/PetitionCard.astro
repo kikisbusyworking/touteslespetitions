@@ -1,0 +1,38 @@
+---
+import { nf, fmtDate } from "../lib/petitions.js";
+const { p } = Astro.props;
+---
+<li class="card"
+    data-text={`${p.title} ${p.summary} ${p.orgName} ${p.themes.map((t) => t.name).join(" ")}`.toLowerCase()}
+    data-themes={p.themes.map((t) => t.slug).join("|")}
+    data-scope={p.scope ?? ""}
+    data-source={p.org}
+    data-date={p.date}
+    data-sig={p.signatures ?? 0}>
+  <div class="meta">
+    <span>{p.orgName}</span>
+    {p.scope && <span class="badge">{p.scope}</span>}
+    <span>{fmtDate(p.date)}</span>
+  </div>
+  <h2><a href={`/petitions/${p.slug}/`}>{p.title}</a></h2>
+  <p class="sum">{p.summary}</p>
+  <div class="foot-card">
+    {p.signatures != null && <strong>{nf.format(p.signatures)} signatures</strong>}
+    <a class="btn" href={p.url} target="_blank" rel="noopener">Voir et signer chez {p.orgName}</a>
+  </div>
+</li>
+<style is:global>
+  .list { list-style:none; padding:0; margin:12px 0 0; display:grid; gap:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; color:var(--muted); font-size:.82rem; }
+  .badge { background:#e6efe9; color:var(--accent); padding:1px 8px; border-radius:99px; font-weight:600; }
+  .card h2 { font-size:1.1rem; line-height:1.3; margin:6px 0; }
+  .card h2 a { color:var(--ink); text-decoration:none; }
+  .card h2 a:hover { text-decoration:underline; }
+  .sum { margin:0 0 10px; color:#3b3934; font-size:.95rem; }
+  .foot-card { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; }
+  .btn { background:var(--accent); color:var(--accent-ink); text-decoration:none; padding:8px 12px; border-radius:8px; font-size:.9rem; font-weight:600; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0 0 16px; }
+  .chips a { display:inline-block; padding:6px 12px; border:1px solid var(--line); border-radius:99px; background:var(--card); color:var(--ink); text-decoration:none; font-size:.9rem; }
+  .chips a:hover { border-color:var(--accent); }
+</style>

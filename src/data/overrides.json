@@ -1,15 +1,104 @@
 {
-  "bloom:measure-33m": { "scope": "Europe" },
-  "bloom:loi-urgence-climatique": { "scope": "France" },
-  "bloom:ingerence-americaine-europe": { "scope": "Europe" },
-  "bloom:quotas-peche-francaise": { "scope": "France" },
-  "bloom:danger-omnibus": { "scope": "Europe" },
-  "bloom:non-proliferation": { "scope": "International" },
-  "bloom:fossilfuelsubsidies": { "scope": "Europe" },
-  "bloom:mercure": { "scope": "France" },
-  "bloom:letter-vonderleyen": { "scope": "Europe" },
-  "bloom:protection-houat": { "scope": "France" },
-  "bloom:region-bretagne": { "scope": "France" },
-  "bloom:carrefour": { "scope": "France" },
-  "bloom:ocean-total-destruction": { "scope": "International" }
+  "bloom:measure-33m": {
+    "scope": "Europe",
+    "themes": [
+      "oceans-peche"
+    ]
+  },
+  "bloom:loi-urgence-climatique": {
+    "scope": "France",
+    "themes": [
+      "climat-energie"
+    ]
+  },
+  "bloom:ingerence-americaine-europe": {
+    "scope": "Europe",
+    "themes": [
+      "democratie"
+    ]
+  },
+  "bloom:quotas-peche-francaise": {
+    "scope": "France",
+    "themes": [
+      "oceans-peche",
+      "social-travail"
+    ]
+  },
+  "bloom:danger-omnibus": {
+    "scope": "Europe",
+    "themes": [
+      "climat-energie",
+      "democratie"
+    ]
+  },
+  "bloom:non-proliferation": {
+    "scope": "International",
+    "themes": [
+      "climat-energie"
+    ]
+  },
+  "bloom:fossilfuelsubsidies": {
+    "scope": "Europe",
+    "themes": [
+      "climat-energie"
+    ]
+  },
+  "bloom:mercure": {
+    "scope": "France",
+    "themes": [
+      "consommation-sante",
+      "oceans-peche"
+    ]
+  },
+  "bloom:letter-vonderleyen": {
+    "scope": "Europe",
+    "themes": [
+      "oceans-peche"
+    ]
+  },
+  "bloom:protection-houat": {
+    "scope": "France",
+    "themes": [
+      "oceans-peche",
+      "social-travail"
+    ]
+  },
+  "bloom:region-bretagne": {
+    "scope": "France",
+    "themes": [
+      "oceans-peche",
+      "social-travail"
+    ]
+  },
+  "bloom:carrefour": {
+    "scope": "France",
+    "themes": [
+      "consommation-sante",
+      "oceans-peche"
+    ]
+  },
+  "bloom:ocean-total-destruction": {
+    "scope": "International",
+    "themes": [
+      "oceans-peche",
+      "climat-energie"
+    ]
+  },
+  "bloom:stop-mega-trawlers": {
+    "themes": [
+      "oceans-peche"
+    ],
+    "scope": "Europe"
+  },
+  "bloom:interdiction-senne": {
+    "themes": [
+      "oceans-peche"
+    ]
+  },
+  "bloom:protect-mpa": {
+    "themes": [
+      "oceans-peche"
+    ],
+    "scope": "France"
+  }
 }

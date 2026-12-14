@@ -1,0 +1,40 @@
+---
+import Base from "../../layouts/Base.astro";
+import PetitionCard from "../../components/PetitionCard.astro";
+import { petitions, nf, fmtDate } from "../../lib/petitions.js";
+
+export function getStaticPaths() {
+  return petitions.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const related = petitions
+  .filter((x) => x.slug !== p.slug && x.themes.some((t) => p.themes.some((y) => y.slug === t.slug)))
+  .sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0))
+  .slice(0, 3);
+const desc = `${p.summary} Pétition de ${p.orgName}${p.signatures != null ? `, ${nf.format(p.signatures)} signatures` : ""}.`;
+---
+<Base title={p.title} description={desc.slice(0, 300)}>
+  <nav class="crumbs"><a href="/">Toutes les pétitions</a>{p.themes[0] && <> › <a href={`/themes/${p.themes[0].slug}/`}>{p.themes[0].name}</a></>}</nav>
+  <div class="meta">
+    <span>{p.orgName}</span>
+    {p.scope && <span class="badge">{p.scope}</span>}
+    <span>Publiée le {fmtDate(p.date)}</span>
+  </div>
+  <h1>{p.title}</h1>
+  <p class="sum">{p.summary}</p>
+  {p.signatures != null && <p class="big"><strong>{nf.format(p.signatures)}</strong> signatures au dernier relevé</p>}
+  <p><a class="btn" href={p.url} target="_blank" rel="noopener">Lire et signer chez {p.orgName}</a></p>
+  <p class="note">La pétition est hébergée par {p.orgName} : la signature se fait sur leur site, nous ne collectons aucune donnée.</p>
+  {p.themes.length > 0 && <ul class="chips">{p.themes.map((t) => <li><a href={`/themes/${t.slug}/`}>{t.name}</a></li>)}</ul>}
+
+  {related.length > 0 && <>
+    <h2>Pétitions du même thème</h2>
+    <ul class="list">{related.map((r) => <PetitionCard p={r} />)}</ul>
+  </>}
+  <style>
+    .crumbs { font-size:.85rem; color:var(--muted); margin:8px 0 12px; }
+    .big { font-size:1.1rem; margin:12px 0; }
+    .note { color:var(--muted); font-size:.85rem; }
+    h2 { font-size:1.15rem; margin-top:32px; }
+  </style>
+</Base>

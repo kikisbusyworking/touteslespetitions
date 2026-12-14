@@ -3,7 +3,6 @@
     "id": "bloom",
     "name": "Bloom",
     "url": "https://www.bloomassociation.org/",
-    "themes": ["Écologie", "Océans"],
     "scraper": "bloom"
   }
 ]

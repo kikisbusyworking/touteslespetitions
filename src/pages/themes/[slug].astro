@@ -1,0 +1,19 @@
+---
+import Base from "../../layouts/Base.astro";
+import PetitionCard from "../../components/PetitionCard.astro";
+import { themes, nf } from "../../lib/petitions.js";
+
+export function getStaticPaths() {
+  return themes.map((t) => ({ params: { slug: t.slug }, props: { t } }));
+}
+const { t } = Astro.props;
+const list = [...t.petitions].sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0));
+const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
+---
+<Base title={`Pétitions : ${t.name}`} description={`${t.intro} ${list.length} pétitions à signer.`}>
+  <nav class="crumbs"><a href="/">Toutes les pétitions</a> › {t.name}</nav>
+  <h1>Pétitions : {t.name}</h1>
+  <p class="lead">{t.intro} {list.length} {list.length > 1 ? "pétitions" : "pétition"}{total > 0 && <>, {nf.format(total)} signatures au total</>}.</p>
+  <ul class="list">{list.map((p) => <PetitionCard p={p} />)}</ul>
+  <style>.crumbs { font-size:.85rem; color:var(--muted); margin:8px 0 12px; }</style>
+</Base>

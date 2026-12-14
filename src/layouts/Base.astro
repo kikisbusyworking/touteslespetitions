@@ -1,5 +1,6 @@
 ---
-const { title, description = "Toutes les pétitions au même endroit, sans pub : recherche, filtres et tri.", } = Astro.props;
+import { themes } from "../lib/petitions.js";
+const { title, description = "Toutes les pétitions au même endroit : recherche, filtres et tri.", } = Astro.props;
 const siteName = import.meta.env.PUBLIC_SITE_NAME || "Toutes les pétitions";
 const indexable = import.meta.env.PUBLIC_INDEXABLE === "true";
 const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les pétitions au même endroit`;
@@ -25,7 +26,8 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
     </header>
     <main><slot /></main>
     <footer class="foot">
-      <p>Les pétitions restent hébergées chez leurs auteurs : ce site liste et renvoie vers l’original, sans publicité ni collecte de signatures.</p>
+      <p class="thl">Thèmes : {themes.map((t, i) => <>{i > 0 && " · "}<a href={`/themes/${t.slug}/`}>{t.name}</a></>)}</p>
+      <p>Les pétitions restent hébergées chez leurs auteurs : ce site liste et renvoie vers l’original, sans collecte de signatures.</p>
       <p><a href="/proposer-une-source/">Ajouter ou retirer une source</a> · <a href="/mentions-legales/">Mentions légales</a></p>
     </footer>
     <style is:global>
