@@ -3,7 +3,7 @@
     "slug": "climat-energie",
     "name": "Climat et énergie",
     "intro": "Pétitions sur le dérèglement climatique, les énergies fossiles et les politiques énergétiques, en France, en Europe et dans le monde.",
-    "color": "#F2A900"
+    "color": "#16A34A"
   },
   {
     "slug": "oceans-peche",
@@ -15,13 +15,13 @@
     "slug": "democratie",
     "name": "Démocratie",
     "intro": "Pétitions sur les institutions, le rôle des lobbies et la protection des droits et des lois qui nous protègent.",
-    "color": "#7C3AED"
+    "color": "#1D4ED8"
   },
   {
     "slug": "consommation-sante",
     "name": "Consommation et santé",
     "intro": "Pétitions sur les produits du quotidien, la grande distribution et la santé des consommateurs.",
-    "color": "#E8590C"
+    "color": "#92400E"
   },
   {
     "slug": "social-travail",
@@ -33,13 +33,13 @@
     "slug": "animaux",
     "name": "Animaux",
     "intro": "Pétitions pour la protection des animaux.",
-    "color": "#16A34A"
+    "color": "#E8590C"
   },
   {
     "slug": "droits-des-femmes",
     "name": "Droits des femmes",
     "intro": "Pétitions pour l’égalité et contre les violences faites aux femmes.",
-    "color": "#C026D3"
+    "color": "#7C3AED"
   },
   {
     "slug": "lgbtqi",
@@ -51,6 +51,6 @@
     "slug": "droits-humains",
     "name": "Droits humains",
     "intro": "Pétitions pour les libertés fondamentales et les droits humains dans le monde.",
-    "color": "#1B5FA8"
+    "color": "#F2A900"
   }
 ]
