@@ -1,0 +1,29 @@
+---
+import Base from "../../layouts/Base.astro";
+import { sources, petitions, nf } from "../../lib/petitions.js";
+const rows = sources.map((o) => {
+  const l = petitions.filter((p) => p.org === o.id);
+  return { o, n: l.length, sig: l.reduce((a, p) => a + (p.signatures ?? 0), 0) };
+}).sort((a, b) => b.n - a.n);
+---
+<Base title="Associations" description="Les associations dont nous listons les pétitions, avec toutes leurs pétitions en cours.">
+  <div class="narrow">
+  <h1>Associations</h1>
+  <p class="lead">Les associations dont les pétitions sont listées ici. Chaque page regroupe toutes leurs pétitions en cours.</p>
+  <ul class="orgs">
+    {rows.map(({ o, n, sig }) => (
+      <li><a href={`/associations/${o.id}/`}><strong>{o.name}</strong><span>{n} {n > 1 ? "pétitions" : "pétition"}{sig > 0 && <> · {nf.format(sig)} signatures</>}</span></a></li>
+    ))}
+  </ul>
+  <p class="more">Une association manque ? <a href="/proposer-une-source/">Proposez-la</a>.</p>
+  </div>
+  <style>
+    .narrow { max-width:860px; }
+    .orgs { list-style:none; margin:0; padding:0; }
+    .orgs a { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:18px 0; border-top:1px solid var(--line); text-decoration:none; color:var(--ink); }
+    .orgs strong { font-family:var(--display); font-size:1.25rem; }
+    .orgs a:hover strong { color:var(--accent); }
+    .orgs span { color:var(--muted); align-self:center; }
+    .more { margin-top:24px; color:var(--muted); }
+  </style>
+</Base>

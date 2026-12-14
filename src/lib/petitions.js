@@ -15,6 +15,7 @@ export const petitions = data.petitions.map((raw) => ({ ...raw, ...(overrides[ra
   slug: p.id.replace(":", "-"),
   orgName: orgById[p.org]?.name ?? p.org,
   orgUrl: orgById[p.org]?.url,
+  orgSlug: p.org,
   scope: p.scope ?? orgById[p.org]?.defaultScope,
   themes: (p.themes ?? orgById[p.org]?.defaultThemes ?? []).map((s) => themeBySlug[s]).filter(Boolean),
 }));

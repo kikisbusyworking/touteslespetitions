@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import PetitionCard from "../../components/PetitionCard.astro";
-import { petitions, nf, fmtDate } from "../../lib/petitions.js";
+import { petitions, themes, nf, fmtDate } from "../../lib/petitions.js";
 
 export function getStaticPaths() {
   return petitions.map((p) => ({ params: { slug: p.slug }, props: { p } }));
@@ -11,12 +11,17 @@ const related = petitions
   .filter((x) => x.slug !== p.slug && x.themes.some((t) => p.themes.some((y) => y.slug === t.slug)))
   .sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0))
   .slice(0, 3);
+const th = p.themes[0];
+const ordered = th ? [...(themes.find((x) => x.slug === th.slug)?.petitions ?? [])].sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0)) : [];
+const idx = ordered.findIndex((x) => x.slug === p.slug);
+const prev = idx > 0 ? ordered[idx - 1] : null;
+const next = idx >= 0 && idx < ordered.length - 1 ? ordered[idx + 1] : null;
 const desc = `${p.summary} Pétition de ${p.orgName}${p.signatures != null ? `, ${nf.format(p.signatures)} signatures` : ""}.`;
 ---
 <Base title={p.title} description={desc.slice(0, 300)}>
   <nav class="crumbs"><a href="/">Toutes les pétitions</a>{p.themes[0] && <> › <a href={`/themes/${p.themes[0].slug}/`}>{p.themes[0].name}</a></>}</nav>
   <div class="meta">
-    <span>{p.orgName}</span>
+    <a class="org" href={`/associations/${p.orgSlug}/`}>{p.orgName}</a>
     {p.scope && <span class="badge">{p.scope}</span>}
     <span>Publiée le {fmtDate(p.date)}</span>
   </div>
@@ -27,11 +32,23 @@ const desc = `${p.summary} Pétition de ${p.orgName}${p.signatures != null ? `, 
   <p class="note">La pétition est hébergée par {p.orgName} : la signature se fait sur leur site, nous ne collectons aucune donnée.</p>
   {p.themes.length > 0 && <ul class="chips">{p.themes.map((t) => <li><a href={`/themes/${t.slug}/`}><span class="dot" style={`--c:${t.color}`}></span>{t.name}</a></li>)}</ul>}
 
+  {(prev || next) && <nav class="pn" aria-label={`Autres pétitions : ${th.name}`}>
+    {prev ? <a href={`/petitions/${prev.slug}/`}><small>← Précédente dans {th.name}</small><span>{prev.title}</span></a> : <span></span>}
+    {next ? <a class="r" href={`/petitions/${next.slug}/`}><small>Suivante dans {th.name} →</small><span>{next.title}</span></a> : <span></span>}
+  </nav>}
+
   {related.length > 0 && <>
     <h2>Pétitions du même thème</h2>
     <ul class="list">{related.map((r) => <PetitionCard p={r} />)}</ul>
   </>}
   <style>
+    .pn { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:32px; }
+    .pn a { border:1px solid var(--line); border-radius:12px; padding:14px 16px; text-decoration:none; color:var(--ink); }
+    .pn a:hover { border-color:var(--accent); }
+    .pn small { display:block; color:var(--muted); font-size:.78rem; }
+    .pn span { font-family:var(--display); font-weight:600; line-height:1.25; display:block; margin-top:4px; }
+    .pn .r { text-align:right; }
+    @media (max-width:640px) { .pn { grid-template-columns:1fr; } }
     .crumbs { font-size:.85rem; color:var(--muted); margin:8px 0 12px; }
     .big { font-size:1.1rem; margin:12px 0; }
     .note { color:var(--muted); font-size:.85rem; }

@@ -39,7 +39,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
                   {r.id === "top" && <span class="num">{i + 1}</span>}
                   <div class="rt">
                     <a class="rtitle" href={`/petitions/${p.slug}/`}>{p.title}</a>
-                    <div class="rmeta">{p.orgName}{p.themes[0] && <> · <a class="pill" style={`--c:${p.themes[0].color}`} href={`/themes/${p.themes[0].slug}/`}><span class="dot"></span>{p.themes[0].name}</a></>}</div>
+                    <div class="rmeta"><a class="org" href={`/associations/${p.orgSlug}/`}>{p.orgName}</a>{p.themes[0] && <> · <a class="pill" style={`--c:${p.themes[0].color}`} href={`/themes/${p.themes[0].slug}/`}><span class="dot"></span>{p.themes[0].name}</a></>}</div>
                   </div>
                   <div class="rv">{r.id === "top" && p.signatures ? <><strong>{nf.format(p.signatures)}</strong><span>signatures</span></> : <strong>{fmtDate(p.date)}</strong>}</div>
                 </li>
@@ -127,6 +127,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
       $("featured").hidden = !!(q || th || sc || so);
     }
     ["q", "theme", "scope", "source", "sort"].forEach((id) => $(id).addEventListener("input", apply));
+    const q0 = new URLSearchParams(location.search).get("q"); if (q0) $("q").value = q0;
     apply();
   </script>
 </Base>

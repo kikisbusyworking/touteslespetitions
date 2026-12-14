@@ -2,13 +2,18 @@
 import Base from "../../layouts/Base.astro";
 import PetitionCard from "../../components/PetitionCard.astro";
 import ThemeNav from "../../components/ThemeNav.astro";
-import { themes, nf } from "../../lib/petitions.js";
+import ListTools from "../../components/ListTools.astro";
+import { themes, nf, fmtDate } from "../../lib/petitions.js";
 
 export function getStaticPaths() {
   return themes.map((t) => ({ params: { slug: t.slug }, props: { t } }));
 }
 const { t } = Astro.props;
-const list = [...t.petitions].sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0));
+const list = [...t.petitions].sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0) || b.date.localeCompare(a.date));
+const last = list.reduce((m, p) => (p.date > m ? p.date : m), "");
+const near = themes.filter((x) => x.slug !== t.slug)
+  .map((x) => ({ x, n: list.filter((p) => p.themes.some((y) => y.slug === x.slug)).length }))
+  .filter((o) => o.n > 0).sort((a, b) => b.n - a.n).slice(0, 3).map((o) => o.x);
 const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
 ---
 <Base title={`Pétitions : ${t.name}`} description={`${t.intro} ${list.length} pétitions à signer.`}>
@@ -17,9 +22,11 @@ const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
     <div class="content">
     <nav class="crumbs"><a href="/">Toutes les pétitions</a> › {t.name}</nav>
     <h1><span class="dot big" style={`--c:${t.color}`}></span>Pétitions : {t.name}</h1>
-    <p class="lead">{t.intro} {list.length} {list.length > 1 ? "pétitions" : "pétition"}{total > 0 && <>, {nf.format(total)} signatures au total</>}.</p>
+    <p class="lead">{t.intro} {list.length} {list.length > 1 ? "pétitions" : "pétition"}{total > 0 && <>, {nf.format(total)} signatures au total</>}. <span class="upd">Dernière pétition ajoutée le {fmtDate(last)}.</span></p>
+    <ListTools petitions={list} />
     <ul class="list">{list.map((p) => <PetitionCard p={p} />)}</ul>
+    {near.length > 0 && <p class="near">Thèmes proches : {near.map((x) => <a class="pill" style={`--c:${x.color}`} href={`/themes/${x.slug}/`}><span class="dot"></span>{x.name}</a>)}</p>}
     </div>
   </div>
-  <style>.dot.big { width:16px; height:16px; margin-right:12px; vertical-align:middle; } .content h1 { margin-top:0; } .crumbs { font-size:.85rem; color:var(--muted); margin:8px 0 12px; }</style>
+  <style>.dot.big { width:16px; height:16px; margin-right:12px; vertical-align:middle; } .content h1 { margin-top:0; } .upd { color:var(--muted); } .near { margin-top:24px; font-size:.9rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:8px; align-items:center; } .crumbs { font-size:.85rem; color:var(--muted); margin:8px 0 12px; }</style>
 </Base>
