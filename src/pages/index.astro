@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import PetitionCard from "../components/PetitionCard.astro";
+import ThemeNav from "../components/ThemeNav.astro";
 import { petitions, themes, sources, generatedAt, totalSignatures, showCounter, nf, fmtDate } from "../lib/petitions.js";
 
 const topSigned = [...petitions].filter((p) => p.signatures).sort((a, b) => b.signatures - a.signatures).slice(0, 8);
@@ -25,14 +26,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
   </div>
 
   <div class="layout">
-    <aside class="side">
-      <h2 class="side-t">Thèmes</h2>
-      <ul class="themes">
-        {themes.map((t) => (
-          <li><a href={`/themes/${t.slug}/`}><span class="dot" style={`--c:${t.color}`}></span><span class="tn">{t.name}</span><span class="tc">{t.petitions.length}</span></a></li>
-        ))}
-      </ul>
-    </aside>
+    <ThemeNav />
 
     <div class="content">
       <div id="featured">
@@ -91,20 +85,6 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     .hero h1 { margin-top:0; max-width:18ch; }
     @media (min-width:760px) { .hero-in { padding:56px 20px 48px; } .hero h1 { max-width:20ch; } }
     #q { width:100%; max-width:560px; font:inherit; padding:14px 18px; border:2px solid var(--accent); border-radius:10px; background:#fff; color:var(--ink); }
-    .layout { display:block; padding-top:20px; }
-    @media (min-width:900px) { .layout { display:grid; grid-template-columns:220px 1fr; gap:56px; padding-top:32px; } }
-    .side-t { font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:0 0 10px; }
-    .themes { list-style:none; margin:0; padding:0; display:flex; gap:8px; overflow-x:auto; margin:0 -20px; padding:2px 20px 12px; }
-    .themes a { display:flex; align-items:center; white-space:nowrap; padding:8px 14px; border-radius:99px; border:1px solid var(--line); text-decoration:none; color:var(--ink); font-size:.9rem; background:#fff; }
-    .themes .tc { display:none; }
-    @media (max-width:899px) { .side-t { display:none; } }
-    @media (min-width:900px) {
-      .themes { display:block; margin:0; padding:0; overflow:visible; }
-      .themes a { border:0; border-top:1px solid var(--line); border-radius:0; padding:9px 0; background:none; }
-      .themes .tn { flex:1; }
-      .themes .tc { display:inline; color:var(--muted); }
-      .themes a:hover .tn { color:var(--accent); }
-    }
     .rank h2, .all-t { font-size:1.6rem; font-weight:800; letter-spacing:-.01em; margin:0 0 4px; }
     .rank { margin-bottom:36px; }
     .all-t { margin-top:8px; }

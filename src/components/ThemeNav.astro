@@ -1,0 +1,30 @@
+---
+import { themes } from "../lib/petitions.js";
+const { current = null } = Astro.props;
+---
+<aside class="side">
+  <h2 class="side-t">Thèmes</h2>
+  <ul class="themes">
+    {themes.map((t) => (
+      <li><a href={`/themes/${t.slug}/`} aria-current={t.slug === current ? "page" : undefined} style={`--c:${t.color}`}><span class="dot"></span><span class="tn">{t.name}</span><span class="tc">{t.petitions.length}</span></a></li>
+    ))}
+  </ul>
+</aside>
+<style is:global>
+  .layout { display:block; padding-top:20px; }
+  @media (min-width:900px) { .layout { display:grid; grid-template-columns:220px 1fr; gap:56px; padding-top:32px; align-items:start; } .side { position:sticky; top:20px; } }
+  .side-t { font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:0 0 10px; }
+  .themes { list-style:none; margin:0 -20px; padding:2px 20px 12px; display:flex; gap:8px; overflow-x:auto; }
+  .themes a { display:flex; align-items:center; white-space:nowrap; padding:8px 14px; border-radius:99px; border:1px solid var(--line); text-decoration:none; color:var(--ink); font-size:.9rem; background:#fff; }
+  .themes a[aria-current] { background:color-mix(in srgb,var(--c) 14%,#fff); border-color:var(--c); font-weight:600; }
+  .themes .tc { display:none; }
+  @media (max-width:899px) { .side-t { display:none; } }
+  @media (min-width:900px) {
+    .themes { display:block; margin:0; padding:0; overflow:visible; }
+    .themes a { border:0; border-top:1px solid var(--line); border-radius:0; padding:9px 8px; background:none; }
+    .themes a[aria-current] { border-top:1px solid var(--line); border-radius:6px; }
+    .themes .tn { flex:1; }
+    .themes .tc { display:inline; color:var(--muted); }
+    .themes a:hover .tn { color:var(--accent); }
+  }
+</style>
