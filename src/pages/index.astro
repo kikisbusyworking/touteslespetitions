@@ -1,8 +1,14 @@
 ---
 import Base from "../layouts/Base.astro";
 import PetitionCard from "../components/PetitionCard.astro";
-import { petitions, themes, sources, generatedAt, totalSignatures, showCounter, nf } from "../lib/petitions.js";
+import { petitions, themes, sources, generatedAt, totalSignatures, showCounter, nf, fmtDate } from "../lib/petitions.js";
 
+const topSigned = [...petitions].filter((p) => p.signatures).sort((a, b) => b.signatures - a.signatures).slice(0, 8);
+const latest = [...petitions].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
+const rails = [
+  { id: "top", title: "Les plus signées", items: topSigned },
+  { id: "new", title: "Les dernières publiées", items: latest },
+];
 const unique = (a) => [...new Set(a)].filter(Boolean);
 const scopes = unique(petitions.map((p) => p.scope));
 const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" });
@@ -16,6 +22,23 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
   <ul class="chips" aria-label="Thèmes">
     {themes.map((t) => <li><a href={`/themes/${t.slug}/`}>{t.name} ({t.petitions.length})</a></li>)}
   </ul>
+
+  <div id="featured">
+    {rails.map((r) => (
+      <section class="rail" aria-labelledby={`rail-${r.id}`}>
+        <h2 id={`rail-${r.id}`}>{r.title}</h2>
+        <ul class="track">
+          {r.items.map((p) => (
+            <li class="mini">
+              <span class="mini-org">{p.orgName}{p.scope ? ` · ${p.scope}` : ""}</span>
+              <a class="mini-title" href={`/petitions/${p.slug}/`}>{p.title}</a>
+              <span class="mini-foot">{r.id === "top" && p.signatures ? `${nf.format(p.signatures)} signatures` : fmtDate(p.date)}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
 
   <form class="filters" id="filters" onsubmit="return false">
     <input type="search" id="q" placeholder="Rechercher (océan, climat, logement…)" aria-label="Rechercher" />
@@ -46,6 +69,14 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
   <p class="empty" id="empty" hidden>Aucune pétition ne correspond. Essayez d’élargir les filtres.</p>
 
   <style>
+    .rail h2 { font-size:1rem; margin:20px 0 8px; }
+    .track { list-style:none; margin:0 -16px; padding:2px 16px 10px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 16px; -webkit-overflow-scrolling:touch; }
+    .mini { flex:0 0 78%; max-width:300px; scroll-snap-align:start; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:8px; }
+    @media (min-width:640px) { .mini { flex-basis:300px; } }
+    .mini-org { color:var(--muted); font-size:.8rem; }
+    .mini-title { color:var(--ink); font-weight:600; line-height:1.3; text-decoration:none; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+    .mini-title:hover { text-decoration:underline; }
+    .mini-foot { margin-top:auto; font-size:.85rem; color:var(--accent); font-weight:600; }
     .filters { position:sticky; top:0; background:var(--bg); padding:8px 0 4px; z-index:2; }
     input[type=search], select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
     input[type=search] { width:100%; }
@@ -72,6 +103,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
       shown.forEach((c) => list.appendChild(c));
       $("count").textContent = shown.length + (shown.length > 1 ? " pétitions" : " pétition");
       $("empty").hidden = shown.length > 0;
+      $("featured").hidden = !!(q || th || sc || so);
     }
     ["q", "theme", "scope", "source", "sort"].forEach((id) => $(id).addEventListener("input", apply));
     apply();
