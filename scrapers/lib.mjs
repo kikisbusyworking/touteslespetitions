@@ -10,9 +10,12 @@ export async function get(url, { json = false } = {}) {
   return json ? res.json() : res.text();
 }
 
-const ENT = { "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'", "&apos;": "'", "&nbsp;": " " };
+const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”", hellip: "…", laquo: "«", raquo: "»", ndash: "–", mdash: "—", eacute: "é", egrave: "è", agrave: "à" };
 export function decode(s) {
-  return s.replace(/&(amp|lt|gt|quot|apos|nbsp|#39);/g, (m) => ENT[m] ?? m);
+  return s
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&([a-z]+);/gi, (m, n) => ENT[n.toLowerCase()] ?? m);
 }
 
 export function stripHtml(s) {
@@ -46,4 +49,21 @@ export function parseAtom(xml) {
       summary: tag(b, "summary"),
     };
   });
+}
+
+// Lit une balise <meta> (property ou name) dans du HTML.
+export function meta(html, key) {
+  const re = new RegExp(`<meta[^>]*(?:property|name)="${key}"[^>]*content="([^"]*)"|<meta[^>]*content="([^"]*)"[^>]*(?:property|name)="${key}"`, "i");
+  const m = html.match(re);
+  return m ? decode(m[1] ?? m[2] ?? "").trim() : "";
+}
+
+// Exécute fn sur chaque élément, 4 requêtes en parallèle au maximum.
+export async function pool(items, fn, size = 4) {
+  const out = new Array(items.length);
+  let i = 0;
+  await Promise.all(Array.from({ length: Math.min(size, items.length) }, async () => {
+    while (i < items.length) { const k = i++; out[k] = await fn(items[k]); }
+  }));
+  return out;
 }

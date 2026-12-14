@@ -3,6 +3,39 @@
     "id": "bloom",
     "name": "Bloom",
     "url": "https://www.bloomassociation.org/",
-    "scraper": "bloom"
+    "scraper": "bloom",
+    "defaultThemes": [
+      "oceans-peche"
+    ]
+  },
+  {
+    "id": "amnesty",
+    "name": "Amnesty International France",
+    "url": "https://www.amnesty.fr/",
+    "scraper": "amnesty",
+    "defaultThemes": [
+      "droits-humains"
+    ],
+    "defaultScope": "International"
+  },
+  {
+    "id": "l214",
+    "name": "L214",
+    "url": "https://www.l214.com/",
+    "scraper": "l214",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "greenpeace",
+    "name": "Greenpeace France",
+    "url": "https://www.greenpeace.fr/",
+    "scraper": "greenpeace",
+    "defaultThemes": [
+      "climat-energie"
+    ],
+    "defaultScope": "France"
   }
 ]

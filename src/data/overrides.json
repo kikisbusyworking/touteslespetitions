@@ -100,5 +100,65 @@
       "oceans-peche"
     ],
     "scope": "France"
+  },
+  "amnesty:mouvements-anti-genrprotection-associations-feministes-lgbti-france": {
+    "themes": [
+      "droits-des-femmes",
+      "lgbtqi",
+      "droits-humains"
+    ],
+    "scope": "France"
+  },
+  "amnesty:exigez-titres-sejour-stables-travailleurs-etrangers": {
+    "themes": [
+      "droits-humains",
+      "social-travail"
+    ],
+    "scope": "France"
+  },
+  "amnesty:genocide-gaza-france-fin-impunite-israel": {
+    "scope": "France"
+  },
+  "amnesty:pour-un-controle-des-armes-a-letalite-reduite-en-manifestation": {
+    "scope": "International"
+  },
+  "amnesty:iran-justice-pour-victimes-crimes-contre-humanite": {
+    "themes": [
+      "droits-humains",
+      "droits-des-femmes"
+    ]
+  },
+  "greenpeace:petition-hexane": {
+    "themes": [
+      "consommation-sante"
+    ]
+  },
+  "greenpeace:petition-stop-plastique": {
+    "themes": [
+      "climat-energie",
+      "consommation-sante"
+    ]
+  },
+  "greenpeace:petition-proteger-foret": {
+    "themes": [
+      "climat-energie"
+    ]
+  },
+  "greenpeace:petition-aires-marines-protegees": {
+    "themes": [
+      "oceans-peche"
+    ]
+  },
+  "l214:stop-intensif-carrefour-gavage-industriel": {
+    "themes": [
+      "animaux",
+      "consommation-sante"
+    ]
+  },
+  "l214:enquetes-2026-elevage-canards-carrefour": {
+    "themes": [
+      "animaux",
+      "consommation-sante"
+    ]
   }
 }

@@ -15,7 +15,8 @@ export const petitions = data.petitions.map((raw) => ({ ...raw, ...(overrides[ra
   slug: p.id.replace(":", "-"),
   orgName: orgById[p.org]?.name ?? p.org,
   orgUrl: orgById[p.org]?.url,
-  themes: (p.themes ?? []).map((s) => themeBySlug[s]).filter(Boolean),
+  scope: p.scope ?? orgById[p.org]?.defaultScope,
+  themes: (p.themes ?? orgById[p.org]?.defaultThemes ?? []).map((s) => themeBySlug[s]).filter(Boolean),
 }));
 
 // Seuls les thèmes qui ont au moins une pétition ont une page (pas de page vide).

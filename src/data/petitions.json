@@ -1,13 +1,64 @@
 {
-  "generatedAt": "2026-12-14T07:13:59.650Z",
+  "generatedAt": "2026-12-14T08:29:16.744Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-14T07:13:59.634Z"
+      "at": "2026-12-14T08:29:09.747Z"
+    },
+    "amnesty": {
+      "ok": true,
+      "count": 14,
+      "at": "2026-12-14T08:29:13.555Z"
+    },
+    "l214": {
+      "ok": true,
+      "count": 11,
+      "at": "2026-12-14T08:29:14.495Z"
+    },
+    "greenpeace": {
+      "ok": true,
+      "count": 4,
+      "at": "2026-12-14T08:29:16.737Z"
     }
   },
   "petitions": [
+    {
+      "id": "l214:agir-stop-fermes-usines-saumons",
+      "org": "l214",
+      "title": "Non aux projets de fermes usines de saumons en France",
+      "url": "https://www.l214.com/agir/stop-fermes-usines-saumons/",
+      "date": "2026-12-14",
+      "summary": "2 fermes-usines de saumons menacent de voir le jour en France. Agissons avec L214, mobilisons nous contre les projets d’élevages intensifs.",
+      "signatures": null
+    },
+    {
+      "id": "l214:stop-intensif-carrefour-gavage-industriel",
+      "org": "l214",
+      "title": "Carrefour : cessez de cautionner la souffrance animale !",
+      "url": "https://www.l214.com/stop-intensif/carrefour-gavage-industriel/",
+      "date": "2026-12-09",
+      "summary": "Canards entassés dans des cages, gavage forcé… L214 révèle l’enfer subi par les animaux gavés pour Reflets de France, marque de Carrefour.",
+      "signatures": null
+    },
+    {
+      "id": "l214:enquetes-2026-abattoir-luxeuil-les-bains",
+      "org": "l214",
+      "title": "Abattoir de Luxeuil (70) : fermons cet abattoir d’urgence",
+      "url": "https://www.l214.com/enquetes/2026/abattoir-luxeuil-les-bains/",
+      "date": "2026-11-25",
+      "summary": "Des animaux saignés et suspendus par une patte encore conscients. L214 porte plainte et demande la fermeture de l'abattoir de Luxeuil.",
+      "signatures": null
+    },
+    {
+      "id": "l214:enquetes-elevage-cochons-leclerc",
+      "org": "l214",
+      "title": "E.Leclerc : cessez ces mutilations, fermez ces cages !",
+      "url": "https://www.l214.com/enquetes/elevage-cochons-leclerc/",
+      "date": "2026-11-18",
+      "summary": "Coupe des queues et castration à vif : cet élevage fournit E.Leclerc ! Signez la pétition.",
+      "signatures": null
+    },
     {
       "id": "bloom:measure-33m",
       "org": "bloom",
@@ -15,8 +66,146 @@
       "url": "https://petitions.bloomassociation.org/fr/measure-33m",
       "date": "2026-11-02",
       "summary": "Seulement 1% des navires de l’UE capturent 55 % des poissons. Exigeons l’adoption de la Mesure 33 et le démantèlement des navires de plus de 33 mètres",
-      "signatures": 664,
-      "scope": "Europe"
+      "signatures": 673,
+      "scope": "Europe",
+      "themes": [
+        "oceans-peche"
+      ]
+    },
+    {
+      "id": "l214:enquetes-2026-abattoir-cooperl-montfort",
+      "org": "l214",
+      "title": "Stop au gazage des cochons au CO₂",
+      "url": "https://www.l214.com/enquetes/2026/abattoir-cooperl-montfort/",
+      "date": "2026-10-28",
+      "summary": "L'écrivaine Marie Darrieussecq dénonce cette pratique barbare filmée dans cet abattoir Cooperl en Bretagne. Vous aussi, signez la pétition !",
+      "signatures": null
+    },
+    {
+      "id": "amnesty:mazarihazir-chattha",
+      "org": "amnesty",
+      "title": "Liberté pour un couple d’avocat·es emprisonné·es au Pakistan !",
+      "url": "https://www.amnesty.fr/petitions/mazarihazir-chattha/",
+      "date": "2026-10-26",
+      "summary": "Imaan Mazari-Hazir et Hadi Ali Chattha ont consacré leur vie à la défense des droits humains. Ils sont aujourd'hui emprisonnés pour avoir osé critiquer l’armée pakistanaise et ont écopé de longues peines de prison. Signez pour demander…",
+      "signatures": 43507
+    },
+    {
+      "id": "amnesty:humphrey-polepole",
+      "org": "amnesty",
+      "title": "Liberté pour un diplomate tanzanien, Humphrey Polepole, enlevé pour avoir critiqué les autorités",
+      "url": "https://www.amnesty.fr/petitions/humphrey-polepole/",
+      "date": "2026-10-21",
+      "summary": "Le 6 octobre 2025, Humphrey Polepole, politicien et ancien diplomate tanzanien, est enlevé à son domicile. Il est victime d’une disparition forcée visant à le faire taire.",
+      "signatures": 41760
+    },
+    {
+      "id": "amnesty:daria-egereva",
+      "org": "amnesty",
+      "title": "Liberté pour Daria Egereva, militante emprisonnée en Russie pour avoir défendu les droits des peuples autochtones",
+      "url": "https://www.amnesty.fr/petitions/daria-egereva/",
+      "date": "2026-10-21",
+      "summary": "Daria Egereva risque jusqu’à 20 ans de prison pour son militantisme en faveur des peuples autochtones et de la justice climatique. Elle doit être libérée !",
+      "signatures": 41973
+    },
+    {
+      "id": "amnesty:ayachi-hammami",
+      "org": "amnesty",
+      "title": "Liberté pour Ayachi Hammami, avocat tunisien emprisonné pour avoir fait son métier",
+      "url": "https://www.amnesty.fr/petitions/ayachi-hammami/",
+      "date": "2026-10-21",
+      "summary": "Le 2 décembre 2025, Ayachi Hammami, est interpellé à son domicile. Il est envoyé en prison après avoir été condamné en appel à cinq ans d'emprisonnement. Il doit être libéré !",
+      "signatures": 42451
+    },
+    {
+      "id": "amnesty:owen-chow",
+      "org": "amnesty",
+      "title": "Liberté pour Owen Chow, condamné à plus de 12 ans de prison pour avoir défendu la démocratie à Hong Kong",
+      "url": "https://www.amnesty.fr/petitions/owen-chow/",
+      "date": "2026-10-16",
+      "summary": "Owen Chow a été emprisonné et placé à l'isolement pour avoir milité pacifiquement contre la mainmise de la Chine sur Hong Kong.",
+      "signatures": 45360
+    },
+    {
+      "id": "amnesty:ruth-lopez",
+      "org": "amnesty",
+      "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
+      "url": "https://www.amnesty.fr/petitions/ruth-lopez/",
+      "date": "2026-10-16",
+      "summary": "Ruth López est une avocate, enseignante et défenseure des droits humains salvadorienne, actuellement en détention provisoire pour avoir dénoncé la corruption dans son pays.",
+      "signatures": 44377
+    },
+    {
+      "id": "amnesty:rokiatou-doumbia",
+      "org": "amnesty",
+      "title": "Liberté pour Rokiatou Doumbia, en prison pour avoir critiqué l’inflation et l’insécurité au Mali",
+      "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
+      "date": "2026-10-16",
+      "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
+      "signatures": 47162
+    },
+    {
+      "id": "greenpeace:petition-hexane",
+      "org": "greenpeace",
+      "title": "Scandale sanitaire : STOP à l’hexane dans notre alimentation",
+      "url": "https://www.greenpeace.fr/petition-hexane/",
+      "date": "2026-10-16",
+      "summary": "Un solvant toxique issu de la pétrochimie se retrouve dans nos aliments du quotidien comme l’huile végétale ou le lait infantile. Signez maintenant la pétition et, ensemble, faisons sortir l’hexane de l’alimentation, dès aujourd’hui et…",
+      "signatures": null
+    },
+    {
+      "id": "amnesty:marwa-arafa",
+      "org": "amnesty",
+      "title": "Liberté pour Marwa Arafa, emprisonnée pour avoir soutenu des prisonnier·ères, dont des enfants, en Égypte !",
+      "url": "https://www.amnesty.fr/petitions/marwa-arafa/",
+      "date": "2026-10-14",
+      "summary": "Arrêtée en avril 2020, Marwa Arafa est détenue arbitrairement depuis six ans dans les geôles égyptiennes. Aujourd'hui, elle risque l'emprisonnement à vie.",
+      "signatures": 47279
+    },
+    {
+      "id": "greenpeace:petition-aires-marines-protegees",
+      "org": "greenpeace",
+      "title": "France : des aires marines protégées qui n'en porte que le nom",
+      "url": "https://www.greenpeace.fr/petition-aires-marines-protegees/",
+      "date": "2026-10-05",
+      "summary": "Trouvez-vous normal que des technique de pêche industrielle destructrice, soient autorisées dans les aires marines protégées françaises ? Nous non plus. Signez la pétition pour changer cela.",
+      "signatures": null
+    },
+    {
+      "id": "amnesty:iran-justice-pour-victimes-crimes-contre-humanite",
+      "org": "amnesty",
+      "title": "Iran : justice pour les victimes de crimes contre l’humanité",
+      "url": "https://www.amnesty.fr/petitions/iran-justice-pour-victimes-crimes-contre-humanite/",
+      "date": "2026-09-16",
+      "summary": "Face aux crimes contre l’humanité commis par les autorités iraniennes, appelez la communauté internationale à agir !",
+      "signatures": 6185
+    },
+    {
+      "id": "l214:enquetes-2026-elevage-canards-carrefour",
+      "org": "l214",
+      "title": "Carrefour doit cesser de vendre la viande issue des élevages intensifs de canards",
+      "url": "https://www.l214.com/enquetes/2026/elevage-canards-carrefour/",
+      "date": "2026-09-15",
+      "summary": "Ces canards n'auront jamais pu se baigner de leur vie. Interpellons Carrefour. L'enseigne doit cesser de favoriser l'élevage intensif !",
+      "signatures": null
+    },
+    {
+      "id": "l214:enquetes-2026-abattoir-perpignan",
+      "org": "l214",
+      "title": "Fermons l’abattoir de Perpignan",
+      "url": "https://www.l214.com/enquetes/2026/abattoir-perpignan/",
+      "date": "2026-08-26",
+      "summary": "Cochons frappés, vaches et moutons découpés vivants. L214 porte plainte et demande la fermeture d'urgence de l'abattoir de Perpignan.",
+      "signatures": null
+    },
+    {
+      "id": "l214:enquetes-2026-charnier-elevage-cochons-eureden",
+      "org": "l214",
+      "title": "Découverte de 300 cochons morts dans un élevage Eureden : stoppons cette hécatombe !",
+      "url": "https://www.l214.com/enquetes/2026/charnier-elevage-cochons-eureden/",
+      "date": "2026-08-10",
+      "summary": "Un charnier découvert dans un élevage de cochons Eureden des Côtes-d'Armor : pour éviter que cette hécatombe continue, signez la pétition.",
+      "signatures": null
     },
     {
       "id": "bloom:loi-urgence-climatique",
@@ -26,7 +215,55 @@
       "date": "2026-06-27",
       "summary": "Combien de morts encore avant que le gouvernement n’adopte une loi d’urgence nous protégeant de l'hécatombe climatique? Signez cette pétition cruciale",
       "signatures": 185000,
-      "scope": "France"
+      "scope": "France",
+      "themes": [
+        "climat-energie"
+      ]
+    },
+    {
+      "id": "amnesty:mouvements-anti-genrprotection-associations-feministes-lgbti-france",
+      "org": "amnesty",
+      "title": "Face aux mouvements anti-genre, protégez les associations féministes et LGBTI+ en France !",
+      "url": "https://www.amnesty.fr/petitions/mouvements-anti-genrprotection-associations-feministes-lgbti-france/",
+      "date": "2026-06-10",
+      "summary": "Parce que les associations féministes et LGBTI+ défendent nos droits les plus fondamentaux, elles sont menacées, harcelées, attaquées. Agissez à nos côté pour exiger leur protection !",
+      "signatures": 53159
+    },
+    {
+      "id": "l214:enquetes-2026-truies-maternite-eureden",
+      "org": "l214",
+      "title": "Maternité porcine XXL Eureden : stop à ces sévices !",
+      "url": "https://www.l214.com/enquetes/2026/truies-maternite-eureden/",
+      "date": "2026-04-22",
+      "summary": "Infractions graves dans cette maternité XXL de 1000 truies en Bretagne : castration à vif, claquage des porcelets, animaux à l'agonie...",
+      "signatures": null
+    },
+    {
+      "id": "l214:enquetes-2026-abattoir-martinique",
+      "org": "l214",
+      "title": "Fermons l’abattoir du Lamentin (Martinique)",
+      "url": "https://www.l214.com/enquetes/2026/abattoir-martinique/",
+      "date": "2026-03-25",
+      "summary": "⚠️ La nouvelle enquête de L214 à l'abattoir du Lamentin montre des vaches saignées encore conscientes malgré l'étourdissement, certaines sont même découpées encore vivantes 😢 Signons la pétition ➡️ https://www.l214.com/abattoir-martinique/",
+      "signatures": null
+    },
+    {
+      "id": "greenpeace:petition-proteger-foret",
+      "org": "greenpeace",
+      "title": "Alerte déforestation : mobilisons-nous pour protéger les forêts !",
+      "url": "https://www.greenpeace.fr/petition-proteger-foret/",
+      "date": "2026-03-19",
+      "summary": "Nous devons protéger de toute urgence les forêts et la biodiversité pour lutter contre le réchauffement climatique. Signez la pétition !",
+      "signatures": null
+    },
+    {
+      "id": "greenpeace:petition-stop-plastique",
+      "org": "greenpeace",
+      "title": "Stop à la pollution plastique - Signez la pétition !",
+      "url": "https://www.greenpeace.fr/petition-stop-plastique/",
+      "date": "2026-02-25",
+      "summary": "La pollution plastique est omniprésente et cause de nombreux préjudices durables. Signez notre pétition pour y mettre un terme !",
+      "signatures": null
     },
     {
       "id": "bloom:ingerence-americaine-europe",
@@ -35,8 +272,11 @@
       "url": "https://petitions.bloomassociation.org/fr/ingerence-americaine-europe",
       "date": "2026-02-05",
       "summary": "L’heure est grave. La droite européenne s’est alliée à l’extrême droite et à l’administration Trump pour démanteler les lois qui protègent nos droits, notre santé, notre économie, nos démocraties et le climat. La droite a trahi les…",
-      "signatures": 32583,
-      "scope": "Europe"
+      "signatures": 32584,
+      "scope": "Europe",
+      "themes": [
+        "democratie"
+      ]
     },
     {
       "id": "bloom:quotas-peche-francaise",
@@ -46,7 +286,20 @@
       "date": "2026-02-04",
       "summary": "Dans la pêche, les plus gros navires, qui ne représentent que 3% de la flotte française accaparent… 50% de tous les poissons capturés chaque année ! Une poignée d’industriels confisquent la ressource, détruisent l’océan et les emplois…",
       "signatures": 8831,
-      "scope": "France"
+      "scope": "France",
+      "themes": [
+        "oceans-peche",
+        "social-travail"
+      ]
+    },
+    {
+      "id": "l214:enquetes-2025-abattoir-cosne-cours-sur-loire",
+      "org": "l214",
+      "title": "Abattoir de Cosne-sur-Loire : STOP à ces horreurs",
+      "url": "https://www.l214.com/enquetes/2025/abattoir-cosne-cours-sur-loire/",
+      "date": "2025-12-10",
+      "summary": "Rien ne va dans cet abattoir de la Nièvre, tout relève de la faute grave et de l’illégalité... Signez la pétition.",
+      "signatures": null
     },
     {
       "id": "bloom:danger-omnibus",
@@ -56,7 +309,38 @@
       "date": "2025-11-21",
       "summary": "Pendant que les dirigeants du monde actaient la démolition de notre avenir climatique à la COP30 au Brésil, les lobbies pétroliers et les multinationales passaient à l’attaque en Europe. Ursula von der Leyen a offert sur un plateau la tête…",
       "signatures": 22473,
-      "scope": "Europe"
+      "scope": "Europe",
+      "themes": [
+        "climat-energie",
+        "democratie"
+      ]
+    },
+    {
+      "id": "amnesty:exigez-titres-sejour-stables-travailleurs-etrangers",
+      "org": "amnesty",
+      "title": "« Sans ce papier, je perds tout » : exigez des titres de séjour stables pour les travailleur·se·s étranger·e·s en France !",
+      "url": "https://www.amnesty.fr/petitions/exigez-titres-sejour-stables-travailleurs-etrangers/",
+      "date": "2025-11-03",
+      "summary": "Une réforme du système des carte de séjours est possible ! Nous demandons des titres de séjour stables, de 4 ans minimum. Une mesure simple et efficace, bénéfique pour les personnes concernées, bénéfique pour les employeurs, bénéfique pour…",
+      "signatures": 133573
+    },
+    {
+      "id": "amnesty:mobilises-pour-les-droits-humains",
+      "org": "amnesty",
+      "title": "Engagez-vous pour les droits humains",
+      "url": "https://www.amnesty.fr/petitions/mobilises-pour-les-droits-humains/",
+      "date": "2025-09-05",
+      "summary": "Vous trouvez que le monde va mal ? C’est normal. Les libertés reculent. Les défis se multiplient. L’avenir est incertain. Vous avez peur ? Vous êtes en colère ? Bonne nouvelle : vous n’êtes pas seul·e. Avec Amnesty International, vous…",
+      "signatures": 1859
+    },
+    {
+      "id": "amnesty:genocide-gaza-france-fin-impunite-israel",
+      "org": "amnesty",
+      "title": "Génocide à Gaza : la France doit mettre fin à l’impunité d’Israël !",
+      "url": "https://www.amnesty.fr/petitions/genocide-gaza-france-fin-impunite-israel/",
+      "date": "2025-06-13",
+      "summary": "Un génocide a lieu en direct sur nos écrans. Sous le regard de nos dirigeants qui laissent l’horreur et l’impunité prendre le pas sur notre humanité. La France commence à sortir du silence, qu’elle passe aux actes ! Gaza n’a plus le temps…",
+      "signatures": 161953
     },
     {
       "id": "bloom:non-proliferation",
@@ -66,7 +350,10 @@
       "date": "2025-05-15",
       "summary": "Aujourd’hui, démarrer un nouveau projet d’énergies fossiles, c’est condamner la biosphère et l’humanité à une destruction irréversible. Sortir des énergies fossiles, de façon juste et équitable, st un impératif collectif vital. Demandons…",
       "signatures": 5422,
-      "scope": "International"
+      "scope": "International",
+      "themes": [
+        "climat-energie"
+      ]
     },
     {
       "id": "bloom:fossilfuelsubsidies",
@@ -76,7 +363,10 @@
       "date": "2025-02-04",
       "summary": "Nous appelons les États membres de l'Union européenne à mettre fin aux subventions aux énergies fossiles dans l'UE. La combustion des énergies fossiles est la principale cause du réchauffement climatique. Alors qu'ils le savent depuis des…",
       "signatures": 10006,
-      "scope": "Europe"
+      "scope": "Europe",
+      "themes": [
+        "climat-energie"
+      ]
     },
     {
       "id": "bloom:mercure",
@@ -86,7 +376,11 @@
       "date": "2024-10-29",
       "summary": "Le thon est un des poissons les plus contaminés au mercure. Or, les normes sur le mercure aujourd’hui en vigueur sont de véritables permis de contaminer : elles protègent les ventes de thon au détriment de la santé publique. Demandez aux…",
       "signatures": 64010,
-      "scope": "France"
+      "scope": "France",
+      "themes": [
+        "consommation-sante",
+        "oceans-peche"
+      ]
     },
     {
       "id": "bloom:letter-vonderleyen",
@@ -96,7 +390,10 @@
       "date": "2024-10-16",
       "summary": "Nous vous appelons à mettre fin aux bulldozers de l’océan. Nous vous demandons d’imposer l’abandon de la pêche industrielle et la fin des subventions néfastes qui soutiennent et encouragent la destruction de l’océan. De veiller à ce que…",
       "signatures": 33558,
-      "scope": "Europe"
+      "scope": "Europe",
+      "themes": [
+        "oceans-peche"
+      ]
     },
     {
       "id": "bloom:protection-houat",
@@ -106,7 +403,11 @@
       "date": "2024-03-18",
       "summary": "Aidez-nous à préserver les écosystèmes marins fabuleux de Bretagne et ce qu’il reste de pêche artisanale en France en signant notre pétition adressée au préfet de la région Bretagne pour qu’il fasse interdire le chalutage autour des îles…",
       "signatures": 8386,
-      "scope": "France"
+      "scope": "France",
+      "themes": [
+        "oceans-peche",
+        "social-travail"
+      ]
     },
     {
       "id": "bloom:region-bretagne",
@@ -116,7 +417,11 @@
       "date": "2024-02-13",
       "summary": "Vendredi 16 février, le Conseil régional de Bretagne votera une « feuille de route » pour le secteur de la pêche et l’aquaculture à l’horizon 2027 qui déroule un tapis rouge à la pêche industrielle à fort impact écologique et social, sans…",
       "signatures": 46199,
-      "scope": "France"
+      "scope": "France",
+      "themes": [
+        "oceans-peche",
+        "social-travail"
+      ]
     },
     {
       "id": "bloom:carrefour",
@@ -126,7 +431,11 @@
       "date": "2023-11-08",
       "summary": "Travail forcé, violences physiques et verbales, privations de liberté, méthodes de pêche destructrices, carnage d’animaux marins, de requins, de raies, de tortues et de récifs coralliens : voilà ce que cachent les boîtes de thon vendues…",
       "signatures": 49088,
-      "scope": "France"
+      "scope": "France",
+      "themes": [
+        "consommation-sante",
+        "oceans-peche"
+      ]
     },
     {
       "id": "bloom:stop-mega-trawlers",
@@ -135,7 +444,20 @@
       "url": "https://petitions.bloomassociation.org/fr/stop-mega-trawlers",
       "date": "2023-03-13",
       "summary": "Saviez-vous que 1% de la flotte de pêche européenne capture la moitié des poissons en Europe ? Ces navires-usines peuvent mesurer jusqu’à 144 mètres de long et capturer 400 000 kilos de poissons par jour ! C’est autant que 1000 navires de…",
-      "signatures": 97764
+      "signatures": 97764,
+      "themes": [
+        "oceans-peche"
+      ],
+      "scope": "Europe"
+    },
+    {
+      "id": "amnesty:pour-un-controle-des-armes-a-letalite-reduite-en-manifestation",
+      "org": "amnesty",
+      "title": "Pour un contrôle des armes à létalité réduite en manifestation",
+      "url": "https://www.amnesty.fr/petitions/pour-un-controle-des-armes-a-letalite-reduite-en-manifestation/",
+      "date": "2023-03-13",
+      "summary": "Gaz lacrymogène, balles en caoutchouc, gaz poivre, matraques... Parce que ces armes dites à létalité réduite tuent et sont utilisées pour réprimer des manifestations pacifiques, un cadre doit exister pour encadrer leur commerce !",
+      "signatures": 171399
     },
     {
       "id": "bloom:ocean-total-destruction",
@@ -145,7 +467,11 @@
       "date": "2022-10-17",
       "summary": "INEDIT : TotalEnergies lance une nouvelle bombe climatique. La major pétrolière irresponsable veut exploiter deux immenses champs gaziers en Afrique du Sud dans des eaux d'une richesse marine spectaculaire, fréquentées par des milliers de…",
       "signatures": 109543,
-      "scope": "International"
+      "scope": "International",
+      "themes": [
+        "oceans-peche",
+        "climat-energie"
+      ]
     },
     {
       "id": "bloom:interdiction-senne",
@@ -154,7 +480,10 @@
       "url": "https://petitions.bloomassociation.org/fr/interdiction-senne",
       "date": "2022-09-14",
       "summary": "La senne démersale est une technique de pêche dévastatrice, fruit de l’hyper-efficacité technologique des industriels néerlandais de la pêche. Cinq senneurs ratissent en une seule journée une surface équivalente à celle de Paris. Demandez…",
-      "signatures": 68481
+      "signatures": 68481,
+      "themes": [
+        "oceans-peche"
+      ]
     },
     {
       "id": "bloom:protect-mpa",
@@ -163,7 +492,11 @@
       "url": "https://petitions.bloomassociation.org/fr/protect-mpa",
       "date": "2022-04-22",
       "summary": "Les aires marines dites « protégées » ne le sont pas du tout. Il est parfaitement possible d’y extraire des ressources ou d’y pêcher avec des engins tractés qui raclent les fonds marins. Demandez au président de la république d'interdire…",
-      "signatures": 311182
+      "signatures": 311182,
+      "themes": [
+        "oceans-peche"
+      ],
+      "scope": "France"
     }
   ]
 }
