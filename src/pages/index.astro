@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import PetitionCard from "../components/PetitionCard.astro";
 import ThemeNav from "../components/ThemeNav.astro";
+import MultiFilter from "../components/MultiFilter.astro";
 import { petitions, themes, sources, generatedAt, totalSignatures, showCounter, nf, fmtDate } from "../lib/petitions.js";
 
 const topSigned = [...petitions].filter((p) => p.signatures).sort((a, b) => b.signatures - a.signatures).slice(0, 8);
@@ -52,18 +53,9 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
       <h2 class="all-t">Toutes les pétitions</h2>
       <form class="filters" id="filters" onsubmit="return false">
         <div class="row">
-          <select id="theme" aria-label="Thème">
-            <option value="">Tous les thèmes</option>
-            {themes.map((t) => <option value={t.slug}>{t.name}</option>)}
-          </select>
-          <select id="scope" aria-label="Portée">
-            <option value="">Toute portée</option>
-            {scopes.map((s) => <option value={s}>{s}</option>)}
-          </select>
-          <select id="source" aria-label="Source">
-            <option value="">Toutes les sources</option>
-            {sources.map((o) => <option value={o.id}>{o.name}</option>)}
-          </select>
+          <MultiFilter id="theme" all="Thèmes" plural="thèmes" options={themes.map((x) => ({ value: x.slug, label: x.name, color: x.color }))} />
+          <MultiFilter id="scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
+          <MultiFilter id="source" all="Associations" plural="associations" options={sources.map((o) => ({ value: o.id, label: o.name }))} />
           <select id="sort" aria-label="Tri">
             <option value="date">Plus récentes</option>
             <option value="sig">Plus signées</option>
@@ -100,7 +92,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     .rv span { font-size:.75rem; color:var(--muted); }
     @media (min-width:760px) { .rtitle { font-size:1.25rem; } .rv strong { font-size:1.35rem; } .num { font-size:1.8rem; width:44px; } }
     .filters { position:sticky; top:0; background:var(--bg); padding:8px 0 4px; z-index:2; }
-    select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
+    .row select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
     .row { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; }
     @media (min-width:640px) { .row { grid-template-columns:repeat(4,1fr); } }
     .count { color:var(--muted); font-size:.85rem; margin:8px 0 0; }
@@ -113,18 +105,18 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
     cards.forEach((c) => (c.dataset.n = norm(c.dataset.text)));
     function apply() {
-      const q = norm($("q").value.trim()), th = $("theme").value, sc = $("scope").value, so = $("source").value, sort = $("sort").value;
+      const q = norm($("q").value.trim()), th = mfVal("theme"), sc = mfVal("scope"), so = mfVal("source"), sort = $("sort").value;
       const shown = cards.filter((c) =>
         (!q || q.split(/\s+/).every((w) => c.dataset.n.includes(w))) &&
-        (!th || c.dataset.themes.split("|").includes(th)) &&
-        (!sc || c.dataset.scope === sc) &&
-        (!so || c.dataset.source === so));
+        (!th.length || c.dataset.themes.split("|").some((x) => th.includes(x))) &&
+        (!sc.length || sc.includes(c.dataset.scope)) &&
+        (!so.length || so.includes(c.dataset.source)));
       cards.forEach((c) => (c.hidden = !shown.includes(c)));
       shown.sort((a, b) => sort === "sig" ? b.dataset.sig - a.dataset.sig : b.dataset.date.localeCompare(a.dataset.date));
       shown.forEach((c) => list.appendChild(c));
       $("count").textContent = shown.length + (shown.length > 1 ? " pétitions" : " pétition");
       $("empty").hidden = shown.length > 0;
-      $("featured").hidden = !!(q || th || sc || so);
+      $("featured").hidden = !!(q || th.length || sc.length || so.length);
     }
     ["q", "theme", "scope", "source", "sort"].forEach((id) => $(id).addEventListener("input", apply));
     const q0 = new URLSearchParams(location.search).get("q"); if (q0) $("q").value = q0;

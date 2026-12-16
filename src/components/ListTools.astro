@@ -1,4 +1,5 @@
 ---
+import MultiFilter from "./MultiFilter.astro";
 const { petitions, showSource = true, showTheme = false, themes = [] } = Astro.props;
 const uniq = (a) => [...new Set(a)].filter(Boolean);
 const scopes = uniq(petitions.map((p) => p.scope));
@@ -6,22 +7,23 @@ const srcs = uniq(petitions.map((p) => p.orgSlug)).map((id) => ({ id, name: peti
 ---
 <form class="tools" id="tools" onsubmit="return false">
   <select id="t-sort" aria-label="Tri"><option value="sig">Plus signées</option><option value="date">Plus récentes</option></select>
-  {showTheme && <select id="t-theme" aria-label="Thème"><option value="">Tous les thèmes</option>{themes.map((t) => <option value={t.slug}>{t.name}</option>)}</select>}
-  {showSource && srcs.length > 1 && <select id="t-source" aria-label="Association"><option value="">Toutes les associations</option>{srcs.map((s) => <option value={s.id}>{s.name}</option>)}</select>}
-  {scopes.length > 1 && <select id="t-scope" aria-label="Portée"><option value="">Toute portée</option>{scopes.map((s) => <option value={s}>{s}</option>)}</select>}
+  {showTheme && <MultiFilter id="t-theme" all="Thèmes" plural="thèmes" options={themes.map((x) => ({ value: x.slug, label: x.name, color: x.color }))} />}
+  {showSource && srcs.length > 1 && <MultiFilter id="t-source" all="Associations" plural="associations" options={srcs.map((s) => ({ value: s.id, label: s.name }))} />}
+  {scopes.length > 1 && <MultiFilter id="t-scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />}
 </form>
 <style is:global>
   .tools { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
-  .tools select { flex:1; min-width:150px; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
+  .tools > select { flex:1; min-width:150px; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
 </style>
 <script is:inline>
   document.addEventListener("DOMContentLoaded", () => {
     const list = document.querySelector(".list"); if (!list) return;
     const cards = [...list.children];
     const g = (id) => document.getElementById(id)?.value || "";
+    const m = (id) => (window.mfVal ? window.mfVal(id) : []);
     function apply() {
-      const sort = g("t-sort"), th = g("t-theme"), so = g("t-source"), sc = g("t-scope");
-      const shown = cards.filter((c) => (!th || c.dataset.themes.split("|").includes(th)) && (!so || c.dataset.source === so) && (!sc || c.dataset.scope === sc));
+      const sort = g("t-sort"), th = m("t-theme"), so = m("t-source"), sc = m("t-scope");
+      const shown = cards.filter((c) => (!th.length || c.dataset.themes.split("|").some((x) => th.includes(x))) && (!so.length || so.includes(c.dataset.source)) && (!sc.length || sc.includes(c.dataset.scope)));
       cards.forEach((c) => (c.hidden = !shown.includes(c)));
       shown.sort((a, b) => sort === "date" ? b.dataset.date.localeCompare(a.dataset.date) : (b.dataset.sig - a.dataset.sig || b.dataset.date.localeCompare(a.dataset.date)));
       shown.forEach((c) => list.appendChild(c));

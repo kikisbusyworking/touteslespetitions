@@ -1,0 +1,44 @@
+---
+const { id, all, plural, options } = Astro.props;
+---
+<details class="mf" id={id} data-all={all} data-plural={plural}>
+  <summary>{all}</summary>
+  <div class="mf-panel">
+    {options.map((o) => (
+      <label><input type="checkbox" value={o.value} />{o.color && <span class="dot" style={`--c:${o.color}`}></span>}<span>{o.label}</span></label>
+    ))}
+    <button type="button" class="mf-clear">Tout effacer</button>
+  </div>
+</details>
+<style is:global>
+  .mf { position:relative; min-width:0; flex:1; }
+  .mf summary { list-style:none; cursor:pointer; font:inherit; padding:10px 34px 10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; position:relative; user-select:none; }
+  .mf summary::-webkit-details-marker { display:none; }
+  .mf summary::after { content:"▾"; position:absolute; right:12px; top:50%; transform:translateY(-50%); color:var(--muted); }
+  .mf.on summary { border-color:var(--accent); background:var(--tint); font-weight:600; }
+  .mf-panel { position:absolute; z-index:15; top:calc(100% + 6px); left:0; width:max(100%,250px); max-height:320px; overflow:auto; background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow:0 12px 28px rgba(0,0,0,.16); padding:6px 0; }
+  .mf-panel label { display:flex; align-items:center; gap:10px; padding:9px 14px; cursor:pointer; font-size:.95rem; }
+  .mf-panel label:hover { background:var(--tint); }
+  .mf-panel input { width:18px; height:18px; accent-color:var(--accent); flex:none; margin:0; }
+  .mf-panel .dot { margin:0; }
+  .mf-clear { display:block; width:100%; text-align:left; border:0; border-top:1px solid var(--line); background:none; padding:10px 14px; color:var(--accent); font:inherit; font-size:.9rem; cursor:pointer; }
+  @media (max-width:639px) { .mf:nth-child(even) .mf-panel { left:auto; right:0; } }
+</style>
+<script is:inline>
+  if (!window.__mf) {
+    window.__mf = true;
+    window.mfVal = (id) => [...document.querySelectorAll("#" + id + " input:checked")].map((i) => i.value);
+    const refresh = (d) => {
+      const on = [...d.querySelectorAll("input:checked")];
+      d.classList.toggle("on", on.length > 0);
+      d.querySelector("summary").textContent = on.length === 0 ? d.dataset.all : on.length === 1 ? on[0].nextElementSibling.nextElementSibling?.textContent || on[0].parentElement.textContent : on.length + " " + d.dataset.plural;
+    };
+    document.addEventListener("change", (e) => { const d = e.target.closest?.(".mf"); if (d) refresh(d); });
+    document.addEventListener("click", (e) => {
+      const clr = e.target.closest?.(".mf-clear");
+      if (clr) { const d = clr.closest(".mf"); d.querySelectorAll("input").forEach((i) => (i.checked = false)); refresh(d); d.dispatchEvent(new Event("input", { bubbles: true })); return; }
+      document.querySelectorAll(".mf[open]").forEach((d) => { if (!d.contains(e.target)) d.open = false; });
+    });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".mf[open]").forEach((d) => (d.open = false)); });
+  }
+</script>
