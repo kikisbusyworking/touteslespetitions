@@ -22,11 +22,23 @@ const { id, all, plural, options, checked = [] } = Astro.props;
   .mf-panel input { width:18px; height:18px; accent-color:var(--accent); flex:none; margin:0; }
   .mf-panel .dot { margin:0; }
   .mf-clear { display:block; width:100%; text-align:left; border:0; border-top:1px solid var(--line); background:none; padding:10px 14px; color:var(--accent); font:inherit; font-size:.9rem; cursor:pointer; }
+  .rel-h { list-style:none; margin:30px 0 2px; }
+  .rel-h h2 { font-size:1.35rem; margin:0; }
   @media (max-width:639px) { .mf:nth-child(even) .mf-panel { left:auto; right:0; } }
 </style>
 <script is:inline>
   if (!window.__mf) {
     window.__mf = true;
+    window.relatedApply = (list, cards, shown, themes, active) => {
+      list.querySelectorAll(".rel-h").forEach((h) => h.remove());
+      if (!active) return;
+      const set = new Set(themes.length ? themes : shown.flatMap((c) => c.dataset.themes.split("|")));
+      const rel = cards.filter((c) => !shown.includes(c) && c.dataset.themes.split("|").some((x) => set.has(x))).sort((a, b) => b.dataset.sig - a.dataset.sig).slice(0, 6);
+      if (!rel.length) return;
+      const h = document.createElement("li"); h.className = "rel-h"; h.innerHTML = "<h2>Dans le même thème</h2>";
+      list.appendChild(h);
+      rel.forEach((c) => { c.hidden = false; list.appendChild(c); });
+    };
     window.mfVal = (id) => [...document.querySelectorAll("#" + id + " input:checked")].map((i) => i.value);
     const refresh = (d) => {
       const on = [...d.querySelectorAll("input:checked")];

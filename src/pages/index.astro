@@ -114,6 +114,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
       cards.forEach((c) => (c.hidden = !shown.includes(c)));
       shown.sort((a, b) => sort === "sig" ? b.dataset.sig - a.dataset.sig : b.dataset.date.localeCompare(a.dataset.date));
       shown.forEach((c) => list.appendChild(c));
+      relatedApply(list, cards, shown, th, !!(th.length || sc.length || so.length));
       $("count").textContent = shown.length + (shown.length > 1 ? " pétitions" : " pétition");
       $("empty").hidden = shown.length > 0;
       $("featured").hidden = !!(q || th.length || sc.length || so.length);

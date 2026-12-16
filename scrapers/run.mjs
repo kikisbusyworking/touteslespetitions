@@ -5,6 +5,7 @@ import { readFile, writeFile } from "node:fs/promises";
 const read = async (p, fallback) => { try { return JSON.parse(await readFile(p, "utf8")); } catch { return fallback; } };
 
 const orgs = await read("src/data/orgs.json", []);
+const manual = await read("src/data/manual.json", []);
 const overrides = await read("src/data/overrides.json", {});
 const previous = await read("src/data/petitions.json", { petitions: [], status: {} });
 
@@ -27,6 +28,7 @@ for (const org of orgs.filter((o) => o.scraper)) {
   }
 }
 
+all.push(...manual);
 all = all.map((p) => ({ ...p, ...(overrides[p.id] || {}) }));
 all.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 

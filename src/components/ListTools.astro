@@ -37,6 +37,7 @@ const scopes = [...new Set(allPetitions.map((p) => p.scope))].filter(Boolean);
       cards.forEach((c) => (c.hidden = !shown.includes(c)));
       shown.sort((a, b) => sort === "date" ? b.dataset.date.localeCompare(a.dataset.date) : (b.dataset.sig - a.dataset.sig || b.dataset.date.localeCompare(a.dataset.date)));
       shown.forEach((c) => list.appendChild(c));
+      window.relatedApply(list, cards, shown, th, !!(th.length || so.length || sc.length));
       document.getElementById("tcount").textContent = shown.length + (shown.length > 1 ? " pétitions" : " pétition");
     }
     document.getElementById("tools").addEventListener("input", apply);

@@ -37,5 +37,14 @@
       "climat-energie"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "fondation-des-femmes",
+    "name": "Fondation des femmes",
+    "url": "https://fondationdesfemmes.org/",
+    "defaultThemes": [
+      "droits-des-femmes"
+    ],
+    "defaultScope": "France"
   }
 ]
