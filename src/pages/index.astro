@@ -119,7 +119,8 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
       $("featured").hidden = !!(q || th.length || sc.length || so.length);
     }
     ["q", "theme", "scope", "source", "sort"].forEach((id) => $(id).addEventListener("input", apply));
-    const q0 = new URLSearchParams(location.search).get("q"); if (q0) $("q").value = q0;
+    const sp = new URLSearchParams(location.search), q0 = sp.get("q"); if (q0) $("q").value = q0;
+    [["theme", "theme"], ["scope", "scope"], ["source", "source"]].forEach(([k, id]) => { const v = (sp.get(k) || "").split(",").filter(Boolean); document.querySelectorAll("#" + id + " input").forEach((i) => (i.checked = v.includes(i.value))); });
     apply();
   </script>
 </Base>
