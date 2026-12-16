@@ -1,23 +1,33 @@
 ---
 import MultiFilter from "./MultiFilter.astro";
-const { petitions, showSource = true, showTheme = false, themes = [] } = Astro.props;
-const uniq = (a) => [...new Set(a)].filter(Boolean);
-const scopes = uniq(petitions.map((p) => p.scope));
-const srcs = uniq(petitions.map((p) => p.orgSlug)).map((id) => ({ id, name: petitions.find((p) => p.orgSlug === id).orgName }));
+import PetitionCard from "./PetitionCard.astro";
+import { petitions as allPetitions, themes, sources } from "../lib/petitions.js";
+// preset : filtre pré-coché selon la page (thème ou association). Les autres pétitions sont
+// embarquées dans un <template> inerte et ne s'ajoutent à la liste que si on élargit les filtres.
+const { petitions, preset = {} } = Astro.props;
+const shown = new Set(petitions.map((p) => p.slug));
+const extras = allPetitions.filter((p) => !shown.has(p.slug));
+const scopes = [...new Set(allPetitions.map((p) => p.scope))].filter(Boolean);
 ---
 <form class="tools" id="tools" onsubmit="return false">
+  <MultiFilter id="t-theme" all="Thèmes" plural="thèmes" checked={preset.theme ? [preset.theme] : []} options={themes.map((x) => ({ value: x.slug, label: x.name, color: x.color }))} />
+  <MultiFilter id="t-scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
+  <MultiFilter id="t-source" all="Associations" plural="associations" checked={preset.source ? [preset.source] : []} options={sources.map((o) => ({ value: o.id, label: o.name }))} />
   <select id="t-sort" aria-label="Tri"><option value="sig">Plus signées</option><option value="date">Plus récentes</option></select>
-  {showTheme && <MultiFilter id="t-theme" all="Thèmes" plural="thèmes" options={themes.map((x) => ({ value: x.slug, label: x.name, color: x.color }))} />}
-  {showSource && srcs.length > 1 && <MultiFilter id="t-source" all="Associations" plural="associations" options={srcs.map((s) => ({ value: s.id, label: s.name }))} />}
-  {scopes.length > 1 && <MultiFilter id="t-scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />}
 </form>
+<p class="tcount" id="tcount" aria-live="polite"></p>
+<template id="extra-cards">{extras.map((p) => <PetitionCard p={p} />)}</template>
 <style is:global>
-  .tools { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
-  .tools > select { flex:1; min-width:150px; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
+  .tools { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin:0 0 8px; }
+  @media (min-width:640px) { .tools { grid-template-columns:repeat(4,1fr); } }
+  .tools > select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
+  .tcount { color:var(--muted); font-size:.85rem; margin:0 0 12px; }
 </style>
 <script is:inline>
   document.addEventListener("DOMContentLoaded", () => {
     const list = document.querySelector(".list"); if (!list) return;
+    const tpl = document.getElementById("extra-cards");
+    if (tpl) list.append(...[...tpl.content.children].map((c) => { c.hidden = true; return c; }));
     const cards = [...list.children];
     const g = (id) => document.getElementById(id)?.value || "";
     const m = (id) => (window.mfVal ? window.mfVal(id) : []);
@@ -27,7 +37,9 @@ const srcs = uniq(petitions.map((p) => p.orgSlug)).map((id) => ({ id, name: peti
       cards.forEach((c) => (c.hidden = !shown.includes(c)));
       shown.sort((a, b) => sort === "date" ? b.dataset.date.localeCompare(a.dataset.date) : (b.dataset.sig - a.dataset.sig || b.dataset.date.localeCompare(a.dataset.date)));
       shown.forEach((c) => list.appendChild(c));
+      document.getElementById("tcount").textContent = shown.length + (shown.length > 1 ? " pétitions" : " pétition");
     }
     document.getElementById("tools").addEventListener("input", apply);
+    apply();
   });
 </script>

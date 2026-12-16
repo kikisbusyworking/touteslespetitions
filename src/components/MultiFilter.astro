@@ -1,11 +1,11 @@
 ---
-const { id, all, plural, options } = Astro.props;
+const { id, all, plural, options, checked = [] } = Astro.props;
 ---
 <details class="mf" id={id} data-all={all} data-plural={plural}>
   <summary>{all}</summary>
   <div class="mf-panel">
     {options.map((o) => (
-      <label><input type="checkbox" value={o.value} />{o.color && <span class="dot" style={`--c:${o.color}`}></span>}<span>{o.label}</span></label>
+      <label><input type="checkbox" value={o.value} checked={checked.includes(o.value)} />{o.color && <span class="dot" style={`--c:${o.color}`}></span>}<span>{o.label}</span></label>
     ))}
     <button type="button" class="mf-clear">Tout effacer</button>
   </div>
@@ -33,6 +33,7 @@ const { id, all, plural, options } = Astro.props;
       d.classList.toggle("on", on.length > 0);
       d.querySelector("summary").textContent = on.length === 0 ? d.dataset.all : on.length === 1 ? on[0].nextElementSibling.nextElementSibling?.textContent || on[0].parentElement.textContent : on.length + " " + d.dataset.plural;
     };
+    document.addEventListener("DOMContentLoaded", () => document.querySelectorAll(".mf").forEach(refresh));
     document.addEventListener("change", (e) => { const d = e.target.closest?.(".mf"); if (d) refresh(d); });
     document.addEventListener("click", (e) => {
       const clr = e.target.closest?.(".mf-clear");

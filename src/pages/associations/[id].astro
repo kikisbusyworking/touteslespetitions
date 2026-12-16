@@ -18,7 +18,7 @@ const orgThemes = themes.filter((t) => list.some((p) => p.themes.some((x) => x.s
   <h1>Pétitions de {o.name}</h1>
   <p class="lead">{list.length} {list.length > 1 ? "pétitions" : "pétition"}{total > 0 && <>, {nf.format(total)} signatures au total</>}. <a href={o.url} target="_blank" rel="noopener">Site de l’association</a></p>
   {orgThemes.length > 0 && <p class="ths">{orgThemes.map((t) => <a class="pill" style={`--c:${t.color}`} href={`/themes/${t.slug}/`}><span class="dot"></span>{t.name}</a>)}</p>}
-  <ListTools petitions={list} showSource={false} showTheme={orgThemes.length > 1} themes={orgThemes} />
+  <ListTools petitions={list} preset={{ source: o.id }} />
   <ul class="list">{list.map((p) => <PetitionCard p={p} />)}</ul>
   </div>
   <style>.crumbs { font-size:.85rem; color:var(--muted); margin:16px 0 4px; } .ths { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }  .narrow { max-width:860px; }</style>
