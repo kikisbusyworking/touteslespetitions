@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-16T22:24:47.560Z",
+  "generatedAt": "2026-12-17T05:52:52.001Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-16T22:24:39.053Z"
+      "at": "2026-12-17T05:52:41.996Z"
     },
     "amnesty": {
       "ok": true,
-      "count": 14,
-      "at": "2026-12-16T22:24:43.183Z"
+      "count": 11,
+      "at": "2026-12-17T05:52:45.822Z"
     },
     "l214": {
       "ok": true,
-      "count": 11,
-      "at": "2026-12-16T22:24:44.914Z"
+      "count": 12,
+      "at": "2026-12-17T05:52:48.403Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-16T22:24:47.546Z"
+      "at": "2026-12-17T05:52:51.974Z"
     }
   },
   "petitions": [
@@ -28,8 +28,17 @@
       "org": "l214",
       "title": "Non aux projets de fermes usines de saumons en France",
       "url": "https://www.l214.com/agir/stop-fermes-usines-saumons/",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "summary": "2 fermes-usines de saumons menacent de voir le jour en France. Agissons avec L214, mobilisons nous contre les projets d’élevages intensifs.",
+      "signatures": null
+    },
+    {
+      "id": "l214:enquetes-2026-foie-gras-barville",
+      "org": "l214",
+      "title": "Fermons cette salle de gavage insalubre !",
+      "url": "https://www.l214.com/enquetes/2026/foie-gras-barville/",
+      "date": "2026-12-16",
+      "summary": "🚨 La situation sanitaire sur place est désastreuse et les conditions d’enfermement des canards sont catastrophiques... Signez la pétition !",
       "signatures": null
     },
     {
@@ -70,7 +79,7 @@
       "url": "https://petitions.bloomassociation.org/fr/measure-33m",
       "date": "2026-11-02",
       "summary": "Seulement 1% des navires de l’UE capturent 55 % des poissons. Exigeons l’adoption de la Mesure 33 et le démantèlement des navires de plus de 33 mètres",
-      "signatures": 901,
+      "signatures": 902,
       "scope": "Europe",
       "themes": [
         "oceans-peche"
@@ -86,13 +95,13 @@
       "signatures": null
     },
     {
-      "id": "amnesty:mazarihazir-chattha",
+      "id": "amnesty:ayachi-hammami",
       "org": "amnesty",
-      "title": "Liberté pour un couple d’avocat·es emprisonné·es au Pakistan !",
-      "url": "https://www.amnesty.fr/petitions/mazarihazir-chattha/",
-      "date": "2026-10-26",
-      "summary": "Imaan Mazari-Hazir et Hadi Ali Chattha ont consacré leur vie à la défense des droits humains. Ils sont aujourd'hui emprisonnés pour avoir osé critiquer l’armée pakistanaise et ont écopé de longues peines de prison. Signez pour demander…",
-      "signatures": 44772
+      "title": "Liberté pour Ayachi Hammami, avocat tunisien emprisonné pour avoir fait son métier",
+      "url": "https://www.amnesty.fr/petitions/ayachi-hammami/",
+      "date": "2026-10-21",
+      "summary": "Le 2 décembre 2025, Ayachi Hammami, est interpellé à son domicile. Il est envoyé en prison après avoir été condamné en appel à cinq ans d'emprisonnement. Il doit être libéré !",
+      "signatures": 43819
     },
     {
       "id": "amnesty:humphrey-polepole",
@@ -104,22 +113,13 @@
       "signatures": 43029
     },
     {
-      "id": "amnesty:daria-egereva",
+      "id": "amnesty:rokiatou-doumbia",
       "org": "amnesty",
-      "title": "Liberté pour Daria Egereva, militante emprisonnée en Russie pour avoir défendu les droits des peuples autochtones",
-      "url": "https://www.amnesty.fr/petitions/daria-egereva/",
-      "date": "2026-10-21",
-      "summary": "Daria Egereva risque jusqu’à 20 ans de prison pour son militantisme en faveur des peuples autochtones et de la justice climatique. Elle doit être libérée !",
-      "signatures": 43237
-    },
-    {
-      "id": "amnesty:ayachi-hammami",
-      "org": "amnesty",
-      "title": "Liberté pour Ayachi Hammami, avocat tunisien emprisonné pour avoir fait son métier",
-      "url": "https://www.amnesty.fr/petitions/ayachi-hammami/",
-      "date": "2026-10-21",
-      "summary": "Le 2 décembre 2025, Ayachi Hammami, est interpellé à son domicile. Il est envoyé en prison après avoir été condamné en appel à cinq ans d'emprisonnement. Il doit être libéré !",
-      "signatures": 43819
+      "title": "Liberté pour Rokiatou Doumbia, en prison pour avoir critiqué l’inflation et l’insécurité au Mali",
+      "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
+      "date": "2026-10-16",
+      "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
+      "signatures": 48446
     },
     {
       "id": "amnesty:owen-chow",
@@ -129,24 +129,6 @@
       "date": "2026-10-16",
       "summary": "Owen Chow a été emprisonné et placé à l'isolement pour avoir milité pacifiquement contre la mainmise de la Chine sur Hong Kong.",
       "signatures": 46770
-    },
-    {
-      "id": "amnesty:ruth-lopez",
-      "org": "amnesty",
-      "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
-      "url": "https://www.amnesty.fr/petitions/ruth-lopez/",
-      "date": "2026-10-16",
-      "summary": "Ruth López est une avocate, enseignante et défenseure des droits humains salvadorienne, actuellement en détention provisoire pour avoir dénoncé la corruption dans son pays.",
-      "signatures": 45772
-    },
-    {
-      "id": "amnesty:rokiatou-doumbia",
-      "org": "amnesty",
-      "title": "Liberté pour Rokiatou Doumbia, en prison pour avoir critiqué l’inflation et l’insécurité au Mali",
-      "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
-      "date": "2026-10-16",
-      "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
-      "signatures": 48446
     },
     {
       "id": "greenpeace:petition-hexane",
