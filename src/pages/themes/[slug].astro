@@ -10,7 +10,7 @@ export function getStaticPaths() {
 }
 const { t } = Astro.props;
 const list = [...t.petitions].sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0) || b.date.localeCompare(a.date));
-const last = list.reduce((m, p) => (p.date > m ? p.date : m), "");
+const last = list.reduce((m, p) => (!p.dateUnknown && p.date > m ? p.date : m), "");
 const near = themes.filter((x) => x.slug !== t.slug)
   .map((x) => ({ x, n: list.filter((p) => p.themes.some((y) => y.slug === x.slug)).length }))
   .filter((o) => o.n > 0).sort((a, b) => b.n - a.n).slice(0, 3).map((o) => o.x);

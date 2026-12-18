@@ -160,5 +160,34 @@
       "animaux",
       "consommation-sante"
     ]
+  },
+  "wwf:sauver-les-baleines-de-mediterranee": {
+    "themes": [
+      "oceans-peche",
+      "animaux"
+    ]
+  },
+  "wwf:petition-pour-la-protection-des-tortues-marines": {
+    "themes": [
+      "oceans-peche",
+      "animaux"
+    ]
+  },
+  "wwf:le-loup-doit-rester-une-espece-protegee": {
+    "themes": [
+      "animaux"
+    ]
+  },
+  "foodwatch:petition-ni-ceta-ni-mercosur": {
+    "themes": [
+      "consommation-sante",
+      "democratie"
+    ]
+  },
+  "trente-millions:35-pour-la-reconnaissance-de-la-personnalite-juridique-de-lanimal": {
+    "themes": [
+      "animaux",
+      "droits-humains"
+    ]
   }
 }

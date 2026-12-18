@@ -46,5 +46,46 @@
       "droits-des-femmes"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "wwf",
+    "name": "WWF France",
+    "url": "https://www.wwf.fr/",
+    "scraper": "wwf",
+    "defaultThemes": [
+      "climat-energie"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "medecins-du-monde",
+    "name": "Médecins du Monde",
+    "url": "https://www.medecinsdumonde.org/",
+    "scraper": "medecinsdumonde",
+    "defaultThemes": [
+      "consommation-sante",
+      "droits-humains"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "trente-millions",
+    "name": "30 Millions d’Amis",
+    "url": "https://www.30millionsdamis.fr/",
+    "scraper": "trente-millions",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "foodwatch",
+    "name": "foodwatch France",
+    "url": "https://www.foodwatch.org/fr/",
+    "scraper": "foodwatch",
+    "defaultThemes": [
+      "consommation-sante"
+    ],
+    "defaultScope": "France"
   }
 ]

@@ -13,10 +13,10 @@ const { p } = Astro.props;
     <a class="org" href={`/associations/${p.orgSlug}/`}>{p.orgName}</a>
     {p.scope && <span class="badge">{p.scope}</span>}
     {p.themes[0] && <a class="pill" style={`--c:${p.themes[0].color}`} href={`/themes/${p.themes[0].slug}/`}><span class="dot"></span>{p.themes[0].name}</a>}
-    <span>{fmtDate(p.date)}</span>
+    {!p.dateUnknown && <span>{fmtDate(p.date)}</span>}
   </div>
   <h2><a href={`/petitions/${p.slug}/`}>{p.title}</a></h2>
-  <p class="sum">{p.summary}</p>
+  {p.summary && <p class="sum">{p.summary}</p>}
   <div class="foot-card">
     {p.signatures != null && <strong>{nf.format(p.signatures)} signatures</strong>}
     <a class="btn" href={p.url} target="_blank" rel="noopener">Voir et signer chez {p.orgName}</a>

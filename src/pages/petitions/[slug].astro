@@ -23,10 +23,10 @@ const desc = `${p.summary} Pétition de ${p.orgName}${p.signatures != null ? `, 
   <div class="meta">
     <a class="org" href={`/associations/${p.orgSlug}/`}>{p.orgName}</a>
     {p.scope && <span class="badge">{p.scope}</span>}
-    <span>Publiée le {fmtDate(p.date)}</span>
+    {!p.dateUnknown && <span>Publiée le {fmtDate(p.date)}</span>}
   </div>
   <h1>{p.title}</h1>
-  <p class="sum">{p.summary}</p>
+  {p.summary && <p class="sum">{p.summary}</p>}
   {p.signatures != null && <p class="big"><strong>{nf.format(p.signatures)}</strong> signatures au dernier relevé</p>}
   <p><a class="btn" href={p.url} target="_blank" rel="noopener">Lire et signer chez {p.orgName}</a></p>
   <p class="note">La pétition est hébergée par {p.orgName} : la signature se fait sur leur site, nous ne collectons aucune donnée.</p>

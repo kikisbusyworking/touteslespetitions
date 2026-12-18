@@ -1,25 +1,45 @@
 {
-  "generatedAt": "2026-12-18T09:46:00.639Z",
+  "generatedAt": "2026-12-18T10:00:56.956Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-18T09:45:52.538Z"
+      "at": "2026-12-18T10:00:46.513Z"
     },
     "amnesty": {
       "ok": true,
-      "count": 14,
-      "at": "2026-12-18T09:45:55.633Z"
+      "count": 11,
+      "at": "2026-12-18T10:00:49.633Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-18T09:45:57.768Z"
+      "at": "2026-12-18T10:00:49.982Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-18T09:46:00.627Z"
+      "at": "2026-12-18T10:00:52.720Z"
+    },
+    "wwf": {
+      "ok": true,
+      "count": 5,
+      "at": "2026-12-18T10:00:53.859Z"
+    },
+    "medecins-du-monde": {
+      "ok": true,
+      "count": 1,
+      "at": "2026-12-18T10:00:55.657Z"
+    },
+    "trente-millions": {
+      "ok": true,
+      "count": 18,
+      "at": "2026-12-18T10:00:56.045Z"
+    },
+    "foodwatch": {
+      "ok": true,
+      "count": 6,
+      "at": "2026-12-18T10:00:56.944Z"
     }
   },
   "petitions": [
@@ -39,6 +59,15 @@
       "url": "https://www.l214.com/enquetes/2026/foie-gras-barville/",
       "date": "2026-12-16",
       "summary": "🚨 La situation sanitaire sur place est désastreuse et les conditions d’enfermement des canards sont catastrophiques... Signez la pétition !",
+      "signatures": null
+    },
+    {
+      "id": "medecins-du-monde:se-soigner-en-france-un-droit-pour-tous",
+      "org": "medecins-du-monde",
+      "title": "L'accès aux soins, un droit pour tous",
+      "url": "https://www.medecinsdumonde.org/petition/se-soigner-en-france-un-droit-pour-tous/",
+      "date": "2026-12-14",
+      "summary": "85 % des personnes reçues par Médecins du Monde n'ont aucune couverture maladie effective. Signez la pétition pour un accès aux soins universel.",
       "signatures": null
     },
     {
@@ -131,33 +160,6 @@
       "signatures": 43332
     },
     {
-      "id": "amnesty:owen-chow",
-      "org": "amnesty",
-      "title": "Liberté pour Owen Chow, condamné à plus de 12 ans de prison pour avoir défendu la démocratie à Hong Kong",
-      "url": "https://www.amnesty.fr/petitions/owen-chow/",
-      "date": "2026-10-16",
-      "summary": "Owen Chow a été emprisonné et placé à l'isolement pour avoir milité pacifiquement contre la mainmise de la Chine sur Hong Kong.",
-      "signatures": 46865
-    },
-    {
-      "id": "amnesty:rokiatou-doumbia",
-      "org": "amnesty",
-      "title": "Liberté pour Rokiatou Doumbia, en prison pour avoir critiqué l’inflation et l’insécurité au Mali",
-      "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
-      "date": "2026-10-16",
-      "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
-      "signatures": 48539
-    },
-    {
-      "id": "amnesty:ruth-lopez",
-      "org": "amnesty",
-      "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
-      "url": "https://www.amnesty.fr/petitions/ruth-lopez/",
-      "date": "2026-10-16",
-      "summary": "Ruth López est une avocate, enseignante et défenseure des droits humains salvadorienne, actuellement en détention provisoire pour avoir dénoncé la corruption dans son pays.",
-      "signatures": 45874
-    },
-    {
       "id": "greenpeace:petition-hexane",
       "org": "greenpeace",
       "title": "Scandale sanitaire : STOP à l’hexane dans notre alimentation",
@@ -217,6 +219,15 @@
       ]
     },
     {
+      "id": "trente-millions:pour-linterdiction-ferme-et-definitive-des-salons-du-chiot-et-du-chaton",
+      "org": "trente-millions",
+      "title": "Pour l'interdiction ferme et définitive des salons du chiot et du chaton",
+      "url": "https://www.30millionsdamis.fr/petition/pour-linterdiction-ferme-et-definitive-des-salons-du-chiot-et-du-chaton/",
+      "date": "2026-09-14",
+      "summary": "",
+      "signatures": 40253
+    },
+    {
       "id": "l214:enquetes-2026-abattoir-perpignan",
       "org": "l214",
       "title": "Fermons l’abattoir de Perpignan",
@@ -232,6 +243,41 @@
       "url": "https://www.l214.com/enquetes/2026/charnier-elevage-cochons-eureden/",
       "date": "2026-08-10",
       "summary": "Un charnier découvert dans un élevage de cochons Eureden des Côtes-d'Armor : pour éviter que cette hécatombe continue, signez la pétition.",
+      "signatures": null
+    },
+    {
+      "id": "wwf:sauver-les-baleines-de-mediterranee",
+      "org": "wwf",
+      "title": "Sauver les baleines de Méditerranée",
+      "url": "https://www.wwf.fr/petition/sauver-les-baleines-de-mediterranee",
+      "date": "2026-07-16",
+      "summary": "D’ici 2100, les baleines pourraient disparaître de Méditerranée.En cause, les collisions avec des navires. Alors même qu'en réduisant la vitesse sous les 10 nœuds, le risque de mortalité devient quasi nul.",
+      "signatures": null,
+      "themes": [
+        "oceans-peche",
+        "animaux"
+      ]
+    },
+    {
+      "id": "wwf:petition-pour-la-protection-des-tortues-marines",
+      "org": "wwf",
+      "title": "Pétition pour la protection des tortues marines",
+      "url": "https://www.wwf.fr/petition/petition-pour-la-protection-des-tortues-marines",
+      "date": "2026-07-16",
+      "summary": "",
+      "signatures": null,
+      "themes": [
+        "oceans-peche",
+        "animaux"
+      ]
+    },
+    {
+      "id": "wwf:together4forests-une-loi-contre-la-deforestation",
+      "org": "wwf",
+      "title": "#Together4Forests : une loi contre la déforestation",
+      "url": "https://www.wwf.fr/petition/together4forests-une-loi-contre-la-deforestation",
+      "date": "2026-07-16",
+      "summary": "",
       "signatures": null
     },
     {
@@ -276,6 +322,27 @@
       ]
     },
     {
+      "id": "wwf:le-loup-doit-rester-une-espece-protegee",
+      "org": "wwf",
+      "title": "Le loup doit rester une espèce protégée !",
+      "url": "https://www.wwf.fr/petition/le-loup-doit-rester-une-espece-protegee",
+      "date": "2026-05-27",
+      "summary": "",
+      "signatures": null,
+      "themes": [
+        "animaux"
+      ]
+    },
+    {
+      "id": "wwf:l-appel-pour-la-nature-call4nature",
+      "org": "wwf",
+      "title": "L'Appel pour la Nature #Call4Nature",
+      "url": "https://www.wwf.fr/petition/l-appel-pour-la-nature-call4nature",
+      "date": "2026-04-30",
+      "summary": "En avril 2019, l’IPBES dévoilait un nouveau rapport alarmant sur l’état de la biodiversité dans le monde ! C’est pourquoi le WWF appelait à se mobiliser pour préserver la vie sauvage.",
+      "signatures": null
+    },
+    {
       "id": "l214:enquetes-2026-truies-maternite-eureden",
       "org": "l214",
       "title": "Maternité porcine XXL Eureden : stop à ces sévices !",
@@ -306,6 +373,15 @@
       ]
     },
     {
+      "id": "trente-millions:28-pour-la-fermeture-des-fermes-a-fourrure-en-europe",
+      "org": "trente-millions",
+      "title": "Pour la fermeture des fermes à fourrure en Europe",
+      "url": "https://www.30millionsdamis.fr/petition/28-pour-la-fermeture-des-fermes-a-fourrure-en-europe/",
+      "date": "2026-03-04",
+      "summary": "",
+      "signatures": 345895
+    },
+    {
       "id": "greenpeace:petition-stop-plastique",
       "org": "greenpeace",
       "title": "Stop à la pollution plastique - Signez la pétition !",
@@ -317,6 +393,15 @@
         "climat-energie",
         "consommation-sante"
       ]
+    },
+    {
+      "id": "trente-millions:42-accelerons-la-fin-de-la-captivite-des-animaux-sauvages-a-des-fins-commerciales",
+      "org": "trente-millions",
+      "title": "Accélérons la fin de la captivité des animaux sauvages à des fins commerciales",
+      "url": "https://www.30millionsdamis.fr/petition/42-accelerons-la-fin-de-la-captivite-des-animaux-sauvages-a-des-fins-commerciales/",
+      "date": "2026-02-17",
+      "summary": "",
+      "signatures": 16238
     },
     {
       "id": "bloom:ingerence-americaine-europe",
@@ -369,6 +454,24 @@
       ]
     },
     {
+      "id": "trente-millions:47-mettre-fin-au-trafic-despeces-sauvages",
+      "org": "trente-millions",
+      "title": "Mettre fin au trafic d'espèces sauvages",
+      "url": "https://www.30millionsdamis.fr/petition/47-mettre-fin-au-trafic-despeces-sauvages/",
+      "date": "2025-11-12",
+      "summary": "",
+      "signatures": 5027
+    },
+    {
+      "id": "trente-millions:39-pour-instaurer-un-permis-de-detention-dun-animal-de-compagnie",
+      "org": "trente-millions",
+      "title": "Pour instaurer un permis de détention d’un animal de compagnie",
+      "url": "https://www.30millionsdamis.fr/petition/39-pour-instaurer-un-permis-de-detention-dun-animal-de-compagnie/",
+      "date": "2025-11-07",
+      "summary": "",
+      "signatures": 266073
+    },
+    {
       "id": "amnesty:exigez-titres-sejour-stables-travailleurs-etrangers",
       "org": "amnesty",
       "title": "« Sans ce papier, je perds tout » : exigez des titres de séjour stables pour les travailleur·se·s étranger·e·s en France !",
@@ -381,6 +484,19 @@
         "social-travail"
       ],
       "scope": "France"
+    },
+    {
+      "id": "trente-millions:35-pour-la-reconnaissance-de-la-personnalite-juridique-de-lanimal",
+      "org": "trente-millions",
+      "title": "Pour la reconnaissance de la personnalité juridique de l’animal",
+      "url": "https://www.30millionsdamis.fr/petition/35-pour-la-reconnaissance-de-la-personnalite-juridique-de-lanimal/",
+      "date": "2025-10-23",
+      "summary": "",
+      "signatures": 275920,
+      "themes": [
+        "animaux",
+        "droits-humains"
+      ]
     },
     {
       "id": "amnesty:mobilises-pour-les-droits-humains",
@@ -413,6 +529,15 @@
       "themes": [
         "climat-energie"
       ]
+    },
+    {
+      "id": "trente-millions:31-pour-labolition-definitive-de-la-corrida-en-france",
+      "org": "trente-millions",
+      "title": "Pour l’abolition définitive de la corrida en France",
+      "url": "https://www.30millionsdamis.fr/petition/31-pour-labolition-definitive-de-la-corrida-en-france/",
+      "date": "2025-04-22",
+      "summary": "",
+      "signatures": 426040
     },
     {
       "id": "bloom:fossilfuelsubsidies",
@@ -546,6 +671,105 @@
       ]
     },
     {
+      "id": "trente-millions:45-pour-une-interdiction-de-la-vente-en-animalerie-de-tous-les-animaux",
+      "org": "trente-millions",
+      "title": "Pour une interdiction de la vente en animalerie de TOUS les animaux",
+      "url": "https://www.30millionsdamis.fr/petition/45-pour-une-interdiction-de-la-vente-en-animalerie-de-tous-les-animaux/",
+      "date": "2022-09-07",
+      "summary": "",
+      "signatures": 35192
+    },
+    {
+      "id": "trente-millions:44-pour-harmoniser-les-tarifs-de-sterilisation-et-didentification-des-animaux",
+      "org": "trente-millions",
+      "title": "Pour harmoniser les tarifs de stérilisation et d’identification des animaux",
+      "url": "https://www.30millionsdamis.fr/petition/44-pour-harmoniser-les-tarifs-de-sterilisation-et-didentification-des-animaux/",
+      "date": "2022-09-05",
+      "summary": "",
+      "signatures": 7322
+    },
+    {
+      "id": "trente-millions:23-protegeons-les-animaux-sauvages-libres-contre-les-actes-de-cruaute",
+      "org": "trente-millions",
+      "title": "Protégeons les animaux sauvages libres contre les actes de cruauté",
+      "url": "https://www.30millionsdamis.fr/petition/23-protegeons-les-animaux-sauvages-libres-contre-les-actes-de-cruaute/",
+      "date": "2022-07-06",
+      "summary": "",
+      "signatures": 179148
+    },
+    {
+      "id": "trente-millions:33-pour-labolition-de-la-chasse-a-courre",
+      "org": "trente-millions",
+      "title": "Pour l'abolition de la chasse à courre",
+      "url": "https://www.30millionsdamis.fr/petition/33-pour-labolition-de-la-chasse-a-courre/",
+      "date": "2022-07-06",
+      "summary": "",
+      "signatures": 263375
+    },
+    {
+      "id": "trente-millions:41-interdisons-la-venerie-sous-terre",
+      "org": "trente-millions",
+      "title": "Interdisons la vénerie sous terre",
+      "url": "https://www.30millionsdamis.fr/petition/41-interdisons-la-venerie-sous-terre/",
+      "date": "2022-07-06",
+      "summary": "",
+      "signatures": 11538
+    },
+    {
+      "id": "trente-millions:27-pour-une-interdiction-definitive-de-lexperimentation-animale",
+      "org": "trente-millions",
+      "title": "Pour une interdiction définitive de l’expérimentation animale",
+      "url": "https://www.30millionsdamis.fr/petition/27-pour-une-interdiction-definitive-de-lexperimentation-animale/",
+      "date": "2022-07-06",
+      "summary": "",
+      "signatures": 327265
+    },
+    {
+      "id": "trente-millions:26-contre-labattage-sans-etourdissement-des-animaux-de-ferme",
+      "org": "trente-millions",
+      "title": "Contre l'abattage sans étourdissement des animaux de ferme",
+      "url": "https://www.30millionsdamis.fr/petition/26-contre-labattage-sans-etourdissement-des-animaux-de-ferme/",
+      "date": "2022-07-06",
+      "summary": "",
+      "signatures": 232370
+    },
+    {
+      "id": "trente-millions:34-ete-pour-la-suspension-des-transports-danimaux-de-boucherie",
+      "org": "trente-millions",
+      "title": "Été : Pour la suspension des transports d'animaux de boucherie",
+      "url": "https://www.30millionsdamis.fr/petition/34-ete-pour-la-suspension-des-transports-danimaux-de-boucherie/",
+      "date": "2022-07-06",
+      "summary": "",
+      "signatures": 88050
+    },
+    {
+      "id": "trente-millions:40-pour-un-week-end-sans-chasse",
+      "org": "trente-millions",
+      "title": "Pour un week-end sans chasse",
+      "url": "https://www.30millionsdamis.fr/petition/40-pour-un-week-end-sans-chasse/",
+      "date": "2022-07-06",
+      "summary": "",
+      "signatures": 39326
+    },
+    {
+      "id": "trente-millions:21-contre-le-plumage-des-oies-vivantes",
+      "org": "trente-millions",
+      "title": "Contre le plumage des oies vivantes",
+      "url": "https://www.30millionsdamis.fr/petition/21-contre-le-plumage-des-oies-vivantes/",
+      "date": "2022-07-06",
+      "summary": "",
+      "signatures": 168053
+    },
+    {
+      "id": "trente-millions:18-sauvons-les-galgos",
+      "org": "trente-millions",
+      "title": "Sauvons les galgos",
+      "url": "https://www.30millionsdamis.fr/petition/18-sauvons-les-galgos/",
+      "date": "2022-07-06",
+      "summary": "",
+      "signatures": 276235
+    },
+    {
       "id": "bloom:protect-mpa",
       "org": "bloom",
       "title": "Pour des aires marines VRAIMENT protégées",
@@ -557,6 +781,70 @@
         "oceans-peche"
       ],
       "scope": "France"
+    },
+    {
+      "id": "foodwatch:petition-non-a-l-aspartame-dans-nos-aliments-et-nos-boissons-e951-yuka-ligue-cancer",
+      "org": "foodwatch",
+      "title": "Non à l'aspartame dans nos aliments et boissons !",
+      "url": "https://www.foodwatch.org/fr/sinformer/nos-campagnes/alimentation-et-sante/additifs/petition-non-a-l-aspartame-dans-nos-aliments-et-nos-boissons-e951-yuka-ligue-cancer",
+      "date": "1970-01-01",
+      "summary": "foodwatch, La Ligue contre le cancer et Yuka s’associent pour exiger l’interdiction européenne de l'aspartame dans nos aliments et nos boissons.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "foodwatch:petition-stop-aux-nitrites-ajoutes-dans-notre-alimentation",
+      "org": "foodwatch",
+      "title": "Stop aux nitrites ajoutés dans notre alimentation",
+      "url": "https://www.foodwatch.org/fr/sinformer/nos-campagnes/alimentation-et-sante/additifs/petition-stop-aux-nitrites-ajoutes-dans-notre-alimentation",
+      "date": "1970-01-01",
+      "summary": "Signez la pétition !",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "foodwatch:petition-derives-de-petrole-dans-nos-aliments-non-aux-huiles-minerales",
+      "org": "foodwatch",
+      "title": "Dérivés de pétrole dans nos aliments :  non aux huiles minérales !",
+      "url": "https://www.foodwatch.org/fr/sinformer/nos-campagnes/alimentation-et-sante/contaminants/hydrocarbures-huiles-minerales/petition-derives-de-petrole-dans-nos-aliments-non-aux-huiles-minerales",
+      "date": "1970-01-01",
+      "summary": "Dernière ligne droite pour en finir avec la contamination de notre alimentation par les huiles minérales ! Grâce aux tests de Foodwatch et à votre mobilisation, la Commission européenne et les Etats Membres ont enfin tranché : cette…",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "foodwatch:petition-ni-ceta-ni-mercosur",
+      "org": "foodwatch",
+      "title": "Accords de commerce : ni UE-Mercosur, ni CETA !",
+      "url": "https://www.foodwatch.org/fr/sinformer/nos-campagnes/politique-et-lobbies/accords-de-commerce/petition-ni-ceta-ni-mercosur",
+      "date": "1970-01-01",
+      "summary": "URGENT : action contre le passage en force de l’accord UE-Mercosur. C’est la dernière ligne droite de cet accord très controversé. Après l’accord de principe entre l'UE et le Mercosur (Brésil, Argentine, Uruguay, Paraguay) le 6 décembre…",
+      "signatures": null,
+      "dateUnknown": true,
+      "themes": [
+        "consommation-sante",
+        "democratie"
+      ]
+    },
+    {
+      "id": "foodwatch:petition-opacite-et-impunite-face-aux-scandales-alimentaires-ca-suffit",
+      "org": "foodwatch",
+      "title": "Stop aux scandales alimentaires : plus de contrôles, de transparence et de sanctions",
+      "url": "https://www.foodwatch.org/fr/sinformer/nos-campagnes/transparence-et-scandales/scandales-alimentaires/petition-opacite-et-impunite-face-aux-scandales-alimentaires-ca-suffit",
+      "date": "1970-01-01",
+      "summary": "Exigeons des autorités en charge de renforcer la transparence des informations pour tout ce qui concerne notre alimentation. Nous avons le droit de savoir !",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "foodwatch:petition-fraude-alimentaire",
+      "org": "foodwatch",
+      "title": "#DuFauxPourDeVrai : plus de transparence sur les fraudes alimentaires !",
+      "url": "https://www.foodwatch.org/fr/sinformer/nos-campagnes/transparence-et-scandales/scandales-alimentaires/petition-fraude-alimentaire",
+      "date": "1970-01-01",
+      "summary": "L’enquête que mène foodwatch depuis plusieurs années révèle un business d’ampleur, qui rapporte gros et que les autorités, l’industrie agroalimentaire et la grande distribution connaissent bien. Pourtant, le sujet reste tabou en France. Il…",
+      "signatures": null,
+      "dateUnknown": true
     }
   ]
 }

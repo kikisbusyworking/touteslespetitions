@@ -67,3 +67,17 @@ export async function pool(items, fn, size = 4) {
   }));
   return out;
 }
+
+// Pages de pétition d'après un sitemap : [{ url, lastmod }]
+export async function sitemapUrls(sitemapUrl, pattern) {
+  const xml = await get(sitemapUrl);
+  return [...xml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>(?:\s*<lastmod>([^<]*)<\/lastmod>)?/g)]
+    .map((m) => ({ url: m[1].trim(), lastmod: (m[2] || "").slice(0, 10) }))
+    .filter((r) => pattern.test(r.url));
+}
+
+export function ldDate(html, kind = "datePublished") {
+  const m = html.match(new RegExp(`"${kind}":"([^"]*)"`));
+  return m ? m[1].slice(0, 10) : "";
+}
+export const recent = (rows, days = 365) => { const l = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10); return rows.filter((r) => !r.lastmod || r.lastmod >= l); };

@@ -6,7 +6,7 @@ import MultiFilter from "../components/MultiFilter.astro";
 import { petitions, themes, sources, generatedAt, totalSignatures, showCounter, nf, fmtDate } from "../lib/petitions.js";
 
 const topSigned = [...petitions].filter((p) => p.signatures).sort((a, b) => b.signatures - a.signatures).slice(0, 8);
-const latest = [...petitions].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
+const latest = petitions.filter((p) => !p.dateUnknown).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
 const rails = [
   { id: "top", title: "Les plus signées", items: topSigned },
   { id: "new", title: "Les dernières publiées", items: latest },
@@ -42,7 +42,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
                     <a class="rtitle" href={`/petitions/${p.slug}/`}>{p.title}</a>
                     <div class="rmeta"><a class="org" href={`/associations/${p.orgSlug}/`}>{p.orgName}</a>{p.themes[0] && <> · <a class="pill" style={`--c:${p.themes[0].color}`} href={`/themes/${p.themes[0].slug}/`}><span class="dot"></span>{p.themes[0].name}</a></>}</div>
                   </div>
-                  <div class="rv">{r.id === "top" && p.signatures ? <><strong>{nf.format(p.signatures)}</strong><span>signatures</span></> : <strong>{fmtDate(p.date)}</strong>}</div>
+                  <div class="rv">{r.id === "top" && p.signatures ? <><strong>{nf.format(p.signatures)}</strong><span>signatures</span></> : <strong>{p.dateUnknown ? "" : fmtDate(p.date)}</strong>}</div>
                 </li>
               ))}
             </ol>

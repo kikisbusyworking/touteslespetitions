@@ -29,6 +29,7 @@ for (const org of orgs.filter((o) => o.scraper)) {
 }
 
 all.push(...manual);
+all = all.map((p) => ({ ...p, dateUnknown: !p.date || undefined, date: p.date || "1970-01-01", summary: p.summary === p.title ? "" : p.summary }));
 all = all.map((p) => ({ ...p, ...(overrides[p.id] || {}) }));
 all.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 
