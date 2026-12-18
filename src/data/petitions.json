@@ -1,80 +1,80 @@
 {
-  "generatedAt": "2026-12-18T13:30:41.224Z",
+  "generatedAt": "2026-12-18T14:00:12.828Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-18T13:29:57.415Z"
+      "at": "2026-12-18T13:59:30.019Z"
     },
     "amnesty": {
       "ok": true,
-      "count": 11,
-      "at": "2026-12-18T13:30:00.744Z"
+      "count": 14,
+      "at": "2026-12-18T13:59:32.730Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-18T13:30:02.532Z"
+      "at": "2026-12-18T13:59:34.075Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-18T13:30:05.804Z"
+      "at": "2026-12-18T13:59:36.893Z"
     },
     "wwf": {
       "ok": true,
       "count": 5,
-      "at": "2026-12-18T13:30:07.059Z"
+      "at": "2026-12-18T13:59:38.061Z"
     },
     "medecins-du-monde": {
       "ok": true,
       "count": 1,
-      "at": "2026-12-18T13:30:08.252Z"
+      "at": "2026-12-18T13:59:39.066Z"
     },
     "trente-millions": {
       "ok": true,
       "count": 18,
-      "at": "2026-12-18T13:30:14.979Z"
+      "at": "2026-12-18T13:59:45.697Z"
     },
     "foodwatch": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T13:30:15.893Z"
+      "at": "2026-12-18T13:59:47.878Z"
     },
     "sortir-du-nucleaire": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T13:30:17.838Z"
+      "at": "2026-12-18T13:59:49.643Z"
     },
     "lpo": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-18T13:30:19.878Z"
+      "at": "2026-12-18T13:59:51.137Z"
     },
     "sea-shepherd": {
       "ok": true,
       "count": 3,
-      "at": "2026-12-18T13:30:20.747Z"
+      "at": "2026-12-18T13:59:52.081Z"
     },
     "one-voice": {
       "ok": true,
       "count": 10,
-      "at": "2026-12-18T13:30:23.779Z"
+      "at": "2026-12-18T13:59:55.159Z"
     },
     "pollinis": {
       "ok": true,
       "count": 8,
-      "at": "2026-12-18T13:30:25.839Z"
+      "at": "2026-12-18T13:59:57.280Z"
     },
     "quechoisir": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-18T13:30:27.218Z"
+      "at": "2026-12-18T13:59:58.933Z"
     },
     "fondation-brigitte-bardot": {
       "ok": true,
       "count": 15,
-      "at": "2026-12-18T13:30:41.203Z"
+      "at": "2026-12-18T14:00:12.809Z"
     }
   },
   "petitions": [
@@ -208,6 +208,24 @@
       "signatures": 43332
     },
     {
+      "id": "amnesty:owen-chow",
+      "org": "amnesty",
+      "title": "Liberté pour Owen Chow, condamné à plus de 12 ans de prison pour avoir défendu la démocratie à Hong Kong",
+      "url": "https://www.amnesty.fr/petitions/owen-chow/",
+      "date": "2026-10-16",
+      "summary": "Owen Chow a été emprisonné et placé à l'isolement pour avoir milité pacifiquement contre la mainmise de la Chine sur Hong Kong.",
+      "signatures": 46865
+    },
+    {
+      "id": "amnesty:rokiatou-doumbia",
+      "org": "amnesty",
+      "title": "Liberté pour Rokiatou Doumbia, en prison pour avoir critiqué l’inflation et l’insécurité au Mali",
+      "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
+      "date": "2026-10-16",
+      "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
+      "signatures": 48539
+    },
+    {
       "id": "amnesty:ruth-lopez",
       "org": "amnesty",
       "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
@@ -229,6 +247,15 @@
       ]
     },
     {
+      "id": "amnesty:marwa-arafa",
+      "org": "amnesty",
+      "title": "Liberté pour Marwa Arafa, emprisonnée pour avoir soutenu des prisonnier·ères, dont des enfants, en Égypte !",
+      "url": "https://www.amnesty.fr/petitions/marwa-arafa/",
+      "date": "2026-10-14",
+      "summary": "Arrêtée en avril 2020, Marwa Arafa est détenue arbitrairement depuis six ans dans les geôles égyptiennes. Aujourd'hui, elle risque l'emprisonnement à vie.",
+      "signatures": 50453
+    },
+    {
       "id": "greenpeace:petition-aires-marines-protegees",
       "org": "greenpeace",
       "title": "France : des aires marines protégées qui n'en porte que le nom",
@@ -238,6 +265,20 @@
       "signatures": null,
       "themes": [
         "oceans-peche"
+      ]
+    },
+    {
+      "id": "assemblee-nationale:i-7231",
+      "org": "assemblee-nationale",
+      "title": "Interdiction des armes mutilantes et des techniques d’immobilisation létales dans les manifestations lycéennes",
+      "url": "https://petitions.assemblee-nationale.fr/initiatives/i-7231?locale=fr",
+      "date": "2026-10-05",
+      "summary": "Pétition d’un enseignant et parent de lycéen qui demande l’interdiction des armes mutilantes et des techniques d’immobilisation létales lors des manifestations lycéennes.",
+      "signatures": 172954,
+      "scope": "France",
+      "themes": [
+        "droits-humains",
+        "democratie"
       ]
     },
     {
@@ -273,7 +314,7 @@
       "url": "https://www.30millionsdamis.fr/petition/pour-linterdiction-ferme-et-definitive-des-salons-du-chiot-et-du-chaton/",
       "date": "2026-09-14",
       "summary": "",
-      "signatures": 40266
+      "signatures": 40269
     },
     {
       "id": "l214:enquetes-2026-abattoir-perpignan",
@@ -329,6 +370,20 @@
       "signatures": null
     },
     {
+      "id": "assemblee-nationale:i-6392",
+      "org": "assemblee-nationale",
+      "title": "La loi Duplomb via la loi d’urgence agricole, c’est toujours NON !",
+      "url": "https://petitions.assemblee-nationale.fr/initiatives/i-6392?locale=fr",
+      "date": "2026-07-06",
+      "summary": "Pétition citoyenne contre la réintroduction des néonicotinoïdes et contre le projet de loi d’urgence agricole.",
+      "signatures": 145409,
+      "scope": "France",
+      "themes": [
+        "consommation-sante",
+        "climat-energie"
+      ]
+    },
+    {
       "id": "bloom:loi-urgence-climatique",
       "org": "bloom",
       "title": "Exigeons une loi d’urgence pour empêcher l’hécatombe climatique",
@@ -355,6 +410,19 @@
         "droits-humains"
       ],
       "scope": "France"
+    },
+    {
+      "id": "assemblee-nationale:i-5851",
+      "org": "assemblee-nationale",
+      "title": "Pour le retrait de CNews de la TNT",
+      "url": "https://petitions.assemblee-nationale.fr/initiatives/i-5851?locale=fr",
+      "date": "2026-06-10",
+      "summary": "Pétition qui demande le retrait de CNews de la TNT, au motif que cette ressource publique rare impose des obligations à ses bénéficiaires.",
+      "signatures": 97393,
+      "scope": "France",
+      "themes": [
+        "democratie"
+      ]
     },
     {
       "id": "fondation-des-femmes:loi-integrale",
@@ -436,7 +504,7 @@
       "url": "https://www.30millionsdamis.fr/petition/28-pour-la-fermeture-des-fermes-a-fourrure-en-europe/",
       "date": "2026-03-04",
       "summary": "",
-      "signatures": 345899
+      "signatures": 345900
     },
     {
       "id": "greenpeace:petition-stop-plastique",
@@ -458,7 +526,7 @@
       "url": "https://www.30millionsdamis.fr/petition/42-accelerons-la-fin-de-la-captivite-des-animaux-sauvages-a-des-fins-commerciales/",
       "date": "2026-02-17",
       "summary": "",
-      "signatures": 16242
+      "signatures": 16243
     },
     {
       "id": "bloom:ingerence-americaine-europe",
@@ -497,6 +565,20 @@
       "signatures": null
     },
     {
+      "id": "assemblee-nationale:i-5103",
+      "org": "assemblee-nationale",
+      "title": "Non c’est Non, Monsieur Duplomb !",
+      "url": "https://petitions.assemblee-nationale.fr/initiatives/i-5103?locale=fr",
+      "date": "2026-02-02",
+      "summary": "Pétition citoyenne contre la réintroduction de l’acétamipride, un insecticide de la famille des néonicotinoïdes, proposée par le sénateur Laurent Duplomb.",
+      "signatures": 449776,
+      "scope": "France",
+      "themes": [
+        "consommation-sante",
+        "climat-energie"
+      ]
+    },
+    {
       "id": "l214:enquetes-2025-abattoir-cosne-cours-sur-loire",
       "org": "l214",
       "title": "Abattoir de Cosne-sur-Loire : STOP à ces horreurs",
@@ -520,13 +602,26 @@
       ]
     },
     {
+      "id": "assemblee-nationale:i-4753",
+      "org": "assemblee-nationale",
+      "title": "Pour rendre obligatoire l’affichage du Nutri-Score sur les emballages des aliments en France",
+      "url": "https://petitions.assemblee-nationale.fr/initiatives/i-4753?locale=fr",
+      "date": "2025-11-20",
+      "summary": "Pétition déposée après le vote d’amendements au PLFSS en novembre 2025 : elle demande que le Nutri-Score soit obligatoire sur les emballages alimentaires.",
+      "signatures": 120556,
+      "scope": "France",
+      "themes": [
+        "consommation-sante"
+      ]
+    },
+    {
       "id": "trente-millions:47-mettre-fin-au-trafic-despeces-sauvages",
       "org": "trente-millions",
       "title": "Mettre fin au trafic d'espèces sauvages",
       "url": "https://www.30millionsdamis.fr/petition/47-mettre-fin-au-trafic-despeces-sauvages/",
       "date": "2025-11-12",
       "summary": "",
-      "signatures": 5031
+      "signatures": 5032
     },
     {
       "id": "trente-millions:39-pour-instaurer-un-permis-de-detention-dun-animal-de-compagnie",
@@ -567,9 +662,22 @@
       "url": "https://www.30millionsdamis.fr/petition/35-pour-la-reconnaissance-de-la-personnalite-juridique-de-lanimal/",
       "date": "2025-10-23",
       "summary": "",
-      "signatures": 275930,
+      "signatures": 275931,
       "themes": [
         "animaux",
+        "droits-humains"
+      ]
+    },
+    {
+      "id": "assemblee-nationale:i-3867",
+      "org": "assemblee-nationale",
+      "title": "Pour la reconnaissance de la grossophobie dans la loi française",
+      "url": "https://petitions.assemblee-nationale.fr/initiatives/i-3867?locale=fr",
+      "date": "2025-09-08",
+      "summary": "Pétition qui demande d’ajouter la discrimination liée au poids parmi les motifs de discrimination interdits par le Code pénal.",
+      "signatures": 65911,
+      "scope": "France",
+      "themes": [
         "droits-humains"
       ]
     },
@@ -599,6 +707,19 @@
       "date": "2025-07-28",
       "summary": "",
       "signatures": null
+    },
+    {
+      "id": "assemblee-nationale:i-3279",
+      "org": "assemblee-nationale",
+      "title": "Gaza a faim : pour un accès immédiat, sans conditions, à l’aide humanitaire",
+      "url": "https://petitions.assemblee-nationale.fr/initiatives/i-3279?locale=fr",
+      "date": "2025-07-22",
+      "summary": "Pétition qui demande un accès immédiat et sans condition à l’aide humanitaire pour la population de Gaza.",
+      "signatures": 65760,
+      "scope": "France",
+      "themes": [
+        "droits-humains"
+      ]
     },
     {
       "id": "one-voice:pour-linterdiction-des-pieges",
@@ -784,7 +905,7 @@
       "url": "https://petitions.bloomassociation.org/fr/stop-mega-trawlers",
       "date": "2023-03-13",
       "summary": "Saviez-vous que 1% de la flotte de pêche européenne capture la moitié des poissons en Europe ? Ces navires-usines peuvent mesurer jusqu’à 144 mètres de long et capturer 400 000 kilos de poissons par jour ! C’est autant que 1000 navires de…",
-      "signatures": 97783,
+      "signatures": 97784,
       "themes": [
         "oceans-peche"
       ],
@@ -1072,7 +1193,7 @@
       "url": "https://seashepherd.fr/petitions/petition/13",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 2062,
+      "signatures": 2064,
       "dateUnknown": true
     },
     {

@@ -63,5 +63,99 @@
     "themes": [
       "animaux"
     ]
+  },
+  {
+    "id": "assemblee-nationale:i-5103",
+    "org": "assemblee-nationale",
+    "title": "Non c’est Non, Monsieur Duplomb !",
+    "url": "https://petitions.assemblee-nationale.fr/initiatives/i-5103?locale=fr",
+    "date": "2026-02-02",
+    "summary": "Pétition citoyenne contre la réintroduction de l’acétamipride, un insecticide de la famille des néonicotinoïdes, proposée par le sénateur Laurent Duplomb.",
+    "signatures": 449776,
+    "scope": "France",
+    "themes": [
+      "consommation-sante",
+      "climat-energie"
+    ]
+  },
+  {
+    "id": "assemblee-nationale:i-6392",
+    "org": "assemblee-nationale",
+    "title": "La loi Duplomb via la loi d’urgence agricole, c’est toujours NON !",
+    "url": "https://petitions.assemblee-nationale.fr/initiatives/i-6392?locale=fr",
+    "date": "2026-07-06",
+    "summary": "Pétition citoyenne contre la réintroduction des néonicotinoïdes et contre le projet de loi d’urgence agricole.",
+    "signatures": 145409,
+    "scope": "France",
+    "themes": [
+      "consommation-sante",
+      "climat-energie"
+    ]
+  },
+  {
+    "id": "assemblee-nationale:i-7231",
+    "org": "assemblee-nationale",
+    "title": "Interdiction des armes mutilantes et des techniques d’immobilisation létales dans les manifestations lycéennes",
+    "url": "https://petitions.assemblee-nationale.fr/initiatives/i-7231?locale=fr",
+    "date": "2026-10-05",
+    "summary": "Pétition d’un enseignant et parent de lycéen qui demande l’interdiction des armes mutilantes et des techniques d’immobilisation létales lors des manifestations lycéennes.",
+    "signatures": 172954,
+    "scope": "France",
+    "themes": [
+      "droits-humains",
+      "democratie"
+    ]
+  },
+  {
+    "id": "assemblee-nationale:i-4753",
+    "org": "assemblee-nationale",
+    "title": "Pour rendre obligatoire l’affichage du Nutri-Score sur les emballages des aliments en France",
+    "url": "https://petitions.assemblee-nationale.fr/initiatives/i-4753?locale=fr",
+    "date": "2025-11-20",
+    "summary": "Pétition déposée après le vote d’amendements au PLFSS en novembre 2025 : elle demande que le Nutri-Score soit obligatoire sur les emballages alimentaires.",
+    "signatures": 120556,
+    "scope": "France",
+    "themes": [
+      "consommation-sante"
+    ]
+  },
+  {
+    "id": "assemblee-nationale:i-5851",
+    "org": "assemblee-nationale",
+    "title": "Pour le retrait de CNews de la TNT",
+    "url": "https://petitions.assemblee-nationale.fr/initiatives/i-5851?locale=fr",
+    "date": "2026-06-10",
+    "summary": "Pétition qui demande le retrait de CNews de la TNT, au motif que cette ressource publique rare impose des obligations à ses bénéficiaires.",
+    "signatures": 97393,
+    "scope": "France",
+    "themes": [
+      "democratie"
+    ]
+  },
+  {
+    "id": "assemblee-nationale:i-3867",
+    "org": "assemblee-nationale",
+    "title": "Pour la reconnaissance de la grossophobie dans la loi française",
+    "url": "https://petitions.assemblee-nationale.fr/initiatives/i-3867?locale=fr",
+    "date": "2025-09-08",
+    "summary": "Pétition qui demande d’ajouter la discrimination liée au poids parmi les motifs de discrimination interdits par le Code pénal.",
+    "signatures": 65911,
+    "scope": "France",
+    "themes": [
+      "droits-humains"
+    ]
+  },
+  {
+    "id": "assemblee-nationale:i-3279",
+    "org": "assemblee-nationale",
+    "title": "Gaza a faim : pour un accès immédiat, sans conditions, à l’aide humanitaire",
+    "url": "https://petitions.assemblee-nationale.fr/initiatives/i-3279?locale=fr",
+    "date": "2025-07-22",
+    "summary": "Pétition qui demande un accès immédiat et sans condition à l’aide humanitaire pour la population de Gaza.",
+    "signatures": 65760,
+    "scope": "France",
+    "themes": [
+      "droits-humains"
+    ]
   }
 ]
