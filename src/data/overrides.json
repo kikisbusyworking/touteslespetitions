@@ -197,5 +197,53 @@
   },
   "lpo:projet-de-parc-photovoltaique-de-l-etang-du-fourneau-signez-la-petition": {
     "title": "Projet de parc photovoltaïque de l’Etang du Fourneau : signez la pétition"
+  },
+  "fbb:petition-stop-a-leducation-par-la-violence": {
+    "scope": "France",
+    "themes": [
+      "droits-humains"
+    ]
+  },
+  "fbb:non-au-massacre-de-3-millions-de-chiens-au-maroc": {
+    "scope": "International",
+    "themes": [
+      "animaux"
+    ]
+  },
+  "fbb:top-aux-massacres-danes-pour-lejiao-qui-nest-que-cruaute": {
+    "scope": "International",
+    "themes": [
+      "animaux"
+    ]
+  },
+  "fbb:non-au-festival-de-la-viande-de-chien-de-yulin": {
+    "scope": "International",
+    "themes": [
+      "animaux"
+    ]
+  },
+  "fbb:stop-massacre-galgos-espagne": {
+    "scope": "International",
+    "themes": [
+      "animaux"
+    ]
+  },
+  "fbb:massacre-chiens-errants-roumanie": {
+    "scope": "International",
+    "themes": [
+      "animaux"
+    ]
+  },
+  "fbb:liberons-lakshmi-mettons-fin-a-son-calvaire": {
+    "scope": "International",
+    "themes": [
+      "animaux"
+    ]
+  },
+  "fbb:liberons-lourse-masha": {
+    "scope": "International",
+    "themes": [
+      "animaux"
+    ]
   }
 }

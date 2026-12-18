@@ -1,75 +1,80 @@
 {
-  "generatedAt": "2026-12-18T10:43:46.205Z",
+  "generatedAt": "2026-12-18T13:24:27.632Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-18T10:43:18.858Z"
+      "at": "2026-12-18T13:23:34.622Z"
     },
     "amnesty": {
       "ok": true,
       "count": 14,
-      "at": "2026-12-18T10:43:21.694Z"
+      "at": "2026-12-18T13:23:39.190Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-18T10:43:22.172Z"
+      "at": "2026-12-18T13:23:40.752Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-18T10:43:24.928Z"
+      "at": "2026-12-18T13:23:43.118Z"
     },
     "wwf": {
       "ok": true,
       "count": 5,
-      "at": "2026-12-18T10:43:26.413Z"
+      "at": "2026-12-18T13:23:45.099Z"
     },
     "medecins-du-monde": {
       "ok": true,
       "count": 1,
-      "at": "2026-12-18T10:43:27.456Z"
+      "at": "2026-12-18T13:23:46.337Z"
     },
     "trente-millions": {
       "ok": true,
       "count": 18,
-      "at": "2026-12-18T10:43:33.936Z"
+      "at": "2026-12-18T13:23:53.259Z"
     },
     "foodwatch": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T10:43:35.417Z"
+      "at": "2026-12-18T13:23:54.688Z"
     },
     "sortir-du-nucleaire": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T10:43:37.040Z"
+      "at": "2026-12-18T13:23:56.204Z"
     },
     "lpo": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-18T10:43:38.738Z"
+      "at": "2026-12-18T13:23:58.389Z"
     },
     "sea-shepherd": {
       "ok": true,
       "count": 3,
-      "at": "2026-12-18T10:43:39.594Z"
+      "at": "2026-12-18T13:23:59.492Z"
     },
     "one-voice": {
       "ok": true,
       "count": 10,
-      "at": "2026-12-18T10:43:42.640Z"
+      "at": "2026-12-18T13:24:02.374Z"
     },
     "pollinis": {
       "ok": true,
       "count": 8,
-      "at": "2026-12-18T10:43:44.763Z"
+      "at": "2026-12-18T13:24:05.283Z"
     },
     "quechoisir": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-18T10:43:46.191Z"
+      "at": "2026-12-18T13:24:06.621Z"
+    },
+    "fondation-brigitte-bardot": {
+      "ok": true,
+      "count": 15,
+      "at": "2026-12-18T13:24:27.624Z"
     }
   },
   "petitions": [
@@ -138,7 +143,7 @@
       "url": "https://petitions.bloomassociation.org/fr/measure-33m",
       "date": "2026-11-02",
       "summary": "Seulement 1% des navires de l’UE capturent 55 % des poissons. Exigeons l’adoption de la Mesure 33 et le démantèlement des navires de plus de 33 mètres",
-      "signatures": 929,
+      "signatures": 930,
       "scope": "Europe",
       "themes": [
         "oceans-peche"
@@ -282,7 +287,7 @@
       "url": "https://www.30millionsdamis.fr/petition/pour-linterdiction-ferme-et-definitive-des-salons-du-chiot-et-du-chaton/",
       "date": "2026-09-14",
       "summary": "",
-      "signatures": 40255
+      "signatures": 40266
     },
     {
       "id": "l214:enquetes-2026-abattoir-perpignan",
@@ -445,7 +450,7 @@
       "url": "https://www.30millionsdamis.fr/petition/28-pour-la-fermeture-des-fermes-a-fourrure-en-europe/",
       "date": "2026-03-04",
       "summary": "",
-      "signatures": 345895
+      "signatures": 345899
     },
     {
       "id": "greenpeace:petition-stop-plastique",
@@ -467,7 +472,7 @@
       "url": "https://www.30millionsdamis.fr/petition/42-accelerons-la-fin-de-la-captivite-des-animaux-sauvages-a-des-fins-commerciales/",
       "date": "2026-02-17",
       "summary": "",
-      "signatures": 16238
+      "signatures": 16241
     },
     {
       "id": "bloom:ingerence-americaine-europe",
@@ -535,7 +540,7 @@
       "url": "https://www.30millionsdamis.fr/petition/47-mettre-fin-au-trafic-despeces-sauvages/",
       "date": "2025-11-12",
       "summary": "",
-      "signatures": 5027
+      "signatures": 5031
     },
     {
       "id": "trente-millions:39-pour-instaurer-un-permis-de-detention-dun-animal-de-compagnie",
@@ -544,7 +549,7 @@
       "url": "https://www.30millionsdamis.fr/petition/39-pour-instaurer-un-permis-de-detention-dun-animal-de-compagnie/",
       "date": "2025-11-07",
       "summary": "",
-      "signatures": 266073
+      "signatures": 266075
     },
     {
       "id": "one-voice:non-a-un-nouveau-delphinarium-a-beauval-la-france-doit-tenir-ses-promesses-envers-les-dauphins",
@@ -576,7 +581,7 @@
       "url": "https://www.30millionsdamis.fr/petition/35-pour-la-reconnaissance-de-la-personnalite-juridique-de-lanimal/",
       "date": "2025-10-23",
       "summary": "",
-      "signatures": 275922,
+      "signatures": 275930,
       "themes": [
         "animaux",
         "droits-humains"
@@ -666,7 +671,7 @@
       "url": "https://www.30millionsdamis.fr/petition/31-pour-labolition-definitive-de-la-corrida-en-france/",
       "date": "2025-04-22",
       "summary": "",
-      "signatures": 426040
+      "signatures": 426043
     },
     {
       "id": "one-voice:non-a-lagrandissement-du-laboratoire-de-rousset",
@@ -842,7 +847,7 @@
       "url": "https://www.30millionsdamis.fr/petition/45-pour-une-interdiction-de-la-vente-en-animalerie-de-tous-les-animaux/",
       "date": "2022-09-07",
       "summary": "",
-      "signatures": 35192
+      "signatures": 35193
     },
     {
       "id": "trente-millions:44-pour-harmoniser-les-tarifs-de-sterilisation-et-didentification-des-animaux",
@@ -851,7 +856,7 @@
       "url": "https://www.30millionsdamis.fr/petition/44-pour-harmoniser-les-tarifs-de-sterilisation-et-didentification-des-animaux/",
       "date": "2022-09-05",
       "summary": "",
-      "signatures": 7322
+      "signatures": 7323
     },
     {
       "id": "trente-millions:23-protegeons-les-animaux-sauvages-libres-contre-les-actes-de-cruaute",
@@ -860,7 +865,7 @@
       "url": "https://www.30millionsdamis.fr/petition/23-protegeons-les-animaux-sauvages-libres-contre-les-actes-de-cruaute/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 179148
+      "signatures": 179151
     },
     {
       "id": "trente-millions:33-pour-labolition-de-la-chasse-a-courre",
@@ -869,7 +874,7 @@
       "url": "https://www.30millionsdamis.fr/petition/33-pour-labolition-de-la-chasse-a-courre/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 263375
+      "signatures": 263378
     },
     {
       "id": "trente-millions:41-interdisons-la-venerie-sous-terre",
@@ -878,7 +883,7 @@
       "url": "https://www.30millionsdamis.fr/petition/41-interdisons-la-venerie-sous-terre/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 11538
+      "signatures": 11539
     },
     {
       "id": "trente-millions:27-pour-une-interdiction-definitive-de-lexperimentation-animale",
@@ -887,7 +892,7 @@
       "url": "https://www.30millionsdamis.fr/petition/27-pour-une-interdiction-definitive-de-lexperimentation-animale/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 327265
+      "signatures": 327268
     },
     {
       "id": "trente-millions:26-contre-labattage-sans-etourdissement-des-animaux-de-ferme",
@@ -896,7 +901,7 @@
       "url": "https://www.30millionsdamis.fr/petition/26-contre-labattage-sans-etourdissement-des-animaux-de-ferme/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 232370
+      "signatures": 232374
     },
     {
       "id": "trente-millions:34-ete-pour-la-suspension-des-transports-danimaux-de-boucherie",
@@ -905,7 +910,7 @@
       "url": "https://www.30millionsdamis.fr/petition/34-ete-pour-la-suspension-des-transports-danimaux-de-boucherie/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 88050
+      "signatures": 88052
     },
     {
       "id": "trente-millions:40-pour-un-week-end-sans-chasse",
@@ -914,7 +919,7 @@
       "url": "https://www.30millionsdamis.fr/petition/40-pour-un-week-end-sans-chasse/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 39326
+      "signatures": 39327
     },
     {
       "id": "trente-millions:21-contre-le-plumage-des-oies-vivantes",
@@ -923,7 +928,7 @@
       "url": "https://www.30millionsdamis.fr/petition/21-contre-le-plumage-des-oies-vivantes/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 168053
+      "signatures": 168057
     },
     {
       "id": "trente-millions:18-sauvons-les-galgos",
@@ -932,7 +937,7 @@
       "url": "https://www.30millionsdamis.fr/petition/18-sauvons-les-galgos/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 276235
+      "signatures": 276238
     },
     {
       "id": "bloom:protect-mpa",
@@ -1081,7 +1086,7 @@
       "url": "https://seashepherd.fr/petitions/petition/13",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 2058,
+      "signatures": 2061,
       "dateUnknown": true
     },
     {
@@ -1201,6 +1206,156 @@
       "url": "https://www.quechoisir.org/action-ufc-que-choisir-petition-pour-une-eau-du-robinet-garantie-sans-pesticides-n90426/",
       "date": "1970-01-01",
       "summary": "Alors que seulement 206 pesticides sont recherchés en moyenne dans l’eau potable, sachant qu’il en existe plus de 750 dans la nature, nous demandons au Ministère de la Santé de garantir une eau du robinet sans pesticides en augmentant…",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:stop-hippophagie",
+      "org": "fondation-brigitte-bardot",
+      "title": "Stop à l’hippophagie et aux abus envers chevaux",
+      "url": "https://www.fondationbrigittebardot.fr/petition/stop-hippophagie/",
+      "date": "1970-01-01",
+      "summary": "Signez la pétition contre l'hippophagie : mobilisons-nous pour interdire la consommation de viande de cheval et mettre fin à cette cruauté.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:liberons-lakshmi-mettons-fin-a-son-calvaire",
+      "org": "fondation-brigitte-bardot",
+      "title": "Libérons Lakshmi : mettons fin à son calvaire !",
+      "url": "https://www.fondationbrigittebardot.fr/petition/liberons-lakshmi-mettons-fin-a-son-calvaire/",
+      "date": "1970-01-01",
+      "summary": "En 2023, une enquête de Vakita Media a révélé la situation alarmante de Lakshmi, une éléphante maintenue captive dans un temple affilié à la guide spirituelle Amma en Inde. Enchaînée et isolée, elle présente tous les signes d'une profonde…",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:non-au-massacre-de-3-millions-de-chiens-au-maroc",
+      "org": "fondation-brigitte-bardot",
+      "title": "Stop aux massacres de 3 millions de chiens au Maroc",
+      "url": "https://www.fondationbrigittebardot.fr/petition/non-au-massacre-de-3-millions-de-chiens-au-maroc/",
+      "date": "1970-01-01",
+      "summary": "La FBB dénonce avec la plus grande fermeté la campagne d'élimination massive de 3 MILLIONS de chiens errants lancée par le Maroc...",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:top-aux-massacres-danes-pour-lejiao-qui-nest-que-cruaute",
+      "org": "fondation-brigitte-bardot",
+      "title": "Stop aux massacres d’ânes pour l’ejiao",
+      "url": "https://www.fondationbrigittebardot.fr/petition/top-aux-massacres-danes-pour-lejiao-qui-nest-que-cruaute/",
+      "date": "1970-01-01",
+      "summary": "Stop aux massacres d’ânes pour l’éjiao : signez pour mettre fin à cette exploitation cruelle des ânes pour un marché inutile.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:petition-stop-a-leducation-par-la-violence",
+      "org": "fondation-brigitte-bardot",
+      "title": "Stop à l’éducation violente : Pétition pour les enfants",
+      "url": "https://www.fondationbrigittebardot.fr/petition/petition-stop-a-leducation-par-la-violence/",
+      "date": "1970-01-01",
+      "summary": "Stop à l’éducation violente : Découvrez notre pétition pour agir contre la violence éducative et protéger les enfants et les animaux.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:non-a-la-chasse-aux-trophees",
+      "org": "fondation-brigitte-bardot",
+      "title": "Non à la chasse aux trophées en France",
+      "url": "https://www.fondationbrigittebardot.fr/petition/non-a-la-chasse-aux-trophees/",
+      "date": "1970-01-01",
+      "summary": "Non à la chasse aux trophées : mobilisez-vous contre cette pratique cruelle et injuste en signant la pétition de la Fondation BB.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:liberons-lourse-masha",
+      "org": "fondation-brigitte-bardot",
+      "title": "Libérons l’ourse Masha : Signez la pétition FBB",
+      "url": "https://www.fondationbrigittebardot.fr/petition/liberons-lourse-masha/",
+      "date": "1970-01-01",
+      "summary": "Libérons l’ourse Masha : Rejoignez la mobilisation pour mettre fin à son enfermement. Signez la pétition de la Fondation Brigitte Bardot.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:halte-aux-abus-de-la-chasse",
+      "org": "fondation-brigitte-bardot",
+      "title": "Halte aux abus et excès de la chasse",
+      "url": "https://www.fondationbrigittebardot.fr/petition/halte-aux-abus-de-la-chasse/",
+      "date": "1970-01-01",
+      "summary": "Halte aux abus de la chasse : signez la pétition de la Fondation BB pour limiter la chasse et protéger la faune sauvage.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:signez-la-petition-contre-labattage-sans-etourdissement",
+      "org": "fondation-brigitte-bardot",
+      "title": "Contre l’abattage sans étourdissement",
+      "url": "https://www.fondationbrigittebardot.fr/petition/signez-la-petition-contre-labattage-sans-etourdissement/",
+      "date": "1970-01-01",
+      "summary": "Pétition contre l'abattage sans étourdissement : exigez des méthodes respectueuses du bien-être animal et signez pour le changement.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:non-au-festival-de-la-viande-de-chien-de-yulin",
+      "org": "fondation-brigitte-bardot",
+      "title": "Non au festival de viande de chien à Yulin",
+      "url": "https://www.fondationbrigittebardot.fr/petition/non-au-festival-de-la-viande-de-chien-de-yulin/",
+      "date": "1970-01-01",
+      "summary": "Non au festival de la viande de chien de Yulin : soutenez la Fondation BB pour interdire cet événement cruel et défendre les chiens.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:stop-massacre-galgos-espagne",
+      "org": "fondation-brigitte-bardot",
+      "title": "Massacre des galgos en Espagne, stoppez cela",
+      "url": "https://www.fondationbrigittebardot.fr/petition/stop-massacre-galgos-espagne/",
+      "date": "1970-01-01",
+      "summary": "Stop au massacre des Galgos en Espagne : mobilisez-vous pour protéger ces chiens victimes de cruautés après la saison de chasse.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:stop-experimentation-animale",
+      "org": "fondation-brigitte-bardot",
+      "title": "Stop à l’expérimentation animale cruelle",
+      "url": "https://www.fondationbrigittebardot.fr/petition/stop-experimentation-animale/",
+      "date": "1970-01-01",
+      "summary": "Stop à l’expérimentation animale : soutenez la Fondation BB pour interdire ces pratiques cruelles et promouvoir des alternatives éthiques.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:massacre-chiens-errants-roumanie",
+      "org": "fondation-brigitte-bardot",
+      "title": "Massacre de chiens errants en Roumanie",
+      "url": "https://www.fondationbrigittebardot.fr/petition/massacre-chiens-errants-roumanie/",
+      "date": "1970-01-01",
+      "summary": "Pétition : massacre des chiens errants en Roumanie. Aidez-nous à stopper ces pratiques cruelles en signant pour leur protection et leur bien-être.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:stop-longs-transports-fermes-usines",
+      "org": "fondation-brigitte-bardot",
+      "title": "Non aux longs transports et fermes-usines",
+      "url": "https://www.fondationbrigittebardot.fr/petition/stop-longs-transports-fermes-usines/",
+      "date": "1970-01-01",
+      "summary": "Dites stop aux longs transports d’animaux vers les fermes-usines. Signez pour des conditions respectueuses et une fin à ces pratiques cruelles.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "fbb:cirque-sans-animaux",
+      "org": "fondation-brigitte-bardot",
+      "title": "Cirque sans animaux, une lutte nécessaire",
+      "url": "https://www.fondationbrigittebardot.fr/petition/cirque-sans-animaux/",
+      "date": "1970-01-01",
+      "summary": "Pour un cirque sans animaux : signez la pétition de la Fondation BB pour abolir l’exploitation animale dans les spectacles de cirque.",
       "signatures": null,
       "dateUnknown": true
     }

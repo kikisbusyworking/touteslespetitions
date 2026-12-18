@@ -150,5 +150,15 @@
       "consommation-sante"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "fondation-brigitte-bardot",
+    "name": "Fondation Brigitte Bardot",
+    "url": "https://www.fondationbrigittebardot.fr/",
+    "scraper": "fbb",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "France"
   }
 ]
