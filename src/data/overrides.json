@@ -189,5 +189,13 @@
       "animaux",
       "droits-humains"
     ]
+  },
+  "sortir-du-nucleaire:petition-tian": {
+    "themes": [
+      "droits-humains"
+    ]
+  },
+  "lpo:projet-de-parc-photovoltaique-de-l-etang-du-fourneau-signez-la-petition": {
+    "title": "Projet de parc photovoltaïque de l’Etang du Fourneau : signez la pétition"
   }
 }

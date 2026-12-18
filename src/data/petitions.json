@@ -1,45 +1,55 @@
 {
-  "generatedAt": "2026-12-18T10:00:56.956Z",
+  "generatedAt": "2026-12-18T10:09:42.405Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-18T10:00:46.513Z"
+      "at": "2026-12-18T10:09:31.607Z"
     },
     "amnesty": {
       "ok": true,
-      "count": 11,
-      "at": "2026-12-18T10:00:49.633Z"
+      "count": 14,
+      "at": "2026-12-18T10:09:34.529Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-18T10:00:49.982Z"
+      "at": "2026-12-18T10:09:34.862Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-18T10:00:52.720Z"
+      "at": "2026-12-18T10:09:36.751Z"
     },
     "wwf": {
       "ok": true,
       "count": 5,
-      "at": "2026-12-18T10:00:53.859Z"
+      "at": "2026-12-18T10:09:37.878Z"
     },
     "medecins-du-monde": {
       "ok": true,
       "count": 1,
-      "at": "2026-12-18T10:00:55.657Z"
+      "at": "2026-12-18T10:09:38.862Z"
     },
     "trente-millions": {
       "ok": true,
       "count": 18,
-      "at": "2026-12-18T10:00:56.045Z"
+      "at": "2026-12-18T10:09:39.243Z"
     },
     "foodwatch": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T10:00:56.944Z"
+      "at": "2026-12-18T10:09:40.351Z"
+    },
+    "sortir-du-nucleaire": {
+      "ok": true,
+      "count": 6,
+      "at": "2026-12-18T10:09:41.899Z"
+    },
+    "lpo": {
+      "ok": true,
+      "count": 2,
+      "at": "2026-12-18T10:09:42.397Z"
     }
   },
   "petitions": [
@@ -158,6 +168,33 @@
       "date": "2026-10-21",
       "summary": "Daria Egereva risque jusqu’à 20 ans de prison pour son militantisme en faveur des peuples autochtones et de la justice climatique. Elle doit être libérée !",
       "signatures": 43332
+    },
+    {
+      "id": "amnesty:owen-chow",
+      "org": "amnesty",
+      "title": "Liberté pour Owen Chow, condamné à plus de 12 ans de prison pour avoir défendu la démocratie à Hong Kong",
+      "url": "https://www.amnesty.fr/petitions/owen-chow/",
+      "date": "2026-10-16",
+      "summary": "Owen Chow a été emprisonné et placé à l'isolement pour avoir milité pacifiquement contre la mainmise de la Chine sur Hong Kong.",
+      "signatures": 46865
+    },
+    {
+      "id": "amnesty:rokiatou-doumbia",
+      "org": "amnesty",
+      "title": "Liberté pour Rokiatou Doumbia, en prison pour avoir critiqué l’inflation et l’insécurité au Mali",
+      "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
+      "date": "2026-10-16",
+      "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
+      "signatures": 48539
+    },
+    {
+      "id": "amnesty:ruth-lopez",
+      "org": "amnesty",
+      "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
+      "url": "https://www.amnesty.fr/petitions/ruth-lopez/",
+      "date": "2026-10-16",
+      "summary": "Ruth López est une avocate, enseignante et défenseure des droits humains salvadorienne, actuellement en détention provisoire pour avoir dénoncé la corruption dans son pays.",
+      "signatures": 45874
     },
     {
       "id": "greenpeace:petition-hexane",
@@ -334,6 +371,15 @@
       ]
     },
     {
+      "id": "lpo:projet-de-parc-photovoltaique-de-l-etang-du-fourneau-signez-la-petition",
+      "org": "lpo",
+      "title": "Projet de parc photovoltaïque de l’Etang du Fourneau : si...",
+      "url": "https://www.lpo.fr/lpo-locales/lpo-bourgogne-franche-comte/actu-bourgogne-franche-comte/actu-2026-bourgogne-franche-comte/projet-de-parc-photovoltaique-de-l-etang-du-fourneau-signez-la-petition",
+      "date": "2026-05-04",
+      "summary": "La LPO BFC appelle le grand public à s’opposer à l’implantation aberrante d’un parc photovoltaïque flottant sur l’Étang du Fourneau, un site naturel exceptio...",
+      "signatures": null
+    },
+    {
       "id": "wwf:l-appel-pour-la-nature-call4nature",
       "org": "wwf",
       "title": "L'Appel pour la Nature #Call4Nature",
@@ -429,6 +475,15 @@
         "oceans-peche",
         "social-travail"
       ]
+    },
+    {
+      "id": "lpo:stop-aux-reculs-environnementaux-signez-la-petition",
+      "org": "lpo",
+      "title": "Stop aux reculs environnementaux : signez la pétition !",
+      "url": "https://www.lpo.fr/qui-sommes-nous/toutes-nos-actualites/articles/actus-2026/stop-aux-reculs-environnementaux-signez-la-petition",
+      "date": "2026-02-04",
+      "summary": "Parce que protéger la nature n’est pas une option, c’est un devoir envers nos enfants et les générations futures.",
+      "signatures": null
     },
     {
       "id": "l214:enquetes-2025-abattoir-cosne-cours-sur-loire",
@@ -843,6 +898,66 @@
       "url": "https://www.foodwatch.org/fr/sinformer/nos-campagnes/transparence-et-scandales/scandales-alimentaires/petition-fraude-alimentaire",
       "date": "1970-01-01",
       "summary": "L’enquête que mène foodwatch depuis plusieurs années révèle un business d’ampleur, qui rapporte gros et que les autorités, l’industrie agroalimentaire et la grande distribution connaissent bien. Pourtant, le sujet reste tabou en France. Il…",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "sortir-du-nucleaire:petition-face-au-nucleaire-protegeons-nos-terres",
+      "org": "sortir-du-nucleaire",
+      "title": "Face au nucléaire protégeons nos terres !",
+      "url": "https://www.sortirdunucleaire.org/Petition-face-au-nucleaire-protegeons-nos-terres",
+      "date": "1970-01-01",
+      "summary": "Pétition adressée à la Ministre de l’Agriculture et de la Souveraineté alimentaire et à la Ministre de la Transition écologique, de la Biodiversité, de la Forêt, de la Mer et de la Pêche. La préservation des sols est essentielle pour…",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "sortir-du-nucleaire:petition-le-nucleaire-un-danger-pour-l-eau",
+      "org": "sortir-du-nucleaire",
+      "title": "Le nucléaire : un danger pour l'eau",
+      "url": "https://www.sortirdunucleaire.org/Petition-Le-nucleaire-un-danger-pour-l-eau",
+      "date": "1970-01-01",
+      "summary": "Nappes phréatiques à sec, débit des cours d’eau insuffisant, réchauffement de la température des fleuves et de la mer : l’eau, bien commun et ressource vitale, impactée par le réchauffement climatique mais aussi par le nucléaire ! STOP aux…",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "sortir-du-nucleaire:petition-de-nouveaux-reacteurs-c-est-non-1287",
+      "org": "sortir-du-nucleaire",
+      "title": "De nouveaux réacteurs c'est NON !",
+      "url": "https://www.sortirdunucleaire.org/Petition-de-nouveaux-reacteurs-c-est-NON-1287",
+      "date": "1970-01-01",
+      "summary": "",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "sortir-du-nucleaire:petition-le-nucleaire-n-est-pas-notre-avenir",
+      "org": "sortir-du-nucleaire",
+      "title": "Le nucléaire n'est pas notre avenir : arrêtons-le !",
+      "url": "https://www.sortirdunucleaire.org/Petition-le-nucleaire-n-est-pas-notre-avenir",
+      "date": "1970-01-01",
+      "summary": "Ensemble, exigeons la mise en place d’une véritable planification de l’arrêt du nucléaire. Avec la fermeture au plus tard à 40 ans de fonctionnement des réacteurs et installations nucléaires. Refusons que notre avenir et celui des…",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "sortir-du-nucleaire:petition-tian",
+      "org": "sortir-du-nucleaire",
+      "title": "Monsieur le Président, la France doit signer le Traité d'interdiction des armes nucléaires (TIAN)",
+      "url": "https://www.sortirdunucleaire.org/Petition-TIAN",
+      "date": "1970-01-01",
+      "summary": "Une pétition adressée à Emmanuel Macron pour lui demander de ratifier le Traité d'interdiction des armes nucléaires.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "sortir-du-nucleaire:petition-hecatombe-invisible",
+      "org": "sortir-du-nucleaire",
+      "title": "Protégeons le vivant ! Imposons un suivi annuel obligatoire de la mortalité induite par les prélèvements d’eau des centrales nucléaires !",
+      "url": "https://www.sortirdunucleaire.org/petition-hecatombe-invisible",
+      "date": "1970-01-01",
+      "summary": "Chaque minute, pour son refroidissement, une centrale nucléaire à circuit ouvert peut pomper l’équivalent d’une piscine olympique d’eau. Les prises d’eau aspirent à vive allure toute la vie qui s’y trouve : les animaux se retrouvent pris…",
       "signatures": null,
       "dateUnknown": true
     }

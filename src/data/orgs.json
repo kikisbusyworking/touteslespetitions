@@ -87,5 +87,26 @@
       "consommation-sante"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "sortir-du-nucleaire",
+    "name": "Sortir du nucléaire",
+    "url": "https://www.sortirdunucleaire.org/",
+    "scraper": "sortirdunucleaire",
+    "defaultThemes": [
+      "climat-energie"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "lpo",
+    "name": "LPO",
+    "url": "https://www.lpo.fr/",
+    "scraper": "lpo",
+    "defaultThemes": [
+      "climat-energie",
+      "animaux"
+    ],
+    "defaultScope": "France"
   }
 ]
