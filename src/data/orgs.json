@@ -108,5 +108,16 @@
       "animaux"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "sea-shepherd",
+    "name": "Sea Shepherd France",
+    "url": "https://seashepherd.fr/",
+    "scraper": "seashepherd",
+    "defaultThemes": [
+      "oceans-peche",
+      "animaux"
+    ],
+    "defaultScope": "International"
   }
 ]
