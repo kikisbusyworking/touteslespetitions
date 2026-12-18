@@ -11,5 +11,57 @@
     "themes": [
       "droits-des-femmes"
     ]
+  },
+  {
+    "id": "assemblee-nationale:i-7121",
+    "org": "assemblee-nationale",
+    "title": "Pour l’abolition de la chasse à courre",
+    "url": "https://petitions.assemblee-nationale.fr/initiatives/i-7121?locale=fr",
+    "date": "2026-11-03",
+    "summary": "Pétition citoyenne déposée par Pierre Rigaux sur la plateforme de l’Assemblée nationale : elle demande l’interdiction de la chasse à courre et des sanctions pour ses participants.",
+    "signatures": 143666,
+    "scope": "France",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "welfarm:urgence-saumons",
+    "org": "welfarm",
+    "title": "Non aux fermes-usines de saumons !",
+    "url": "https://urgence-saumons.fr/",
+    "date": null,
+    "summary": "Campagne de Welfarm contre l’élevage industriel de saumons.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "welfarm:stop-castration",
+    "org": "welfarm",
+    "title": "#StopCastration : coupons court à la castration des porcelets",
+    "url": "https://stopcastration.fr/",
+    "date": null,
+    "summary": "Campagne de Welfarm pour mettre fin à la castration des porcelets.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "welfarm:sortie-de-route",
+    "org": "welfarm",
+    "title": "Sortie de route : stop au calvaire des veaux non sevrés transportés par Brittany Ferries",
+    "url": "https://sortiederoute.welfarm.fr/",
+    "date": null,
+    "summary": "Campagne de Welfarm contre le transport de veaux non sevrés par Brittany Ferries.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "animaux"
+    ]
   }
 ]

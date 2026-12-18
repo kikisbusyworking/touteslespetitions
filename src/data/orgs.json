@@ -160,5 +160,23 @@
       "animaux"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "welfarm",
+    "name": "Welfarm",
+    "url": "https://welfarm.fr/",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "assemblee-nationale",
+    "name": "Assemblée nationale (pétitions citoyennes)",
+    "url": "https://petitions.assemblee-nationale.fr/",
+    "defaultThemes": [
+      "democratie"
+    ],
+    "defaultScope": "France"
   }
 ]

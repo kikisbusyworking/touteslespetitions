@@ -1,80 +1,80 @@
 {
-  "generatedAt": "2026-12-18T13:24:27.632Z",
+  "generatedAt": "2026-12-18T13:30:41.224Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-18T13:23:34.622Z"
+      "at": "2026-12-18T13:29:57.415Z"
     },
     "amnesty": {
       "ok": true,
-      "count": 14,
-      "at": "2026-12-18T13:23:39.190Z"
+      "count": 11,
+      "at": "2026-12-18T13:30:00.744Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-18T13:23:40.752Z"
+      "at": "2026-12-18T13:30:02.532Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-18T13:23:43.118Z"
+      "at": "2026-12-18T13:30:05.804Z"
     },
     "wwf": {
       "ok": true,
       "count": 5,
-      "at": "2026-12-18T13:23:45.099Z"
+      "at": "2026-12-18T13:30:07.059Z"
     },
     "medecins-du-monde": {
       "ok": true,
       "count": 1,
-      "at": "2026-12-18T13:23:46.337Z"
+      "at": "2026-12-18T13:30:08.252Z"
     },
     "trente-millions": {
       "ok": true,
       "count": 18,
-      "at": "2026-12-18T13:23:53.259Z"
+      "at": "2026-12-18T13:30:14.979Z"
     },
     "foodwatch": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T13:23:54.688Z"
+      "at": "2026-12-18T13:30:15.893Z"
     },
     "sortir-du-nucleaire": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T13:23:56.204Z"
+      "at": "2026-12-18T13:30:17.838Z"
     },
     "lpo": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-18T13:23:58.389Z"
+      "at": "2026-12-18T13:30:19.878Z"
     },
     "sea-shepherd": {
       "ok": true,
       "count": 3,
-      "at": "2026-12-18T13:23:59.492Z"
+      "at": "2026-12-18T13:30:20.747Z"
     },
     "one-voice": {
       "ok": true,
       "count": 10,
-      "at": "2026-12-18T13:24:02.374Z"
+      "at": "2026-12-18T13:30:23.779Z"
     },
     "pollinis": {
       "ok": true,
       "count": 8,
-      "at": "2026-12-18T13:24:05.283Z"
+      "at": "2026-12-18T13:30:25.839Z"
     },
     "quechoisir": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-18T13:24:06.621Z"
+      "at": "2026-12-18T13:30:27.218Z"
     },
     "fondation-brigitte-bardot": {
       "ok": true,
       "count": 15,
-      "at": "2026-12-18T13:24:27.624Z"
+      "at": "2026-12-18T13:30:41.203Z"
     }
   },
   "petitions": [
@@ -137,6 +137,19 @@
       "signatures": null
     },
     {
+      "id": "assemblee-nationale:i-7121",
+      "org": "assemblee-nationale",
+      "title": "Pour l’abolition de la chasse à courre",
+      "url": "https://petitions.assemblee-nationale.fr/initiatives/i-7121?locale=fr",
+      "date": "2026-11-03",
+      "summary": "Pétition citoyenne déposée par Pierre Rigaux sur la plateforme de l’Assemblée nationale : elle demande l’interdiction de la chasse à courre et des sanctions pour ses participants.",
+      "signatures": 143666,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ]
+    },
+    {
       "id": "bloom:measure-33m",
       "org": "bloom",
       "title": "Stoppons les 1 % des géants de la pêche qui détruisent 99 % des pêcheurs !",
@@ -195,24 +208,6 @@
       "signatures": 43332
     },
     {
-      "id": "amnesty:owen-chow",
-      "org": "amnesty",
-      "title": "Liberté pour Owen Chow, condamné à plus de 12 ans de prison pour avoir défendu la démocratie à Hong Kong",
-      "url": "https://www.amnesty.fr/petitions/owen-chow/",
-      "date": "2026-10-16",
-      "summary": "Owen Chow a été emprisonné et placé à l'isolement pour avoir milité pacifiquement contre la mainmise de la Chine sur Hong Kong.",
-      "signatures": 46865
-    },
-    {
-      "id": "amnesty:rokiatou-doumbia",
-      "org": "amnesty",
-      "title": "Liberté pour Rokiatou Doumbia, en prison pour avoir critiqué l’inflation et l’insécurité au Mali",
-      "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
-      "date": "2026-10-16",
-      "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
-      "signatures": 48539
-    },
-    {
       "id": "amnesty:ruth-lopez",
       "org": "amnesty",
       "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
@@ -232,15 +227,6 @@
       "themes": [
         "consommation-sante"
       ]
-    },
-    {
-      "id": "amnesty:marwa-arafa",
-      "org": "amnesty",
-      "title": "Liberté pour Marwa Arafa, emprisonnée pour avoir soutenu des prisonnier·ères, dont des enfants, en Égypte !",
-      "url": "https://www.amnesty.fr/petitions/marwa-arafa/",
-      "date": "2026-10-14",
-      "summary": "Arrêtée en avril 2020, Marwa Arafa est détenue arbitrairement depuis six ans dans les geôles égyptiennes. Aujourd'hui, elle risque l'emprisonnement à vie.",
-      "signatures": 50453
     },
     {
       "id": "greenpeace:petition-aires-marines-protegees",
@@ -472,7 +458,7 @@
       "url": "https://www.30millionsdamis.fr/petition/42-accelerons-la-fin-de-la-captivite-des-animaux-sauvages-a-des-fins-commerciales/",
       "date": "2026-02-17",
       "summary": "",
-      "signatures": 16241
+      "signatures": 16242
     },
     {
       "id": "bloom:ingerence-americaine-europe",
@@ -481,7 +467,7 @@
       "url": "https://petitions.bloomassociation.org/fr/ingerence-americaine-europe",
       "date": "2026-02-05",
       "summary": "L’heure est grave. La droite européenne s’est alliée à l’extrême droite et à l’administration Trump pour démanteler les lois qui protègent nos droits, notre santé, notre économie, nos démocraties et le climat. La droite a trahi les…",
-      "signatures": 32610,
+      "signatures": 32611,
       "scope": "Europe",
       "themes": [
         "democratie"
@@ -928,7 +914,7 @@
       "url": "https://www.30millionsdamis.fr/petition/21-contre-le-plumage-des-oies-vivantes/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 168057
+      "signatures": 168058
     },
     {
       "id": "trente-millions:18-sauvons-les-galgos",
@@ -1086,7 +1072,7 @@
       "url": "https://seashepherd.fr/petitions/petition/13",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 2061,
+      "signatures": 2062,
       "dateUnknown": true
     },
     {
@@ -1227,7 +1213,11 @@
       "date": "1970-01-01",
       "summary": "En 2023, une enquête de Vakita Media a révélé la situation alarmante de Lakshmi, une éléphante maintenue captive dans un temple affilié à la guide spirituelle Amma en Inde. Enchaînée et isolée, elle présente tous les signes d'une profonde…",
       "signatures": null,
-      "dateUnknown": true
+      "dateUnknown": true,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ]
     },
     {
       "id": "fbb:non-au-massacre-de-3-millions-de-chiens-au-maroc",
@@ -1237,7 +1227,11 @@
       "date": "1970-01-01",
       "summary": "La FBB dénonce avec la plus grande fermeté la campagne d'élimination massive de 3 MILLIONS de chiens errants lancée par le Maroc...",
       "signatures": null,
-      "dateUnknown": true
+      "dateUnknown": true,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ]
     },
     {
       "id": "fbb:top-aux-massacres-danes-pour-lejiao-qui-nest-que-cruaute",
@@ -1247,7 +1241,11 @@
       "date": "1970-01-01",
       "summary": "Stop aux massacres d’ânes pour l’éjiao : signez pour mettre fin à cette exploitation cruelle des ânes pour un marché inutile.",
       "signatures": null,
-      "dateUnknown": true
+      "dateUnknown": true,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ]
     },
     {
       "id": "fbb:petition-stop-a-leducation-par-la-violence",
@@ -1257,7 +1255,11 @@
       "date": "1970-01-01",
       "summary": "Stop à l’éducation violente : Découvrez notre pétition pour agir contre la violence éducative et protéger les enfants et les animaux.",
       "signatures": null,
-      "dateUnknown": true
+      "dateUnknown": true,
+      "scope": "France",
+      "themes": [
+        "droits-humains"
+      ]
     },
     {
       "id": "fbb:non-a-la-chasse-aux-trophees",
@@ -1277,7 +1279,11 @@
       "date": "1970-01-01",
       "summary": "Libérons l’ourse Masha : Rejoignez la mobilisation pour mettre fin à son enfermement. Signez la pétition de la Fondation Brigitte Bardot.",
       "signatures": null,
-      "dateUnknown": true
+      "dateUnknown": true,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ]
     },
     {
       "id": "fbb:halte-aux-abus-de-la-chasse",
@@ -1307,7 +1313,11 @@
       "date": "1970-01-01",
       "summary": "Non au festival de la viande de chien de Yulin : soutenez la Fondation BB pour interdire cet événement cruel et défendre les chiens.",
       "signatures": null,
-      "dateUnknown": true
+      "dateUnknown": true,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ]
     },
     {
       "id": "fbb:stop-massacre-galgos-espagne",
@@ -1317,7 +1327,11 @@
       "date": "1970-01-01",
       "summary": "Stop au massacre des Galgos en Espagne : mobilisez-vous pour protéger ces chiens victimes de cruautés après la saison de chasse.",
       "signatures": null,
-      "dateUnknown": true
+      "dateUnknown": true,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ]
     },
     {
       "id": "fbb:stop-experimentation-animale",
@@ -1337,7 +1351,11 @@
       "date": "1970-01-01",
       "summary": "Pétition : massacre des chiens errants en Roumanie. Aidez-nous à stopper ces pratiques cruelles en signant pour leur protection et leur bien-être.",
       "signatures": null,
-      "dateUnknown": true
+      "dateUnknown": true,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ]
     },
     {
       "id": "fbb:stop-longs-transports-fermes-usines",
@@ -1357,6 +1375,48 @@
       "date": "1970-01-01",
       "summary": "Pour un cirque sans animaux : signez la pétition de la Fondation BB pour abolir l’exploitation animale dans les spectacles de cirque.",
       "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "welfarm:urgence-saumons",
+      "org": "welfarm",
+      "title": "Non aux fermes-usines de saumons !",
+      "url": "https://urgence-saumons.fr/",
+      "date": "1970-01-01",
+      "summary": "Campagne de Welfarm contre l’élevage industriel de saumons.",
+      "signatures": null,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "welfarm:stop-castration",
+      "org": "welfarm",
+      "title": "#StopCastration : coupons court à la castration des porcelets",
+      "url": "https://stopcastration.fr/",
+      "date": "1970-01-01",
+      "summary": "Campagne de Welfarm pour mettre fin à la castration des porcelets.",
+      "signatures": null,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "welfarm:sortie-de-route",
+      "org": "welfarm",
+      "title": "Sortie de route : stop au calvaire des veaux non sevrés transportés par Brittany Ferries",
+      "url": "https://sortiederoute.welfarm.fr/",
+      "date": "1970-01-01",
+      "summary": "Campagne de Welfarm contre le transport de veaux non sevrés par Brittany Ferries.",
+      "signatures": null,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
       "dateUnknown": true
     }
   ]
