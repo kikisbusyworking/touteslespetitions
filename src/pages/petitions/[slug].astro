@@ -33,7 +33,6 @@ const desc = `${p.summary} Pétition de ${p.orgName}.`;
     <ul class="list">{related.map((r) => <PetitionCard p={r} />)}</ul>
   </>}
   <style>
-    @media (max-width:640px) { .pn { grid-template-columns:1fr; } }
     .crumbs { font-size:.85rem; color:var(--muted); margin:8px 0 12px; }
     .big { font-size:1.1rem; margin:12px 0; }
     .note { color:var(--muted); font-size:.85rem; }
