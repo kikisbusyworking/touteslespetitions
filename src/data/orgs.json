@@ -178,5 +178,14 @@
       "democratie"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "ciwf",
+    "name": "CIWF France",
+    "url": "https://www.ciwf.fr/",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "International"
   }
 ]

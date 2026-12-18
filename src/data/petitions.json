@@ -1,80 +1,80 @@
 {
-  "generatedAt": "2026-12-18T14:00:12.828Z",
+  "generatedAt": "2026-12-18T14:03:49.307Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-18T13:59:30.019Z"
+      "at": "2026-12-18T14:03:24.725Z"
     },
     "amnesty": {
       "ok": true,
       "count": 14,
-      "at": "2026-12-18T13:59:32.730Z"
+      "at": "2026-12-18T14:03:27.781Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-18T13:59:34.075Z"
+      "at": "2026-12-18T14:03:28.400Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-18T13:59:36.893Z"
+      "at": "2026-12-18T14:03:31.345Z"
     },
     "wwf": {
       "ok": true,
       "count": 5,
-      "at": "2026-12-18T13:59:38.061Z"
+      "at": "2026-12-18T14:03:32.411Z"
     },
     "medecins-du-monde": {
       "ok": true,
       "count": 1,
-      "at": "2026-12-18T13:59:39.066Z"
+      "at": "2026-12-18T14:03:33.481Z"
     },
     "trente-millions": {
       "ok": true,
       "count": 18,
-      "at": "2026-12-18T13:59:45.697Z"
+      "at": "2026-12-18T14:03:34.021Z"
     },
     "foodwatch": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T13:59:47.878Z"
+      "at": "2026-12-18T14:03:37.140Z"
     },
     "sortir-du-nucleaire": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T13:59:49.643Z"
+      "at": "2026-12-18T14:03:38.927Z"
     },
     "lpo": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-18T13:59:51.137Z"
+      "at": "2026-12-18T14:03:39.363Z"
     },
     "sea-shepherd": {
       "ok": true,
       "count": 3,
-      "at": "2026-12-18T13:59:52.081Z"
+      "at": "2026-12-18T14:03:40.378Z"
     },
     "one-voice": {
       "ok": true,
       "count": 10,
-      "at": "2026-12-18T13:59:55.159Z"
+      "at": "2026-12-18T14:03:43.487Z"
     },
     "pollinis": {
       "ok": true,
       "count": 8,
-      "at": "2026-12-18T13:59:57.280Z"
+      "at": "2026-12-18T14:03:45.574Z"
     },
     "quechoisir": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-18T13:59:58.933Z"
+      "at": "2026-12-18T14:03:47.245Z"
     },
     "fondation-brigitte-bardot": {
       "ok": true,
       "count": 15,
-      "at": "2026-12-18T14:00:12.809Z"
+      "at": "2026-12-18T14:03:49.286Z"
     }
   },
   "petitions": [
@@ -1535,6 +1535,76 @@
       "summary": "Campagne de Welfarm contre le transport de veaux non sevrés par Brittany Ferries.",
       "signatures": null,
       "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "ciwf:172588",
+      "org": "ciwf",
+      "title": "Irish Ferries : stop aux transports d’animaux vivants !",
+      "url": "https://action.ciwf.fr/page/172588/action/1",
+      "date": "1970-01-01",
+      "summary": "Action de CIWF France pour interpeller la compagnie Irish Ferries et mettre fin au transport d’animaux vivants à bord de ses ferries.",
+      "signatures": null,
+      "scope": "Europe",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "ciwf:195827",
+      "org": "ciwf",
+      "title": "Stop à l’élevage de thon",
+      "url": "https://action.ciwf.fr/page/195827/petition/1",
+      "date": "1970-01-01",
+      "summary": "Pétition de CIWF France contre l’élevage de thons : leur place est dans l’océan, à l’état sauvage.",
+      "signatures": null,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "ciwf:201738",
+      "org": "ciwf",
+      "title": "Stop à l’élevage de pieuvres",
+      "url": "https://action.ciwf.fr/page/201738/petition/1",
+      "date": "1970-01-01",
+      "summary": "Pétition de CIWF France contre l’élevage de pieuvres : leur place est dans l’océan, à l’état sauvage.",
+      "signatures": null,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "ciwf:200613",
+      "org": "ciwf",
+      "title": "Il est temps de mettre fin aux cages",
+      "url": "https://action.ciwf.fr/page/200613/action/1",
+      "date": "1970-01-01",
+      "summary": "Action de CIWF France : la Commission européenne a promis d’agir pour la fin des cages dans les élevages, il s’agit de s’assurer que cela soit effectif.",
+      "signatures": null,
+      "scope": "Europe",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "ciwf:182485",
+      "org": "ciwf",
+      "title": "Les poissons méritent aussi d’être protégés !",
+      "url": "https://action.ciwf.fr/page/182485/petition/1",
+      "date": "1970-01-01",
+      "summary": "Pétition de CIWF France pour protéger les poissons d’élevage au sein de l’Union européenne.",
+      "signatures": null,
+      "scope": "Europe",
       "themes": [
         "animaux"
       ],

@@ -157,5 +157,70 @@
     "themes": [
       "droits-humains"
     ]
+  },
+  {
+    "id": "ciwf:172588",
+    "org": "ciwf",
+    "title": "Irish Ferries : stop aux transports d’animaux vivants !",
+    "url": "https://action.ciwf.fr/page/172588/action/1",
+    "date": null,
+    "summary": "Action de CIWF France pour interpeller la compagnie Irish Ferries et mettre fin au transport d’animaux vivants à bord de ses ferries.",
+    "signatures": null,
+    "scope": "Europe",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "ciwf:195827",
+    "org": "ciwf",
+    "title": "Stop à l’élevage de thon",
+    "url": "https://action.ciwf.fr/page/195827/petition/1",
+    "date": null,
+    "summary": "Pétition de CIWF France contre l’élevage de thons : leur place est dans l’océan, à l’état sauvage.",
+    "signatures": null,
+    "scope": "International",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "ciwf:201738",
+    "org": "ciwf",
+    "title": "Stop à l’élevage de pieuvres",
+    "url": "https://action.ciwf.fr/page/201738/petition/1",
+    "date": null,
+    "summary": "Pétition de CIWF France contre l’élevage de pieuvres : leur place est dans l’océan, à l’état sauvage.",
+    "signatures": null,
+    "scope": "International",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "ciwf:200613",
+    "org": "ciwf",
+    "title": "Il est temps de mettre fin aux cages",
+    "url": "https://action.ciwf.fr/page/200613/action/1",
+    "date": null,
+    "summary": "Action de CIWF France : la Commission européenne a promis d’agir pour la fin des cages dans les élevages, il s’agit de s’assurer que cela soit effectif.",
+    "signatures": null,
+    "scope": "Europe",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "ciwf:182485",
+    "org": "ciwf",
+    "title": "Les poissons méritent aussi d’être protégés !",
+    "url": "https://action.ciwf.fr/page/182485/petition/1",
+    "date": null,
+    "summary": "Pétition de CIWF France pour protéger les poissons d’élevage au sein de l’Union européenne.",
+    "signatures": null,
+    "scope": "Europe",
+    "themes": [
+      "animaux"
+    ]
   }
 ]
