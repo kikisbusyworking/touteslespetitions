@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-18T05:52:04.462Z",
+  "generatedAt": "2026-12-18T09:46:00.639Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-18T05:51:57.125Z"
+      "at": "2026-12-18T09:45:52.538Z"
     },
     "amnesty": {
       "ok": true,
       "count": 14,
-      "at": "2026-12-18T05:51:59.781Z"
+      "at": "2026-12-18T09:45:55.633Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-18T05:52:01.416Z"
+      "at": "2026-12-18T09:45:57.768Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-18T05:52:04.447Z"
+      "at": "2026-12-18T09:46:00.627Z"
     }
   },
   "petitions": [
@@ -79,7 +79,7 @@
       "url": "https://petitions.bloomassociation.org/fr/measure-33m",
       "date": "2026-11-02",
       "summary": "Seulement 1% des navires de l’UE capturent 55 % des poissons. Exigeons l’adoption de la Mesure 33 et le démantèlement des navires de plus de 33 mètres",
-      "signatures": 926,
+      "signatures": 929,
       "scope": "Europe",
       "themes": [
         "oceans-peche"
@@ -265,10 +265,10 @@
     {
       "id": "fondation-des-femmes:loi-integrale",
       "org": "fondation-des-femmes",
-      "title": "Manifeste pour une loi intégrale contre les violences sexuelles",
-      "url": "https://fondationdesfemmes.org/actualites/manifeste-pour-une-loi-integrale-discours-du-8-juin-2026/",
+      "title": "Pour une loi-cadre intégrale contre les violences sexuelles",
+      "url": "https://www.loi-integrale.fr/",
       "date": "2026-06-08",
-      "summary": "Lue place Vendôme par une coalition de 150 associations, ONG et syndicats, la tribune exige une loi intégrale contre les violences sexuelles.",
+      "summary": "Portée par la Fondation des femmes et une coalition féministe de 150 associations, ONG et syndicats : la pétition réclame une loi intégrale contre les violences sexuelles.",
       "signatures": null,
       "scope": "France",
       "themes": [
@@ -503,7 +503,7 @@
       "url": "https://petitions.bloomassociation.org/fr/stop-mega-trawlers",
       "date": "2023-03-13",
       "summary": "Saviez-vous que 1% de la flotte de pêche européenne capture la moitié des poissons en Europe ? Ces navires-usines peuvent mesurer jusqu’à 144 mètres de long et capturer 400 000 kilos de poissons par jour ! C’est autant que 1000 navires de…",
-      "signatures": 97782,
+      "signatures": 97783,
       "themes": [
         "oceans-peche"
       ],
