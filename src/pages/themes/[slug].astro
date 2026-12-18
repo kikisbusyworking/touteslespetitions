@@ -22,7 +22,7 @@ const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
     <div class="content">
     <nav class="crumbs"><a href="/">Toutes les pétitions</a> › {t.name}</nav>
     <h1><span class="dot big" style={`--c:${t.color}`}></span>Pétitions : {t.name}</h1>
-    <p class="lead">{t.intro} {list.length} {list.length > 1 ? "pétitions" : "pétition"}{total > 0 && <>, {nf.format(total)} signatures au total</>}. <span class="upd">Dernière pétition ajoutée le {fmtDate(last)}.</span></p>
+    <p class="lead">{t.intro} {list.length} {list.length > 1 ? "pétitions" : "pétition"}. <span class="upd">Dernière pétition ajoutée le {fmtDate(last)}.</span></p>
     <ListTools petitions={list} preset={{ theme: t.slug }} />
     <ul class="list">{list.map((p) => <PetitionCard p={p} />)}</ul>
     {near.length > 0 && <p class="near">Thèmes proches : {near.map((x) => <a class="pill" style={`--c:${x.color}`} href={`/themes/${x.slug}/`}><span class="dot"></span>{x.name}</a>)}</p>}

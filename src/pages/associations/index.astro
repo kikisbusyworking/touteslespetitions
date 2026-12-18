@@ -13,7 +13,7 @@ const rows = sources.map((o) => {
   <p class="lead">Les associations dont les pétitions sont listées ici. Chaque page regroupe toutes leurs pétitions en cours.</p>
   <ul class="orgs">
     {rows.map(({ o, n, sig }) => (
-      <li><a href={`/associations/${o.id}/`}><span class="nm"><OrgLogo id={o.id} name={o.name} size={40} /><strong>{o.name}</strong></span><span class="ct">{n} {n > 1 ? "pétitions" : "pétition"}{sig > 0 && <> · {nf.format(sig)} signatures</>}</span></a></li>
+      <li><a href={`/associations/${o.id}/`}><span class="nm"><OrgLogo id={o.id} name={o.name} size={40} /><strong>{o.name}</strong></span><span class="ct">{n} {n > 1 ? "pétitions" : "pétition"}</span></a></li>
     ))}
   </ul>
   <p class="more">Une association manque ? <a href="/proposer-une-source/">Proposez-la</a>.</p>
