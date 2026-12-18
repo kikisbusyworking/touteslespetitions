@@ -18,6 +18,7 @@ const { p } = Astro.props;
   <h2><a href={`/petitions/${p.slug}/`}>{p.title}</a></h2>
   {p.summary && <p class="sum">{p.summary}</p>}
   <div class="foot-card">
+    {p.signatures != null && <strong>{nf.format(p.signatures)} signatures</strong>}
     <a class="btn" href={p.url} target="_blank" rel="noopener">Voir et signer chez {p.orgName}</a>
   </div>
 </li>

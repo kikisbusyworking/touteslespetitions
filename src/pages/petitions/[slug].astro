@@ -12,7 +12,7 @@ const related = petitions
   .sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0))
   .slice(0, 3);
 const th = p.themes[0];
-const desc = `${p.summary} Pétition de ${p.orgName}.`;
+const desc = `${p.summary} Pétition de ${p.orgName}${p.signatures != null ? `, ${nf.format(p.signatures)} signatures` : ""}.`;
 ---
 <Base title={p.title} description={desc.slice(0, 300)}>
   <nav class="crumbs"><a href="/">Toutes les pétitions</a>{p.themes[0] && <> › <a href={`/themes/${p.themes[0].slug}/`}>{p.themes[0].name}</a></>}</nav>
@@ -23,6 +23,7 @@ const desc = `${p.summary} Pétition de ${p.orgName}.`;
   </div>
   <h1>{p.title}</h1>
   {p.summary && <p class="sum">{p.summary}</p>}
+  {p.signatures != null && <p class="big"><strong>{nf.format(p.signatures)}</strong> signatures au dernier relevé</p>}
   <p><a class="btn" href={p.url} target="_blank" rel="noopener">Lire et signer chez {p.orgName}</a></p>
   <p class="note">La pétition est hébergée par {p.orgName} : la signature se fait sur leur site, nous ne collectons aucune donnée.</p>
   {p.themes.length > 0 && <ul class="chips">{p.themes.map((t) => <li><a href={`/themes/${t.slug}/`}><span class="dot" style={`--c:${t.color}`}></span>{t.name}</a></li>)}</ul>}
