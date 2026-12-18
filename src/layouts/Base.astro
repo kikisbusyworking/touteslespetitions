@@ -43,8 +43,8 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
           <summary>Filtrer <span aria-hidden="true">▾</span></summary>
           <form class="menu-list hf-form" id="hf" onsubmit="return false">
             <MultiFilter id="h-theme" all="Thèmes" plural="thèmes" options={themes.map((x) => ({ value: x.slug, label: x.name, color: x.color }))} />
-            <MultiFilter id="h-scope" all="Portée" plural="portées" options={[{ value: "France", label: "France" }, { value: "International", label: "International" }]} />
             <MultiFilter id="h-source" all="Associations" plural="associations" options={sources.map((o) => ({ value: o.id, label: o.name }))} />
+            <MultiFilter id="h-scope" all="Portée" plural="portées" options={[{ value: "France", label: "France" }, { value: "International", label: "International" }]} />
             <button type="submit" class="hf-go">Voir les pétitions</button>
           </form>
         </details>

@@ -54,12 +54,12 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
       <form class="filters" id="filters" onsubmit="return false">
         <div class="row">
           <MultiFilter id="theme" all="Thèmes" plural="thèmes" options={themes.map((x) => ({ value: x.slug, label: x.name, color: x.color }))} />
-          <MultiFilter id="scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
           <MultiFilter id="source" all="Associations" plural="associations" options={sources.map((o) => ({ value: o.id, label: o.name }))} />
           <select id="sort" aria-label="Tri">
             <option value="date">Plus récentes</option>
             <option value="sig">Plus signées</option>
           </select>
+          <MultiFilter id="scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
         </div>
         <p class="count" id="count" aria-live="polite"></p>
       </form>

@@ -11,9 +11,9 @@ const scopes = [...new Set(allPetitions.map((p) => p.scope))].filter(Boolean);
 ---
 <form class="tools" id="tools" onsubmit="return false">
   <MultiFilter id="t-theme" all="Thèmes" plural="thèmes" checked={preset.theme ? [preset.theme] : []} options={themes.map((x) => ({ value: x.slug, label: x.name, color: x.color }))} />
-  <MultiFilter id="t-scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
   <MultiFilter id="t-source" all="Associations" plural="associations" checked={preset.source ? [preset.source] : []} options={sources.map((o) => ({ value: o.id, label: o.name }))} />
-  <select id="t-sort" aria-label="Tri"><option value="sig">Plus signées</option><option value="date">Plus récentes</option></select>
+  <select id="t-sort" aria-label="Tri"><option value="date">Plus récentes</option><option value="sig">Plus signées</option></select>
+  <MultiFilter id="t-scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
 </form>
 <p class="tcount" id="tcount" aria-live="polite"></p>
 <template id="extra-cards">{extras.map((p) => <PetitionCard p={p} />)}</template>

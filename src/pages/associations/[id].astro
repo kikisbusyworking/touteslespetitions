@@ -9,7 +9,7 @@ export function getStaticPaths() {
   return sources.map((o) => ({ params: { id: o.id }, props: { o } }));
 }
 const { o } = Astro.props;
-const list = petitions.filter((p) => p.org === o.id).sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0) || b.date.localeCompare(a.date));
+const list = petitions.filter((p) => p.org === o.id).sort((a, b) => b.date.localeCompare(a.date));
 const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
 const orgThemes = themes.filter((t) => list.some((p) => p.themes.some((x) => x.slug === t.slug)));
 ---
