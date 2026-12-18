@@ -119,5 +119,36 @@
       "animaux"
     ],
     "defaultScope": "International"
+  },
+  {
+    "id": "one-voice",
+    "name": "One Voice",
+    "url": "https://one-voice.fr/",
+    "scraper": "onevoice",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "pollinis",
+    "name": "Pollinis",
+    "url": "https://www.pollinis.org/",
+    "scraper": "pollinis",
+    "defaultThemes": [
+      "animaux",
+      "consommation-sante"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "quechoisir",
+    "name": "UFC-Que Choisir",
+    "url": "https://www.quechoisir.org/",
+    "scraper": "quechoisir",
+    "defaultThemes": [
+      "consommation-sante"
+    ],
+    "defaultScope": "France"
   }
 ]

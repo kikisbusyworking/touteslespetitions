@@ -1,60 +1,75 @@
 {
-  "generatedAt": "2026-12-18T10:17:12.908Z",
+  "generatedAt": "2026-12-18T10:43:46.205Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-18T10:17:01.150Z"
+      "at": "2026-12-18T10:43:18.858Z"
     },
     "amnesty": {
       "ok": true,
-      "count": 11,
-      "at": "2026-12-18T10:17:04.453Z"
+      "count": 14,
+      "at": "2026-12-18T10:43:21.694Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-18T10:17:04.808Z"
+      "at": "2026-12-18T10:43:22.172Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-18T10:17:06.675Z"
+      "at": "2026-12-18T10:43:24.928Z"
     },
     "wwf": {
       "ok": true,
       "count": 5,
-      "at": "2026-12-18T10:17:07.805Z"
+      "at": "2026-12-18T10:43:26.413Z"
     },
     "medecins-du-monde": {
       "ok": true,
       "count": 1,
-      "at": "2026-12-18T10:17:08.848Z"
+      "at": "2026-12-18T10:43:27.456Z"
     },
     "trente-millions": {
       "ok": true,
       "count": 18,
-      "at": "2026-12-18T10:17:09.210Z"
+      "at": "2026-12-18T10:43:33.936Z"
     },
     "foodwatch": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T10:17:10.077Z"
+      "at": "2026-12-18T10:43:35.417Z"
     },
     "sortir-du-nucleaire": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-18T10:17:11.648Z"
+      "at": "2026-12-18T10:43:37.040Z"
     },
     "lpo": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-18T10:17:12.029Z"
+      "at": "2026-12-18T10:43:38.738Z"
     },
     "sea-shepherd": {
       "ok": true,
       "count": 3,
-      "at": "2026-12-18T10:17:12.901Z"
+      "at": "2026-12-18T10:43:39.594Z"
+    },
+    "one-voice": {
+      "ok": true,
+      "count": 10,
+      "at": "2026-12-18T10:43:42.640Z"
+    },
+    "pollinis": {
+      "ok": true,
+      "count": 8,
+      "at": "2026-12-18T10:43:44.763Z"
+    },
+    "quechoisir": {
+      "ok": true,
+      "count": 2,
+      "at": "2026-12-18T10:43:46.191Z"
     }
   },
   "petitions": [
@@ -175,6 +190,24 @@
       "signatures": 43332
     },
     {
+      "id": "amnesty:owen-chow",
+      "org": "amnesty",
+      "title": "Liberté pour Owen Chow, condamné à plus de 12 ans de prison pour avoir défendu la démocratie à Hong Kong",
+      "url": "https://www.amnesty.fr/petitions/owen-chow/",
+      "date": "2026-10-16",
+      "summary": "Owen Chow a été emprisonné et placé à l'isolement pour avoir milité pacifiquement contre la mainmise de la Chine sur Hong Kong.",
+      "signatures": 46865
+    },
+    {
+      "id": "amnesty:rokiatou-doumbia",
+      "org": "amnesty",
+      "title": "Liberté pour Rokiatou Doumbia, en prison pour avoir critiqué l’inflation et l’insécurité au Mali",
+      "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
+      "date": "2026-10-16",
+      "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
+      "signatures": 48539
+    },
+    {
       "id": "amnesty:ruth-lopez",
       "org": "amnesty",
       "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
@@ -194,6 +227,15 @@
       "themes": [
         "consommation-sante"
       ]
+    },
+    {
+      "id": "amnesty:marwa-arafa",
+      "org": "amnesty",
+      "title": "Liberté pour Marwa Arafa, emprisonnée pour avoir soutenu des prisonnier·ères, dont des enfants, en Égypte !",
+      "url": "https://www.amnesty.fr/petitions/marwa-arafa/",
+      "date": "2026-10-14",
+      "summary": "Arrêtée en avril 2020, Marwa Arafa est détenue arbitrairement depuis six ans dans les geôles égyptiennes. Aujourd'hui, elle risque l'emprisonnement à vie.",
+      "signatures": 50453
     },
     {
       "id": "greenpeace:petition-aires-marines-protegees",
@@ -240,7 +282,7 @@
       "url": "https://www.30millionsdamis.fr/petition/pour-linterdiction-ferme-et-definitive-des-salons-du-chiot-et-du-chaton/",
       "date": "2026-09-14",
       "summary": "",
-      "signatures": 40254
+      "signatures": 40255
     },
     {
       "id": "l214:enquetes-2026-abattoir-perpignan",
@@ -505,6 +547,15 @@
       "signatures": 266073
     },
     {
+      "id": "one-voice:non-a-un-nouveau-delphinarium-a-beauval-la-france-doit-tenir-ses-promesses-envers-les-dauphins",
+      "org": "one-voice",
+      "title": "NON à un nouveau delphinarium à Beauval : la France doit tenir ses promesses envers les dauphins",
+      "url": "https://one-voice.fr/petition/non-a-un-nouveau-delphinarium-a-beauval-la-france-doit-tenir-ses-promesses-envers-les-dauphins/",
+      "date": "2025-11-06",
+      "summary": "",
+      "signatures": null
+    },
+    {
       "id": "amnesty:exigez-titres-sejour-stables-travailleurs-etrangers",
       "org": "amnesty",
       "title": "« Sans ce papier, je perds tout » : exigez des titres de séjour stables pour les travailleur·se·s étranger·e·s en France !",
@@ -525,7 +576,7 @@
       "url": "https://www.30millionsdamis.fr/petition/35-pour-la-reconnaissance-de-la-personnalite-juridique-de-lanimal/",
       "date": "2025-10-23",
       "summary": "",
-      "signatures": 275920,
+      "signatures": 275922,
       "themes": [
         "animaux",
         "droits-humains"
@@ -541,6 +592,42 @@
       "signatures": 1865
     },
     {
+      "id": "one-voice:stop-a-la-chasse-aux-especes-doiseaux-menacees",
+      "org": "one-voice",
+      "title": "Stop à la chasse aux espèces d’oiseaux menacées",
+      "url": "https://one-voice.fr/petition/stop-a-la-chasse-aux-especes-doiseaux-menacees/",
+      "date": "2025-07-30",
+      "summary": "",
+      "signatures": null
+    },
+    {
+      "id": "one-voice:on-ne-se-divertit-pas-avec-la-souffrance-interdisons-les-combats-de-coqs",
+      "org": "one-voice",
+      "title": "On ne se divertit pas avec la souffrance : interdisons les combats de coqs !",
+      "url": "https://one-voice.fr/petition/on-ne-se-divertit-pas-avec-la-souffrance-interdisons-les-combats-de-coqs/",
+      "date": "2025-07-28",
+      "summary": "",
+      "signatures": null
+    },
+    {
+      "id": "one-voice:pour-linterdiction-des-pieges",
+      "org": "one-voice",
+      "title": "Pour l’interdiction des pièges",
+      "url": "https://one-voice.fr/petition/pour-linterdiction-des-pieges/",
+      "date": "2025-06-19",
+      "summary": "",
+      "signatures": null
+    },
+    {
+      "id": "one-voice:stop-aux-installations-piscicoles",
+      "org": "one-voice",
+      "title": "Stop aux installations piscicoles !",
+      "url": "https://one-voice.fr/petition/stop-aux-installations-piscicoles/",
+      "date": "2025-06-19",
+      "summary": "",
+      "signatures": null
+    },
+    {
       "id": "amnesty:genocide-gaza-france-fin-impunite-israel",
       "org": "amnesty",
       "title": "Génocide à Gaza : la France doit mettre fin à l’impunité d’Israël !",
@@ -549,6 +636,15 @@
       "summary": "Un génocide a lieu en direct sur nos écrans. Sous le regard de nos dirigeants qui laissent l’horreur et l’impunité prendre le pas sur notre humanité. La France commence à sortir du silence, qu’elle passe aux actes ! Gaza n’a plus le temps…",
       "signatures": 162056,
       "scope": "France"
+    },
+    {
+      "id": "one-voice:non-a-la-venue-des-elephantes-des-dresseurs-gartner-a-valence-dagen",
+      "org": "one-voice",
+      "title": "NON à la venue des éléphantes des dresseurs Gartner à Valence d’Agen !",
+      "url": "https://one-voice.fr/petition/non-a-la-venue-des-elephantes-des-dresseurs-gartner-a-valence-dagen/",
+      "date": "2025-06-12",
+      "summary": "",
+      "signatures": null
     },
     {
       "id": "bloom:non-proliferation",
@@ -573,6 +669,15 @@
       "signatures": 426040
     },
     {
+      "id": "one-voice:non-a-lagrandissement-du-laboratoire-de-rousset",
+      "org": "one-voice",
+      "title": "Non au centre national de primatologie de Rousset",
+      "url": "https://one-voice.fr/petition/non-a-lagrandissement-du-laboratoire-de-rousset/",
+      "date": "2025-02-21",
+      "summary": "",
+      "signatures": null
+    },
+    {
       "id": "bloom:fossilfuelsubsidies",
       "org": "bloom",
       "title": "Mettons fin au chaos climatique : éliminons les subventions aux énergies fossiles dans l'UE !",
@@ -584,6 +689,15 @@
       "themes": [
         "climat-energie"
       ]
+    },
+    {
+      "id": "one-voice:stop-a-lutilisation-des-primates-dans-les-laboratoires-francais",
+      "org": "one-voice",
+      "title": "Stop à l’utilisation des primates dans les laboratoires français",
+      "url": "https://one-voice.fr/petition/stop-a-lutilisation-des-primates-dans-les-laboratoires-francais/",
+      "date": "2024-11-28",
+      "summary": "",
+      "signatures": null
     },
     {
       "id": "bloom:mercure",
@@ -611,6 +725,24 @@
       "themes": [
         "oceans-peche"
       ]
+    },
+    {
+      "id": "one-voice:pour-la-fermeture-de-lelevage-qui-fournit-le-cice-en-cochons-pour-lexperimentation",
+      "org": "one-voice",
+      "title": "Pour la fermeture de l’élevage qui fournit le CICE en cochons pour l’expérimentation",
+      "url": "https://one-voice.fr/petition/pour-la-fermeture-de-lelevage-qui-fournit-le-cice-en-cochons-pour-lexperimentation/",
+      "date": "2024-08-28",
+      "summary": "",
+      "signatures": null
+    },
+    {
+      "id": "one-voice:pour-que-le-cice-de-clermont-ferrand-mette-fin-a-lexperimentation-et-la-mise-a-mort-danimaux-lors-de-ses-formations",
+      "org": "one-voice",
+      "title": "Pour que le CICE de Clermont-Ferrand mette fin à l’expérimentation et la mise à mort d’animaux lors de ses formations",
+      "url": "https://one-voice.fr/petition/pour-que-le-cice-de-clermont-ferrand-mette-fin-a-lexperimentation-et-la-mise-a-mort-danimaux-lors-de-ses-formations/",
+      "date": "2024-08-28",
+      "summary": "",
+      "signatures": null
     },
     {
       "id": "bloom:protection-houat",
@@ -949,7 +1081,7 @@
       "url": "https://seashepherd.fr/petitions/petition/13",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 2055,
+      "signatures": 2058,
       "dateUnknown": true
     },
     {
@@ -970,6 +1102,106 @@
       "date": "1970-01-01",
       "summary": "",
       "signatures": 201788,
+      "dateUnknown": true
+    },
+    {
+      "id": "pollinis:pesticides-arni",
+      "org": "pollinis",
+      "title": "Pesticides ARNi : Pour un moratoire sur les pesticides génétiques en Europe",
+      "url": "https://www.pollinis.org/nos-campagnes/pesticides-arni/",
+      "date": "1970-01-01",
+      "summary": "PÉTITION. L'UE étudie une 1ère demande d'autorisation d'un pesticide génétique ARNi, sans cadre règlementaire adapté à son mode d'action spécifique.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "pollinis:non-a-la-deregulation-des-pesticides",
+      "org": "pollinis",
+      "title": "Non à la dérégulation des pesticides",
+      "url": "https://www.pollinis.org/nos-campagnes/non-a-la-deregulation-des-pesticides/",
+      "date": "1970-01-01",
+      "summary": "Mettre fin à l'opacité des décisions européennes sur les pesticides",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "pollinis:ne-laissons-pas-lagrochimie-demanteler-lanses",
+      "org": "pollinis",
+      "title": "Ne laissons pas l'agrochimie démanteler l'Anses !",
+      "url": "https://www.pollinis.org/nos-campagnes/ne-laissons-pas-lagrochimie-demanteler-lanses/",
+      "date": "1970-01-01",
+      "summary": "Mettre fin à l'opacité des décisions européennes sur les pesticides",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "pollinis:neonics",
+      "org": "pollinis",
+      "title": "Non au retour des néonicotinoïdes tueurs d’abeilles",
+      "url": "https://www.pollinis.org/nos-campagnes/neonics/",
+      "date": "1970-01-01",
+      "summary": "POLLINIS agit pour une interdiction définitive des néonicotinoïdes, insecticides neurotoxiques tueurs d'abeilles, et menace pour la biodiversité.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "pollinis:fongicides-sdhi",
+      "org": "pollinis",
+      "title": "Les fongicides SDHI : une bombe à retardement pour l'environnement.",
+      "url": "https://www.pollinis.org/nos-campagnes/fongicides-sdhi/",
+      "date": "1970-01-01",
+      "summary": "Les fongicides SDHI sont déversés en quantité industrielle en Europe. POLLINIS demande le retrait immédiat de ces tueurs d'abeilles.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "pollinis:liberer-levaluation-des-risques-des-pesticides-de-lemprise-de-lagrochimie",
+      "org": "pollinis",
+      "title": "Libérer l'évaluation des pesticides de l'emprise de l'agrochimie",
+      "url": "https://www.pollinis.org/nos-campagnes/liberer-levaluation-des-risques-des-pesticides-de-lemprise-de-lagrochimie/",
+      "date": "1970-01-01",
+      "summary": "Trop de pesticides toxiques sont utilisés par milliers de tonnes chaque année en France à cause de failles dans les procédures d'évaluation.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "pollinis:stop-aux-abeilles-et-papillons-modifies",
+      "org": "pollinis",
+      "title": "Stop aux abeilles modifiées",
+      "url": "https://www.pollinis.org/nos-campagnes/stop-aux-abeilles-et-papillons-modifies",
+      "date": "1970-01-01",
+      "summary": "Pétition POLLINIS pour un moratoire mondial sur la modification génétique des espèces sauvages dans l'environnement.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "pollinis:nouveaux-ogm-une-menace-imminente-sur-la-biodiversite",
+      "org": "pollinis",
+      "title": "Contre la dissémination de nouveaux OGM dans notre environnement",
+      "url": "https://www.pollinis.org/nos-campagnes/nouveaux-ogm-une-menace-imminente-sur-la-biodiversite/",
+      "date": "1970-01-01",
+      "summary": "POLLINIS agit face au lobbying des firmes de biotechnologie qui tentent d'assouplir la règlementation.pour commercialiser de nouveaux OGM.",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "quechoisir:action-ufc-que-choisir-petition-en-finir-avec-les-profits-excessifs-de-l-industrie-agro-alimentaire-et-des-distributeurs-n114014",
+      "org": "quechoisir",
+      "title": "En finir avec les profits excessifs de l’industrie agro-alimentaire et des distributeurs !",
+      "url": "https://www.quechoisir.org/action-ufc-que-choisir-petition-en-finir-avec-les-profits-excessifs-de-l-industrie-agro-alimentaire-et-des-distributeurs-n114014/",
+      "date": "1970-01-01",
+      "summary": "Alors que la note au supermarché enfle à vue d’œil, qui profite de l’inflation sur les produits alimentaires ?",
+      "signatures": null,
+      "dateUnknown": true
+    },
+    {
+      "id": "quechoisir:action-ufc-que-choisir-petition-pour-une-eau-du-robinet-garantie-sans-pesticides-n90426",
+      "org": "quechoisir",
+      "title": "Pour une eau du robinet garantie sans pesticides !",
+      "url": "https://www.quechoisir.org/action-ufc-que-choisir-petition-pour-une-eau-du-robinet-garantie-sans-pesticides-n90426/",
+      "date": "1970-01-01",
+      "summary": "Alors que seulement 206 pesticides sont recherchés en moyenne dans l’eau potable, sachant qu’il en existe plus de 750 dans la nature, nous demandons au Ministère de la Santé de garantir une eau du robinet sans pesticides en augmentant…",
+      "signatures": null,
       "dateUnknown": true
     }
   ]
