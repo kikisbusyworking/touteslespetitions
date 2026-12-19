@@ -7,10 +7,16 @@ export function getStaticPaths() {
   return petitions.map((p) => ({ params: { slug: p.slug }, props: { p } }));
 }
 const { p } = Astro.props;
-const shared = (x) => x.themes.filter((t) => p.themes.some((y) => y.slug === t.slug)).length;
+const mine = new Set(p.themes.map((t) => t.slug));
+const score = (x) => {
+  const sh = x.themes.filter((t) => mine.has(t.slug)).length;
+  if (!sh) return 0;
+  const union = new Set([...mine, ...x.themes.map((t) => t.slug)]).size;
+  return sh + sh / union + (x.themes[0] && p.themes[0] && x.themes[0].slug === p.themes[0].slug ? 0.5 : 0);
+};
 const related = petitions
-  .filter((x) => x.slug !== p.slug && shared(x) > 0)
-  .sort((a, b) => shared(b) - shared(a) || (b.signatures ?? 0) - (a.signatures ?? 0))
+  .filter((x) => x.slug !== p.slug && score(x) > 0)
+  .sort((a, b) => score(b) - score(a) || (b.signatures ?? 0) - (a.signatures ?? 0))
   .slice(0, 4);
 const crumbs = [{ name: "Toutes les pétitions", url: "/" }, ...(p.themes[0] ? [{ name: p.themes[0].name, url: `/themes/${p.themes[0].slug}/` }] : []), { name: p.title, url: `/petitions/${p.slug}/` }];
 const th = p.themes[0];

@@ -32,8 +32,11 @@ const { id, all, plural, options, checked = [] } = Astro.props;
     window.relatedApply = (list, cards, shown, themes, active) => {
       list.querySelectorAll(".rel-h").forEach((h) => h.remove());
       if (!active) return;
-      const set = new Set(themes.length ? themes : shown.flatMap((c) => c.dataset.themes.split("|")));
-      const rel = cards.filter((c) => !shown.includes(c) && c.dataset.themes.split("|").some((x) => set.has(x))).sort((a, b) => b.dataset.sig - a.dataset.sig).slice(0, 6);
+      const w = {};
+      if (themes.length) themes.forEach((t) => (w[t] = 1));
+      else shown.forEach((c) => c.dataset.themes.split("|").forEach((t) => (w[t] = (w[t] || 0) + 1)));
+      const score = (c) => { const ts = c.dataset.themes.split("|"); const hit = ts.filter((t) => w[t]); return hit.reduce((n, t) => n + w[t], 0) + hit.length / ts.length; };
+      const rel = cards.filter((c) => !shown.includes(c) && score(c) > 0).sort((a, b) => score(b) - score(a) || b.dataset.sig - a.dataset.sig).slice(0, 6);
       if (!rel.length) return;
       const h = document.createElement("li"); h.className = "rel-h"; h.innerHTML = "<h2>Dans le même thème</h2>";
       list.appendChild(h);
