@@ -196,5 +196,14 @@
       "climat-energie"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "mypetition",
+    "name": "mypetition.org",
+    "url": "https://www.mypetition.org/petition/top-petition",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "France"
   }
 ]

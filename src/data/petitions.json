@@ -1,80 +1,80 @@
 {
-  "generatedAt": "2026-12-19T05:47:03.061Z",
+  "generatedAt": "2026-12-19T21:21:23.339Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-19T05:46:18.003Z"
+      "at": "2026-12-19T21:20:33.749Z"
     },
     "amnesty": {
       "ok": true,
-      "count": 14,
-      "at": "2026-12-19T05:46:20.803Z"
+      "count": 11,
+      "at": "2026-12-19T21:20:37.195Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-19T05:46:23.762Z"
+      "at": "2026-12-19T21:20:39.275Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-19T05:46:27.032Z"
+      "at": "2026-12-19T21:20:42.612Z"
     },
     "wwf": {
       "ok": true,
       "count": 5,
-      "at": "2026-12-19T05:46:28.765Z"
+      "at": "2026-12-19T21:20:44.637Z"
     },
     "medecins-du-monde": {
       "ok": true,
       "count": 1,
-      "at": "2026-12-19T05:46:29.536Z"
+      "at": "2026-12-19T21:20:45.671Z"
     },
     "trente-millions": {
       "ok": true,
       "count": 18,
-      "at": "2026-12-19T05:46:35.623Z"
+      "at": "2026-12-19T21:20:52.345Z"
     },
     "foodwatch": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-19T05:46:37.300Z"
+      "at": "2026-12-19T21:20:54.734Z"
     },
     "sortir-du-nucleaire": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-19T05:46:38.674Z"
+      "at": "2026-12-19T21:20:56.661Z"
     },
     "lpo": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-19T05:46:40.094Z"
+      "at": "2026-12-19T21:20:58.639Z"
     },
     "sea-shepherd": {
       "ok": true,
       "count": 3,
-      "at": "2026-12-19T05:46:41.040Z"
+      "at": "2026-12-19T21:20:59.708Z"
     },
     "one-voice": {
       "ok": true,
       "count": 10,
-      "at": "2026-12-19T05:46:44.143Z"
+      "at": "2026-12-19T21:21:02.695Z"
     },
     "pollinis": {
       "ok": true,
       "count": 8,
-      "at": "2026-12-19T05:46:46.091Z"
+      "at": "2026-12-19T21:21:05.369Z"
     },
     "quechoisir": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-19T05:46:46.935Z"
+      "at": "2026-12-19T21:21:06.786Z"
     },
     "fondation-brigitte-bardot": {
       "ok": true,
       "count": 15,
-      "at": "2026-12-19T05:47:03.046Z"
+      "at": "2026-12-19T21:21:23.328Z"
     }
   },
   "petitions": [
@@ -156,10 +156,23 @@
       "url": "https://petitions.bloomassociation.org/fr/measure-33m",
       "date": "2026-11-02",
       "summary": "Seulement 1% des navires de l’UE capturent 55 % des poissons. Exigeons l’adoption de la Mesure 33 et le démantèlement des navires de plus de 33 mètres",
-      "signatures": 934,
+      "signatures": 974,
       "scope": "Europe",
       "themes": [
         "oceans-peche"
+      ]
+    },
+    {
+      "id": "releve-et-peste:apres-les-mega-feux-de-gironde",
+      "org": "releve-et-peste",
+      "title": "Après les méga-feux de Gironde, créons la plus grande réserve naturelle d’Europe de l’Ouest",
+      "url": "https://lareleveetlapeste.fr/petitions/apres-les-mega-feux-de-gironde/",
+      "date": "2026-11-02",
+      "summary": "Pétition publiée sur la plateforme de La Relève et La Peste : elle demande de créer une très grande réserve naturelle après les incendies de Gironde.",
+      "signatures": 7162,
+      "scope": "France",
+      "themes": [
+        "climat-energie"
       ]
     },
     {
@@ -179,15 +192,6 @@
       "date": "2026-10-26",
       "summary": "Imaan Mazari-Hazir et Hadi Ali Chattha ont consacré leur vie à la défense des droits humains. Ils sont aujourd'hui emprisonnés pour avoir osé critiquer l’armée pakistanaise et ont écopé de longues peines de prison. Signez pour demander…",
       "signatures": 45103
-    },
-    {
-      "id": "amnesty:humphrey-polepole",
-      "org": "amnesty",
-      "title": "Liberté pour un diplomate tanzanien, Humphrey Polepole, enlevé pour avoir critiqué les autorités",
-      "url": "https://www.amnesty.fr/petitions/humphrey-polepole/",
-      "date": "2026-10-21",
-      "summary": "Le 6 octobre 2025, Humphrey Polepole, politicien et ancien diplomate tanzanien, est enlevé à son domicile. Il est victime d’une disparition forcée visant à le faire taire.",
-      "signatures": 43347
     },
     {
       "id": "amnesty:ayachi-hammami",
@@ -215,24 +219,6 @@
       "date": "2026-10-16",
       "summary": "Owen Chow a été emprisonné et placé à l'isolement pour avoir milité pacifiquement contre la mainmise de la Chine sur Hong Kong.",
       "signatures": 47137
-    },
-    {
-      "id": "amnesty:rokiatou-doumbia",
-      "org": "amnesty",
-      "title": "Liberté pour Rokiatou Doumbia, en prison pour avoir critiqué l’inflation et l’insécurité au Mali",
-      "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
-      "date": "2026-10-16",
-      "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
-      "signatures": 48779
-    },
-    {
-      "id": "amnesty:ruth-lopez",
-      "org": "amnesty",
-      "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
-      "url": "https://www.amnesty.fr/petitions/ruth-lopez/",
-      "date": "2026-10-16",
-      "summary": "Ruth López est une avocate, enseignante et défenseure des droits humains salvadorienne, actuellement en détention provisoire pour avoir dénoncé la corruption dans son pays.",
-      "signatures": 46115
     },
     {
       "id": "greenpeace:petition-hexane",
@@ -282,6 +268,19 @@
       ]
     },
     {
+      "id": "releve-et-peste:madame-la-ministre-de-lagriculture-prote",
+      "org": "releve-et-peste",
+      "title": "Madame la ministre de l’Agriculture, protégez réellement les populations exposées aux pesticides de synthèse !",
+      "url": "https://lareleveetlapeste.fr/petitions/madame-la-ministre-de-lagriculture-protegez-reellement-les-populations-exposees-aux-pesticides-de-synthese/",
+      "date": "2026-10-05",
+      "summary": "Pétition publiée sur la plateforme de La Relève et La Peste : elle demande à la ministre de l’Agriculture de mieux protéger les populations exposées aux pesticides de synthèse.",
+      "signatures": 4282,
+      "scope": "France",
+      "themes": [
+        "consommation-sante"
+      ]
+    },
+    {
       "id": "amnesty:iran-justice-pour-victimes-crimes-contre-humanite",
       "org": "amnesty",
       "title": "Iran : justice pour les victimes de crimes contre l’humanité",
@@ -314,7 +313,7 @@
       "url": "https://www.30millionsdamis.fr/petition/pour-linterdiction-ferme-et-definitive-des-salons-du-chiot-et-du-chaton/",
       "date": "2026-09-14",
       "summary": "",
-      "signatures": 40277
+      "signatures": 40287
     },
     {
       "id": "l214:enquetes-2026-abattoir-perpignan",
@@ -390,7 +389,7 @@
       "url": "https://petitions.bloomassociation.org/fr/loi-urgence-climatique",
       "date": "2026-06-27",
       "summary": "Combien de morts encore avant que le gouvernement n’adopte une loi d’urgence nous protégeant de l'hécatombe climatique? Signez cette pétition cruciale",
-      "signatures": 185022,
+      "signatures": 185028,
       "scope": "France",
       "themes": [
         "climat-energie"
@@ -477,6 +476,20 @@
       "signatures": null
     },
     {
+      "id": "releve-et-peste:non-aux-transferts-des-dauphins-et-des-o",
+      "org": "releve-et-peste",
+      "title": "Non aux transferts des dauphins et des orques du Marineland vers l’Espagne",
+      "url": "https://lareleveetlapeste.fr/petitions/non-aux-transferts-des-dauphins-et-des-orques-du-marineland-vers-lespagne/",
+      "date": "2026-03-30",
+      "summary": "Pétition publiée sur la plateforme de La Relève et La Peste : elle s’oppose au transfert des dauphins et des orques du Marineland vers l’Espagne.",
+      "signatures": 116117,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "oceans-peche"
+      ]
+    },
+    {
       "id": "l214:enquetes-2026-abattoir-martinique",
       "org": "l214",
       "title": "Fermons l’abattoir du Lamentin (Martinique)",
@@ -504,7 +517,20 @@
       "url": "https://www.30millionsdamis.fr/petition/28-pour-la-fermeture-des-fermes-a-fourrure-en-europe/",
       "date": "2026-03-04",
       "summary": "",
-      "signatures": 345905
+      "signatures": 345908
+    },
+    {
+      "id": "releve-et-peste:stop-aux-pratiques-illegales-de-loisirs-",
+      "org": "releve-et-peste",
+      "title": "Stop aux pratiques illégales de loisirs motorisés en montagne",
+      "url": "https://lareleveetlapeste.fr/petitions/stop-aux-pratiques-illegales-de-loisirs-motorises-en-montagne/",
+      "date": "2026-03-01",
+      "summary": "Pétition publiée sur la plateforme de La Relève et La Peste : elle dénonce les pratiques illégales de loisirs motorisés en montagne.",
+      "signatures": 4036,
+      "scope": "France",
+      "themes": [
+        "climat-energie"
+      ]
     },
     {
       "id": "greenpeace:petition-stop-plastique",
@@ -526,7 +552,7 @@
       "url": "https://www.30millionsdamis.fr/petition/42-accelerons-la-fin-de-la-captivite-des-animaux-sauvages-a-des-fins-commerciales/",
       "date": "2026-02-17",
       "summary": "",
-      "signatures": 16247
+      "signatures": 16251
     },
     {
       "id": "bloom:ingerence-americaine-europe",
@@ -535,7 +561,7 @@
       "url": "https://petitions.bloomassociation.org/fr/ingerence-americaine-europe",
       "date": "2026-02-05",
       "summary": "L’heure est grave. La droite européenne s’est alliée à l’extrême droite et à l’administration Trump pour démanteler les lois qui protègent nos droits, notre santé, notre économie, nos démocraties et le climat. La droite a trahi les…",
-      "signatures": 32611,
+      "signatures": 32613,
       "scope": "Europe",
       "themes": [
         "democratie"
@@ -548,7 +574,7 @@
       "url": "https://petitions.bloomassociation.org/fr/quotas-peche-francaise",
       "date": "2026-02-04",
       "summary": "Dans la pêche, les plus gros navires, qui ne représentent que 3% de la flotte française accaparent… 50% de tous les poissons capturés chaque année ! Une poignée d’industriels confisquent la ressource, détruisent l’océan et les emplois…",
-      "signatures": 8852,
+      "signatures": 8860,
       "scope": "France",
       "themes": [
         "oceans-peche",
@@ -594,7 +620,7 @@
       "url": "https://petitions.bloomassociation.org/fr/danger-omnibus",
       "date": "2025-11-21",
       "summary": "Pendant que les dirigeants du monde actaient la démolition de notre avenir climatique à la COP30 au Brésil, les lobbies pétroliers et les multinationales passaient à l’attaque en Europe. Ursula von der Leyen a offert sur un plateau la tête…",
-      "signatures": 22493,
+      "signatures": 22496,
       "scope": "Europe",
       "themes": [
         "climat-energie",
@@ -630,7 +656,7 @@
       "url": "https://www.30millionsdamis.fr/petition/39-pour-instaurer-un-permis-de-detention-dun-animal-de-compagnie/",
       "date": "2025-11-07",
       "summary": "",
-      "signatures": 266078
+      "signatures": 266079
     },
     {
       "id": "one-voice:non-a-un-nouveau-delphinarium-a-beauval-la-france-doit-tenir-ses-promesses-envers-les-dauphins",
@@ -662,7 +688,7 @@
       "url": "https://www.30millionsdamis.fr/petition/35-pour-la-reconnaissance-de-la-personnalite-juridique-de-lanimal/",
       "date": "2025-10-23",
       "summary": "",
-      "signatures": 275945,
+      "signatures": 275960,
       "themes": [
         "animaux",
         "droits-humains"
@@ -765,7 +791,7 @@
       "url": "https://petitions.bloomassociation.org/fr/non-proliferation",
       "date": "2025-05-15",
       "summary": "Aujourd’hui, démarrer un nouveau projet d’énergies fossiles, c’est condamner la biosphère et l’humanité à une destruction irréversible. Sortir des énergies fossiles, de façon juste et équitable, st un impératif collectif vital. Demandons…",
-      "signatures": 5433,
+      "signatures": 5434,
       "scope": "International",
       "themes": [
         "climat-energie"
@@ -778,7 +804,7 @@
       "url": "https://www.30millionsdamis.fr/petition/31-pour-labolition-definitive-de-la-corrida-en-france/",
       "date": "2025-04-22",
       "summary": "",
-      "signatures": 426049
+      "signatures": 426057
     },
     {
       "id": "one-voice:non-a-lagrandissement-du-laboratoire-de-rousset",
@@ -796,7 +822,7 @@
       "url": "https://petitions.bloomassociation.org/fr/fossilfuelsubsidies",
       "date": "2025-02-04",
       "summary": "Nous appelons les États membres de l'Union européenne à mettre fin aux subventions aux énergies fossiles dans l'UE. La combustion des énergies fossiles est la principale cause du réchauffement climatique. Alors qu'ils le savent depuis des…",
-      "signatures": 10016,
+      "signatures": 10019,
       "scope": "Europe",
       "themes": [
         "climat-energie"
@@ -818,7 +844,7 @@
       "url": "https://petitions.bloomassociation.org/fr/mercure",
       "date": "2024-10-29",
       "summary": "Le thon est un des poissons les plus contaminés au mercure. Or, les normes sur le mercure aujourd’hui en vigueur sont de véritables permis de contaminer : elles protègent les ventes de thon au détriment de la santé publique. Demandez aux…",
-      "signatures": 64025,
+      "signatures": 64029,
       "scope": "France",
       "themes": [
         "consommation-sante",
@@ -832,7 +858,7 @@
       "url": "https://petitions.bloomassociation.org/fr/letter-vonderleyen",
       "date": "2024-10-16",
       "summary": "Nous vous appelons à mettre fin aux bulldozers de l’océan. Nous vous demandons d’imposer l’abandon de la pêche industrielle et la fin des subventions néfastes qui soutiennent et encouragent la destruction de l’océan. De veiller à ce que…",
-      "signatures": 33566,
+      "signatures": 33570,
       "scope": "Europe",
       "themes": [
         "oceans-peche"
@@ -863,7 +889,7 @@
       "url": "https://petitions.bloomassociation.org/fr/protection-houat",
       "date": "2024-03-18",
       "summary": "Aidez-nous à préserver les écosystèmes marins fabuleux de Bretagne et ce qu’il reste de pêche artisanale en France en signant notre pétition adressée au préfet de la région Bretagne pour qu’il fasse interdire le chalutage autour des îles…",
-      "signatures": 8392,
+      "signatures": 8396,
       "scope": "France",
       "themes": [
         "oceans-peche",
@@ -877,7 +903,7 @@
       "url": "https://petitions.bloomassociation.org/fr/region-bretagne",
       "date": "2024-02-13",
       "summary": "Vendredi 16 février, le Conseil régional de Bretagne votera une « feuille de route » pour le secteur de la pêche et l’aquaculture à l’horizon 2027 qui déroule un tapis rouge à la pêche industrielle à fort impact écologique et social, sans…",
-      "signatures": 46202,
+      "signatures": 46203,
       "scope": "France",
       "themes": [
         "oceans-peche",
@@ -891,7 +917,7 @@
       "url": "https://petitions.bloomassociation.org/fr/carrefour",
       "date": "2023-11-08",
       "summary": "Travail forcé, violences physiques et verbales, privations de liberté, méthodes de pêche destructrices, carnage d’animaux marins, de requins, de raies, de tortues et de récifs coralliens : voilà ce que cachent les boîtes de thon vendues…",
-      "signatures": 49091,
+      "signatures": 49092,
       "scope": "France",
       "themes": [
         "consommation-sante",
@@ -905,7 +931,7 @@
       "url": "https://petitions.bloomassociation.org/fr/stop-mega-trawlers",
       "date": "2023-03-13",
       "summary": "Saviez-vous que 1% de la flotte de pêche européenne capture la moitié des poissons en Europe ? Ces navires-usines peuvent mesurer jusqu’à 144 mètres de long et capturer 400 000 kilos de poissons par jour ! C’est autant que 1000 navires de…",
-      "signatures": 97784,
+      "signatures": 97802,
       "themes": [
         "oceans-peche"
       ],
@@ -954,7 +980,7 @@
       "url": "https://www.30millionsdamis.fr/petition/45-pour-une-interdiction-de-la-vente-en-animalerie-de-tous-les-animaux/",
       "date": "2022-09-07",
       "summary": "",
-      "signatures": 35194
+      "signatures": 35195
     },
     {
       "id": "trente-millions:44-pour-harmoniser-les-tarifs-de-sterilisation-et-didentification-des-animaux",
@@ -963,7 +989,7 @@
       "url": "https://www.30millionsdamis.fr/petition/44-pour-harmoniser-les-tarifs-de-sterilisation-et-didentification-des-animaux/",
       "date": "2022-09-05",
       "summary": "",
-      "signatures": 7324
+      "signatures": 7325
     },
     {
       "id": "trente-millions:23-protegeons-les-animaux-sauvages-libres-contre-les-actes-de-cruaute",
@@ -981,7 +1007,7 @@
       "url": "https://www.30millionsdamis.fr/petition/33-pour-labolition-de-la-chasse-a-courre/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 263379
+      "signatures": 263386
     },
     {
       "id": "trente-millions:41-interdisons-la-venerie-sous-terre",
@@ -990,7 +1016,7 @@
       "url": "https://www.30millionsdamis.fr/petition/41-interdisons-la-venerie-sous-terre/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 11539
+      "signatures": 11540
     },
     {
       "id": "trente-millions:27-pour-une-interdiction-definitive-de-lexperimentation-animale",
@@ -999,7 +1025,7 @@
       "url": "https://www.30millionsdamis.fr/petition/27-pour-une-interdiction-definitive-de-lexperimentation-animale/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 327268
+      "signatures": 327269
     },
     {
       "id": "trente-millions:26-contre-labattage-sans-etourdissement-des-animaux-de-ferme",
@@ -1008,7 +1034,7 @@
       "url": "https://www.30millionsdamis.fr/petition/26-contre-labattage-sans-etourdissement-des-animaux-de-ferme/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 232377
+      "signatures": 232378
     },
     {
       "id": "trente-millions:34-ete-pour-la-suspension-des-transports-danimaux-de-boucherie",
@@ -1017,7 +1043,7 @@
       "url": "https://www.30millionsdamis.fr/petition/34-ete-pour-la-suspension-des-transports-danimaux-de-boucherie/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 88054
+      "signatures": 88055
     },
     {
       "id": "trente-millions:40-pour-un-week-end-sans-chasse",
@@ -1026,7 +1052,7 @@
       "url": "https://www.30millionsdamis.fr/petition/40-pour-un-week-end-sans-chasse/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 39328
+      "signatures": 39330
     },
     {
       "id": "trente-millions:21-contre-le-plumage-des-oies-vivantes",
@@ -1053,7 +1079,7 @@
       "url": "https://petitions.bloomassociation.org/fr/protect-mpa",
       "date": "2022-04-22",
       "summary": "Les aires marines dites « protégées » ne le sont pas du tout. Il est parfaitement possible d’y extraire des ressources ou d’y pêcher avec des engins tractés qui raclent les fonds marins. Demandez au président de la république d'interdire…",
-      "signatures": 311191,
+      "signatures": 311200,
       "themes": [
         "oceans-peche"
       ],
@@ -1193,7 +1219,7 @@
       "url": "https://seashepherd.fr/petitions/petition/13",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 2074,
+      "signatures": 2103,
       "dateUnknown": true
     },
     {
@@ -1203,7 +1229,7 @@
       "url": "https://seashepherd.fr/petitions/petition/11",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 15838,
+      "signatures": 15839,
       "dateUnknown": true
     },
     {
@@ -1213,7 +1239,7 @@
       "url": "https://seashepherd.fr/petitions/petition/4",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 201788,
+      "signatures": 201789,
       "dateUnknown": true
     },
     {
@@ -1605,6 +1631,1896 @@
       "summary": "Pétition de CIWF France pour protéger les poissons d’élevage au sein de l’Union européenne.",
       "signatures": null,
       "scope": "Europe",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:35801",
+      "org": "mypetition",
+      "title": "#Renards. Nuisibles, vraiment ?!",
+      "url": "https://www.mypetition.org/petition/animaux/renards-nuisibles-vraiment/35801",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Anymal, ASPAS et One Voice.",
+      "signatures": 503905,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:47588",
+      "org": "mypetition",
+      "title": "Pour une réforme radicale de la chasse",
+      "url": "https://www.mypetition.org/petition/animaux/reforme-radicale-chasse/47588",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice.",
+      "signatures": 369376,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:31185",
+      "org": "mypetition",
+      "title": "Levothyrox, pour le retour à l’ancienne formule",
+      "url": "https://www.mypetition.org/petition/sante/levothyrox-retour-a-l-ancienne-formule/31185",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 356583,
+      "scope": "France",
+      "themes": [
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:19889",
+      "org": "mypetition",
+      "title": "Pour l’interdiction aux détenteurs d’un casier judiciaire d’effectuer un mandat électoral",
+      "url": "https://www.mypetition.org/petition/politique/l-interdiction-aux-detenteurs-casier-judiciaire/19889",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 281453,
+      "scope": "France",
+      "themes": [
+        "democratie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:55743",
+      "org": "mypetition",
+      "title": "Indexation des retraites sur l’inflation",
+      "url": "https://www.mypetition.org/petition/politique/indexation-retraites-inflation/55743",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 280263,
+      "scope": "France",
+      "themes": [
+        "social-travail"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:45194",
+      "org": "mypetition",
+      "title": "Urgence pour Raspoutine, l’ours polaire enfermé sur la côte d’Azur",
+      "url": "https://www.mypetition.org/petition/animaux/urgence-raspoutine-ours-polaire-enferme-cote/45194",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par C’est Assez !.",
+      "signatures": 277742,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:44115",
+      "org": "mypetition",
+      "title": "Yulin : stop à ce festival de l’horreur",
+      "url": "https://www.mypetition.org/petition/animaux/yulin-stop-a-festival-horreur/44115",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 275000,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:30269",
+      "org": "mypetition",
+      "title": "Arrêtez le massacre ignoble des dauphins aux îles Féroé !",
+      "url": "https://www.mypetition.org/petition/animaux/arretez-massacre-ignoble-dauphins-aux-i/30269",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 265567,
+      "scope": "International",
+      "themes": [
+        "animaux",
+        "oceans-peche"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:15814",
+      "org": "mypetition",
+      "title": "Pour l’arrêt de la chasse le dimanche",
+      "url": "https://www.mypetition.org/petition/animaux/arret-chasse-dimanche/15814",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par ASPAS.",
+      "signatures": 261395,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:35096",
+      "org": "mypetition",
+      "title": "Rétablissons la consignation du verre en France",
+      "url": "https://www.mypetition.org/petition/nature-environnement/retablissons-consignation-verre-france/35096",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 255354,
+      "scope": "France",
+      "themes": [
+        "climat-energie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:24953",
+      "org": "mypetition",
+      "title": "Pour la suppression des privilèges accordés aux anciens Présidents",
+      "url": "https://www.mypetition.org/petition/politique/suppression-privileges-accordes-aux-anciens-presidents/24953",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 250646,
+      "scope": "France",
+      "themes": [
+        "democratie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:17114",
+      "org": "mypetition",
+      "title": "Stoppons le massacre des baleines !",
+      "url": "https://www.mypetition.org/petition/animaux/stoppons-massacre-baleines/17114",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 249722,
+      "scope": "International",
+      "themes": [
+        "animaux",
+        "oceans-peche"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:235460",
+      "org": "mypetition",
+      "title": "Paul Watson : citoyen français",
+      "url": "https://www.mypetition.org/petition/nature-environnement/citoyen-s-francais-e-s-souhaitons/235460",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Sea Shepherd France.",
+      "signatures": 243806,
+      "scope": "France",
+      "themes": [
+        "oceans-peche",
+        "droits-humains"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:78503",
+      "org": "mypetition",
+      "title": "Pour l’abolition de la chasse à courre",
+      "url": "https://www.mypetition.org/petition/animaux/abolition-chasse-a-courre/78503",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 217675,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:39642",
+      "org": "mypetition",
+      "title": "Pétition nationale pour mettre le compteur Linky hors d’état de nuire",
+      "url": "https://www.mypetition.org/petition/politique/petition-nationale-mettre-compteur-linky-d/39642",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Stop Linky.",
+      "signatures": 209118,
+      "scope": "France",
+      "themes": [
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:73335",
+      "org": "mypetition",
+      "title": "Arrêtons le massacre des ours noirs d’Asie",
+      "url": "https://www.mypetition.org/petition/animaux/arretons-massacre-ours-noirs-asie/73335",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 193295,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:13285",
+      "org": "mypetition",
+      "title": "Pour la dissolution du RSI",
+      "url": "https://www.mypetition.org/petition/social/dissolution-rsi/13285",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 190483,
+      "scope": "France",
+      "themes": [
+        "social-travail"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:281746",
+      "org": "mypetition",
+      "title": "Exigeons la création d’un fichier des interdits de détention d’animaux pour tous les refuges et professionnels",
+      "url": "https://www.mypetition.org/petition/animaux/stop-a-l-absurdite-exigeons-creation/281746",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par MCA, Waf, Argos 42 et d’autres associations.",
+      "signatures": 190143,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:20525",
+      "org": "mypetition",
+      "title": "Pour que les actes de cruauté envers les animaux soient considérés comme un crime",
+      "url": "https://www.mypetition.org/petition/animaux/actes-cruaute-envers-animaux-soient-consideres/20525",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 189253,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:39448",
+      "org": "mypetition",
+      "title": "Stop aux ânes et mules maltraités sur l’île de Santorin",
+      "url": "https://www.mypetition.org/petition/animaux/stop-anes-mules-maltraites-i-santorin/39448",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 187500,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:10881",
+      "org": "mypetition",
+      "title": "Pour que les résidents des maisons de retraite gardent leurs animaux de compagnie",
+      "url": "https://www.mypetition.org/petition/animaux/residents-maisons-retraite-gardent-leurs-animaux/10881",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Senior en Forme.",
+      "signatures": 185242,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "social-travail"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:25092",
+      "org": "mypetition",
+      "title": "Interdire la chasse en France le week-end",
+      "url": "https://www.mypetition.org/petition/nature-environnement/interdire-chasse-france-week-end/25092",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 183756,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:33494",
+      "org": "mypetition",
+      "title": "Pour un débat national sur l’expérimentation animale",
+      "url": "https://www.mypetition.org/petition/animaux/debat-national-experimentation-animale/33494",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 179605,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:41624",
+      "org": "mypetition",
+      "title": "Pour la sauvegarde des abeilles et l’interdiction de tous les pesticides",
+      "url": "https://www.mypetition.org/petition/nature-environnement/petition-nationale-sauvegarde-abeilles-interdiction-pesticides/41624",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par L’Étoile du Berger.",
+      "signatures": 174839,
+      "scope": "France",
+      "themes": [
+        "climat-energie",
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:12096",
+      "org": "mypetition",
+      "title": "Pour que vive le loup et que vive le pastoralisme !",
+      "url": "https://www.mypetition.org/petition/animaux/vive-loup-vive-pastoralisme/12096",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par CAP Loup.",
+      "signatures": 173917,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:107871",
+      "org": "mypetition",
+      "title": "Pour le maintien des droits à l’instruction en famille",
+      "url": "https://www.mypetition.org/petition/enfants/maintien-droits-a-l-instruction-famille/107871",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par UNIE, Collectif Felicia et d’autres collectifs.",
+      "signatures": 169169,
+      "scope": "France",
+      "themes": [
+        "social-travail"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:38819",
+      "org": "mypetition",
+      "title": "Stop à l’expérimentation animale dans l’industrie automobile",
+      "url": "https://www.mypetition.org/petition/animaux/stop-a-l-experimentationanimale-industrie-automobile/38819",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice.",
+      "signatures": 169066,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:31609",
+      "org": "mypetition",
+      "title": "Refusons les ravages de l’huile de palme",
+      "url": "https://www.mypetition.org/petition/nature-environnement/refusons-ravages-huile-palme/31609",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par CCFD-Terre Solidaire.",
+      "signatures": 162672,
+      "scope": "France",
+      "themes": [
+        "climat-energie",
+        "droits-humains"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:73035",
+      "org": "mypetition",
+      "title": "Stop à la chasse en enclos ou safaris de campagne en France !",
+      "url": "https://www.mypetition.org/petition/animaux/stop-a-chasse-enclos-safaris-campagne/73035",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 160181,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:48440",
+      "org": "mypetition",
+      "title": "Ensemble, abolissons la corrida",
+      "url": "https://www.mypetition.org/petition/animaux/ensemble-abolissons-corrida/48440",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Les Gamelles du Cœur.",
+      "signatures": 157830,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:14898",
+      "org": "mypetition",
+      "title": "L’huile de palme, un poison pour la terre !",
+      "url": "https://www.mypetition.org/petition/nature-environnement/huile-palme-poison-terre/14898",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par CCFD-Terre Solidaire.",
+      "signatures": 156936,
+      "scope": "France",
+      "themes": [
+        "climat-energie",
+        "droits-humains"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:90469",
+      "org": "mypetition",
+      "title": "Scandale : le ministère de l’Écologie en état d’urgence pour la reprise de la chasse",
+      "url": "https://www.mypetition.org/petition/nature-environnement/scandale-ministere-l-ecologie-etat-d/90469",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par AVES France, PAZ, One Voice et AOC.",
+      "signatures": 155479,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:44228",
+      "org": "mypetition",
+      "title": "Contre la corrida en France !",
+      "url": "https://www.mypetition.org/petition/animaux/contre-corrida-france/44228",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 153739,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:43232",
+      "org": "mypetition",
+      "title": "#UnSanctuairePourFemke : transfert de Femke du Parc Astérix vers un sanctuaire marin",
+      "url": "https://www.mypetition.org/petition/animaux/unsanctuairepourfemke-transfert-femke-parc-asterix-vers/43232",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice et Réseau-Cétacés.",
+      "signatures": 152645,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "oceans-peche"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:30770",
+      "org": "mypetition",
+      "title": "Stop à l’enfermement d’enfants en France",
+      "url": "https://www.mypetition.org/petition/droits-homme/stop-a-l-enfermement-d-enfants/30770",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par La Cimade.",
+      "signatures": 151534,
+      "scope": "France",
+      "themes": [
+        "droits-humains"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:58099",
+      "org": "mypetition",
+      "title": "Non aux pièges tuants",
+      "url": "https://www.mypetition.org/petition/animaux/aux-pieges-tuants/58099",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par ASPAS et Animal Cross.",
+      "signatures": 150515,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:51302",
+      "org": "mypetition",
+      "title": "Pour la création de centres d’hébergement des personnes sans abri et de leur(s) chien(s) dans toute la France",
+      "url": "https://www.mypetition.org/petition/animaux/creation-centres-hebergement-abri-s-chien/51302",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 145908,
+      "scope": "France",
+      "themes": [
+        "social-travail",
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:13210",
+      "org": "mypetition",
+      "title": "Nous refusons l’ouverture et l’extension d’un élevage de 1 600 primates près de Strasbourg !",
+      "url": "https://www.mypetition.org/petition/animaux/refusons-ouverture-extension-elevage-1600-primates/13210",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Pro Anima et Animalsace.",
+      "signatures": 144990,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:35373",
+      "org": "mypetition",
+      "title": "Projet de loi visant à interdire la chasse à courre",
+      "url": "https://www.mypetition.org/petition/animaux/projet-loi-visant-a-interdire-chasse/35373",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 143122,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:52003",
+      "org": "mypetition",
+      "title": "Appel à l’organisation d’un référendum national sur la chasse",
+      "url": "https://www.mypetition.org/petition/animaux/appel-a-organisation-referendum-national-chasse/52003",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 141661,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "democratie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:18183",
+      "org": "mypetition",
+      "title": "Création d’une brigade attachée à la protection animale",
+      "url": "https://www.mypetition.org/petition/animaux/creation-brigade-attachee-a-protection-animale/18183",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par FUDA.",
+      "signatures": 141384,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:46329",
+      "org": "mypetition",
+      "title": "Stop au pillage des mers et des océans !",
+      "url": "https://www.mypetition.org/petition/nature-environnement/stop-pillage-mers-oceans/46329",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Code Animal et C’est Assez !.",
+      "signatures": 140525,
+      "scope": "France",
+      "themes": [
+        "oceans-peche"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:63718",
+      "org": "mypetition",
+      "title": "En marche vers une évolution radicale des droits des animaux en France",
+      "url": "https://www.mypetition.org/petition/animaux/marche-vers-evolution-radicale-droits-animaux/63718",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 137124,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:45368",
+      "org": "mypetition",
+      "title": "Stop plastique : agissons ensemble",
+      "url": "https://www.mypetition.org/petition/nature-environnement/stop-plastique-agissons-ensemble/45368",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 135507,
+      "scope": "France",
+      "themes": [
+        "climat-energie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:94051",
+      "org": "mypetition",
+      "title": "Non à l’élargissement des modalités de fourniture d’animaux aux laboratoires !",
+      "url": "https://www.mypetition.org/petition/animaux/a-l-elargissement-modalites-fourniture-d/94051",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice.",
+      "signatures": 134818,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:13081",
+      "org": "mypetition",
+      "title": "Protégeons les renards !",
+      "url": "https://www.mypetition.org/petition/animaux/protegeons-renards/13081",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Association pour la protection des animaux sauvages.",
+      "signatures": 133809,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:49691",
+      "org": "mypetition",
+      "title": "Réhabilitons les métiers de l’herboristerie",
+      "url": "https://www.mypetition.org/petition/politique/rehabilitons-metiers-l-herboristerie/49691",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Collectif pour le retour des herboristes.",
+      "signatures": 133157,
+      "scope": "France",
+      "themes": [
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:30206",
+      "org": "mypetition",
+      "title": "Non à la hausse de la CSG pour les retraités !",
+      "url": "https://www.mypetition.org/petition/politique/a-hausse-csg-retraites/30206",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 132949,
+      "scope": "France",
+      "themes": [
+        "social-travail"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:43528",
+      "org": "mypetition",
+      "title": "Errance féline en France : il faut un plan national d’urgence !",
+      "url": "https://www.mypetition.org/petition/animaux/errance-feline-france-faut-plan-national/43528",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice.",
+      "signatures": 132251,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:124019",
+      "org": "mypetition",
+      "title": "Non au consentement sexuel fixé à 13 ans par le Sénat !",
+      "url": "https://www.mypetition.org/petition/enfants/dis-consentement-sexuel-fixe-a-13/124019",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 131263,
+      "scope": "France",
+      "themes": [
+        "droits-humains",
+        "droits-des-femmes"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:57059",
+      "org": "mypetition",
+      "title": "Pour l’interdiction des écoles privées de tauromachie en France",
+      "url": "https://www.mypetition.org/petition/animaux/interdiction-ecoles-privees-tauromachie-france/57059",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 131201,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:30213",
+      "org": "mypetition",
+      "title": "Retraités, CSG : non à la stigmatisation, revalorisez les pensions !",
+      "url": "https://www.mypetition.org/petition/politique/retraites-csg-a-stigmatisation-a-regression/30213",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 131145,
+      "scope": "France",
+      "themes": [
+        "social-travail"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:59357",
+      "org": "mypetition",
+      "title": "Pour l’interdiction du glyphosate !",
+      "url": "https://www.mypetition.org/petition/sante/interdiction-glyphosate/59357",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par PureSanté.",
+      "signatures": 130975,
+      "scope": "France",
+      "themes": [
+        "consommation-sante",
+        "climat-energie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:67860",
+      "org": "mypetition",
+      "title": "Soutien au maire de Langouët dans son combat contre les pesticides !",
+      "url": "https://www.mypetition.org/petition/nature-environnement/soutien-maire-langouet-combat-contre-pesticides/67860",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 129882,
+      "scope": "France",
+      "themes": [
+        "climat-energie",
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:122693",
+      "org": "mypetition",
+      "title": "Interdiction de la chasse à courre et de la chasse tout court",
+      "url": "https://www.mypetition.org/petition/animaux/interdiction-chasse-a-courre-chasse-court/122693",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Alliance des Opposants à la Chasse.",
+      "signatures": 129550,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:71574",
+      "org": "mypetition",
+      "title": "Maltraitance animale : stop aux sanctions laxistes, oui au retrait du permis à vie",
+      "url": "https://www.mypetition.org/petition/animaux/maltraitance-animale-stop-aux-sanctions-laxistes/71574",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 127726,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:66607",
+      "org": "mypetition",
+      "title": "Non à l’exploitation des animaux pour tester la cigarette",
+      "url": "https://www.mypetition.org/petition/animaux/a-l-exploitation-animaux-tester-cigarette/66607",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 127715,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:137668",
+      "org": "mypetition",
+      "title": "Une vague d’attaques sans précédent contre les loups",
+      "url": "https://www.mypetition.org/petition/animaux/vague-d-attaques-precedent-contre-loups/137668",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice.",
+      "signatures": 127603,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:163472",
+      "org": "mypetition",
+      "title": "Non à l’ouverture de la chasse dans la Réserve naturelle des Hauts plateaux du Vercors",
+      "url": "https://www.mypetition.org/petition/animaux/a-l-ouverture-chasse-reserve-naturelle/163472",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Collectif des opposants à la chasse en réserve.",
+      "signatures": 123784,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:46538",
+      "org": "mypetition",
+      "title": "Dicamba : l’herbicide de l’apocalypse",
+      "url": "https://www.mypetition.org/petition/nature-environnement/dicamba-l-herbicide-l-apocalypse/46538",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Santé Nature Innovation.",
+      "signatures": 123131,
+      "scope": "International",
+      "themes": [
+        "consommation-sante",
+        "climat-energie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:30475",
+      "org": "mypetition",
+      "title": "Stop aux photos avec les lions, drogués et maltraités, à l’étranger ou dans les zoos !",
+      "url": "https://www.mypetition.org/petition/animaux/stop-aux-photos-lions-drogues-maltraites/30475",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 123088,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:87343",
+      "org": "mypetition",
+      "title": "L’extinction des hérissons ?!",
+      "url": "https://www.mypetition.org/petition/animaux/2025-l-extinction-herissons/87343",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Saine Abondance.",
+      "signatures": 123042,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:66470",
+      "org": "mypetition",
+      "title": "Un sanctuaire pour Samba #CirquesSansAnimaux",
+      "url": "https://www.mypetition.org/petition/animaux/sanctuaire-samba-cirquessansanimaux/66470",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice.",
+      "signatures": 122106,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:71433",
+      "org": "mypetition",
+      "title": "Urgence Amazonie : stop à la déforestation !",
+      "url": "https://www.mypetition.org/petition/nature-environnement/urgence-amazonie-stop-a-deforestation-sauvons/71433",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Association franco-brésilienne.",
+      "signatures": 122047,
+      "scope": "International",
+      "themes": [
+        "climat-energie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:76822",
+      "org": "mypetition",
+      "title": "Non à l’éradication du lynx avec la complicité de l’Administration",
+      "url": "https://www.mypetition.org/petition/animaux/a-l-eradication-lynx-complicite-l/76822",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par REWILD.",
+      "signatures": 121805,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:35862",
+      "org": "mypetition",
+      "title": "#Levothyrox : laissez la justice faire son travail, ne l’entravez pas !",
+      "url": "https://www.mypetition.org/petition/sante/levothyrox-madame-buzyn-laissez-justice-faire/35862",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Association française des malades de la thyroïde.",
+      "signatures": 121625,
+      "scope": "France",
+      "themes": [
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:37807",
+      "org": "mypetition",
+      "title": "Interdisons les élevages d’animaux pour l’industrie de la fourrure",
+      "url": "https://www.mypetition.org/petition/animaux/interdisons-elevages-animaux-industrie-fourrure/37807",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice.",
+      "signatures": 121226,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:35266",
+      "org": "mypetition",
+      "title": "Stop à l’impunité des crimes sexuels",
+      "url": "https://www.mypetition.org/petition/justice/stop-a-impunite-crimes-sexuels/35266",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Dre Muriel Salmona.",
+      "signatures": 121046,
+      "scope": "France",
+      "themes": [
+        "droits-des-femmes",
+        "droits-humains"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:63702",
+      "org": "mypetition",
+      "title": "#UneViePourInouk !",
+      "url": "https://www.mypetition.org/petition/animaux/uneviepourinouk/63702",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice.",
+      "signatures": 120893,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:1470",
+      "org": "mypetition",
+      "title": "Nous voulons des gynécologues médicaux en nombre suffisant pour toutes les femmes !",
+      "url": "https://www.mypetition.org/petition/sante/urgence-voulons-gynecologues-medicaux-nombre-suffisant/1470",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Comité de défense de la gynécologie médicale.",
+      "signatures": 119142,
+      "scope": "France",
+      "themes": [
+        "droits-des-femmes",
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:44044",
+      "org": "mypetition",
+      "title": "Pour que cesse la cruauté animale des lapins angora en ferme d’élevage",
+      "url": "https://www.mypetition.org/petition/animaux/cesse-cruaute-animale-lapins-angora-ferme/44044",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 118855,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:90598",
+      "org": "mypetition",
+      "title": "Chevaux mutilés, oreille coupée : stop à ce carnage répété en France",
+      "url": "https://www.mypetition.org/petition/animaux/chevaux-assassines-oreille-coupee-stop-a/90598",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 118386,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:73759",
+      "org": "mypetition",
+      "title": "Fermons la Ménagerie, le zoo du Jardin des Plantes de Paris",
+      "url": "https://www.mypetition.org/petition/animaux/fermons-menagerie-zoo-jardin-plantes-paris/73759",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Association PAZ.",
+      "signatures": 118228,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:9014",
+      "org": "mypetition",
+      "title": "Contre le massacre de dauphins aux îles Féroé",
+      "url": "https://www.mypetition.org/petition/animaux/contre-massacre-dauphins-aux-iles-feroe/9014",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 118177,
+      "scope": "International",
+      "themes": [
+        "animaux",
+        "oceans-peche"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:40897",
+      "org": "mypetition",
+      "title": "Nous voulons des caméras dans les abattoirs et des personnes indépendantes pour les visionner",
+      "url": "https://www.mypetition.org/petition/animaux/voulons-cameras-abattoirs-independantes-visionner/40897",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Animal Cross.",
+      "signatures": 117794,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:34726",
+      "org": "mypetition",
+      "title": "Pour une réforme majeure et en profondeur de la chasse",
+      "url": "https://www.mypetition.org/petition/animaux/reforme-majeure-profondeur-chasse/34726",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par ASPAS.",
+      "signatures": 117565,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:87722",
+      "org": "mypetition",
+      "title": "Demandons un droit de retraite en faveur des animaux de laboratoire",
+      "url": "https://www.mypetition.org/petition/animaux/demandons-droit-retraite-faveur-animaux-laboratoire/87722",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Association de défense animale.",
+      "signatures": 116988,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:26708",
+      "org": "mypetition",
+      "title": "Pour la fermeture du CEDS et le développement de méthodes substitutives à l’animal",
+      "url": "https://www.mypetition.org/petition/animaux/petition-fermeture-ceds-developpement-methodes-substitutives/26708",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Collectif Fermons le CEDS.",
+      "signatures": 116973,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:51599",
+      "org": "mypetition",
+      "title": "Pour que l’animal obtienne le statut juridique de « personne »",
+      "url": "https://www.mypetition.org/petition/animaux/animal-obtienne-statut-juridique-personne/51599",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 116786,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:37983",
+      "org": "mypetition",
+      "title": "Pour la fermeture définitive de Marineland",
+      "url": "https://www.mypetition.org/petition/animaux/fermeture-definitive-marineland/37983",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 116380,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "oceans-peche"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:49595",
+      "org": "mypetition",
+      "title": "Allonger la durée légale du congé maternité",
+      "url": "https://www.mypetition.org/petition/enfants/allonger-duree-legale-conge-maternite/49595",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 115365,
+      "scope": "France",
+      "themes": [
+        "droits-des-femmes",
+        "social-travail"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:101880",
+      "org": "mypetition",
+      "title": "Pour que le cheval obtienne le statut d’animal de compagnie et ne soit plus destiné aux abattoirs",
+      "url": "https://www.mypetition.org/petition/animaux/cheval-obtienne-statut-animal-compagnie-consequent/101880",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 115049,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:43334",
+      "org": "mypetition",
+      "title": "Stop au déterrage des blaireaux !",
+      "url": "https://www.mypetition.org/petition/animaux/stop-deterrage-blaireaux/43334",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par ASPAS.",
+      "signatures": 114917,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:122393",
+      "org": "mypetition",
+      "title": "Interdiction des ventes de fourrures animales à Paris",
+      "url": "https://www.mypetition.org/petition/animaux/interdiction-ventes-fourrures-animales-a-paris/122393",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Association Société anti-fourrure.",
+      "signatures": 114542,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:58750",
+      "org": "mypetition",
+      "title": "Mettons un terme à l’élevage de lions destinés à la chasse en Afrique du Sud et à l’exportation de trophées !",
+      "url": "https://www.mypetition.org/petition/animaux/mettons-terme-a-l-elevage-lions/58750",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 113934,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:135982",
+      "org": "mypetition",
+      "title": "Non à l’abattage de 500 éléphants au Zimbabwe",
+      "url": "https://www.mypetition.org/petition/animaux/a-l-abattage-500-elephants-zimbabwe/135982",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 113869,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:27492",
+      "org": "mypetition",
+      "title": "Stop au braconnage des girafes !",
+      "url": "https://www.mypetition.org/petition/animaux/stop-braconnage-girafes/27492",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Junior association Natural Animals.",
+      "signatures": 113358,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:18290",
+      "org": "mypetition",
+      "title": "Demandez des enquêtes approfondies sur les cruautés commises avant les corridas !",
+      "url": "https://www.mypetition.org/petition/animaux/demandez-enque-approfondies-cruautes-commises-corridas/18290",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 113002,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:40611",
+      "org": "mypetition",
+      "title": "#Décathlon, supprimez vos rayons chasse",
+      "url": "https://www.mypetition.org/petition/animaux/decathlon-supprimez-rayons-chasse/40611",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 112014,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:61842",
+      "org": "mypetition",
+      "title": "Pour la gratuité des protections menstruelles",
+      "url": "https://www.mypetition.org/petition/sante/gratuite-protections-menstruelles/61842",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 111874,
+      "scope": "France",
+      "themes": [
+        "droits-des-femmes",
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:30854",
+      "org": "mypetition",
+      "title": "Interdire le gavage des canards et des oies pour la production de foie gras en France",
+      "url": "https://www.mypetition.org/petition/animaux/interdire-gavage-canards-oies-production-foie/30854",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 111697,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:86240",
+      "org": "mypetition",
+      "title": "Fichage des personnes qui abandonnent et maltraitent les animaux",
+      "url": "https://www.mypetition.org/petition/animaux/fichage-abandonnent-maltraitent-animaux/86240",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 110904,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:72988",
+      "org": "mypetition",
+      "title": "Condamner sévèrement les agressions sexuelles sur enfants",
+      "url": "https://www.mypetition.org/petition/enfants/condamner-severement-agressions-sexuelles-enfants/72988",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Groupe Enfants victimes.",
+      "signatures": 110303,
+      "scope": "France",
+      "themes": [
+        "droits-humains"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:131539",
+      "org": "mypetition",
+      "title": "Massacre des dauphins communs en France : c’est assez !",
+      "url": "https://www.mypetition.org/petition/animaux/massacre-dauphins-communs-france-assez/131539",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par C’est Assez ! et Fondation Brigitte Bardot.",
+      "signatures": 109720,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "oceans-peche"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:242477",
+      "org": "mypetition",
+      "title": "Stop à la torture animale en Chine et à son impact mondial",
+      "url": "https://www.mypetition.org/petition/animaux/stop-a-torture-animale-chine-a/242477",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Association Gardiens des Félins.",
+      "signatures": 109563,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:18403",
+      "org": "mypetition",
+      "title": "Un contrôle régulier dans tous les abattoirs de France pour lutter contre la maltraitance animale",
+      "url": "https://www.mypetition.org/petition/animaux/contro-regulier-abattoirs-france-lutter-contre/18403",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 109319,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:35352",
+      "org": "mypetition",
+      "title": "Non à l’interdiction de l’argent liquide !",
+      "url": "https://www.mypetition.org/petition/politique/a-l-interdiction-l-argent-liquide/35352",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 109114,
+      "scope": "France",
+      "themes": [
+        "democratie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:36137",
+      "org": "mypetition",
+      "title": "Non pour le consentement sexuel à 13 ans !",
+      "url": "https://www.mypetition.org/petition/social/consentement-sexuel-a-13-ans/36137",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Esprits libres.",
+      "signatures": 108867,
+      "scope": "France",
+      "themes": [
+        "droits-humains",
+        "droits-des-femmes"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:63958",
+      "org": "mypetition",
+      "title": "Non aux usines à chiots",
+      "url": "https://www.mypetition.org/petition/animaux/aux-usines-a-chiots/63958",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 108798,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:42953",
+      "org": "mypetition",
+      "title": "Pour que Mina et Kamala soient retirées du cirque et placées en sanctuaire ! #CirquesSansAnimaux",
+      "url": "https://www.mypetition.org/petition/animaux/mina-kamala-soient-retirees-cirque-placees/42953",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par One Voice.",
+      "signatures": 108629,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:202294",
+      "org": "mypetition",
+      "title": "Stop au mépris de l’agriculture bio par le gouvernement !",
+      "url": "https://www.mypetition.org/petition/nature-environnement/stop-mepris-agriculture-bio-gouvernement/202294",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par La bio en colère.",
+      "signatures": 108391,
+      "scope": "France",
+      "themes": [
+        "climat-energie",
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:184806",
+      "org": "mypetition",
+      "title": "Exigeons l’interdiction de la chasse à la marmotte",
+      "url": "https://www.mypetition.org/petition/animaux/exigeons-interdiction-chasse-a-marmotte/184806",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par AJAS.",
+      "signatures": 107398,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:96040",
+      "org": "mypetition",
+      "title": "Retirer les antiparasitaires contenant des pesticides (Bravecto…)",
+      "url": "https://www.mypetition.org/petition/nature-environnement/protection-animale-retirer-antiparasitaires-contenant-pesticides/96040",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 107334,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:38187",
+      "org": "mypetition",
+      "title": "Contre la mise à mort des animaux sauvages utilisés pour entraîner les chiens de chasse russes",
+      "url": "https://www.mypetition.org/petition/animaux/contre-mise-a-mort-animaux-sauvages/38187",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 106899,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:75317",
+      "org": "mypetition",
+      "title": "Libérez les herboristes français !",
+      "url": "https://www.mypetition.org/petition/sante/liberez-herboristes-francais/75317",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 106803,
+      "scope": "France",
+      "themes": [
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:157553",
+      "org": "mypetition",
+      "title": "Sauvons les marmottes",
+      "url": "https://www.mypetition.org/petition/animaux/sauvons-marmottes/157553",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 106251,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:39322",
+      "org": "mypetition",
+      "title": "#ExpérimentationAnimale : pour des solutions alternatives !",
+      "url": "https://www.mypetition.org/petition/animaux/experimentationanimale-solutions-alternatives/39322",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 105816,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:68014",
+      "org": "mypetition",
+      "title": "Défendons le droit à la vie de chaque animal",
+      "url": "https://www.mypetition.org/petition/animaux/defendons-droit-a-vie-animal/68014",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par AVA – Agir pour la vie animale.",
+      "signatures": 105757,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:52318",
+      "org": "mypetition",
+      "title": "Pour l’abandon du projet de porcherie industrielle hors-sol à Barrais-Bussolles (Allier)",
+      "url": "https://www.mypetition.org/petition/animaux/l-abandon-projet-porcherie-industrielle-sol/52318",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par COPIBB.",
+      "signatures": 105741,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "climat-energie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:104736",
+      "org": "mypetition",
+      "title": "Chiens de l’ombre : interdiction et sanction de la maltraitance sur les chiens de travail",
+      "url": "https://www.mypetition.org/petition/animaux/chiens-ombre-interdiction-sanction-maltraitance-chiens/104736",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 105653,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:56137",
+      "org": "mypetition",
+      "title": "Reconnaissance du métier de sapeur-pompier comme métier à risque",
+      "url": "https://www.mypetition.org/petition/social/reconnaissance-metier-sapeurs-pompiers-metier-a/56137",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Pompiers professionnels.",
+      "signatures": 105462,
+      "scope": "France",
+      "themes": [
+        "social-travail"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:69546",
+      "org": "mypetition",
+      "title": "Plus de 100 femmes mortes sous les coups de leur conjoint en 2019",
+      "url": "https://www.mypetition.org/petition/social/plus-100-femmes-mortes-coups-conjoint/69546",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 105255,
+      "scope": "France",
+      "themes": [
+        "droits-des-femmes"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:108405",
+      "org": "mypetition",
+      "title": "Moratoire immédiat sur les projets d’éoliennes industrielles",
+      "url": "https://www.mypetition.org/petition/nature-environnement/moratoire-immediat-projets-d-eoliennes-industrielles/108405",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 104977,
+      "scope": "France",
+      "themes": [
+        "climat-energie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:49957",
+      "org": "mypetition",
+      "title": "Abattoirs : l’horreur et la honte !",
+      "url": "https://www.mypetition.org/petition/animaux/abattoirs-horreur-honte-maltraitance-animaux-n/49957",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Les Gamelles du Cœur.",
+      "signatures": 104204,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:56393",
+      "org": "mypetition",
+      "title": "Relâcher les animaux en captivité en Thaïlande",
+      "url": "https://www.mypetition.org/petition/animaux/relacher-animaux-captivite-thailande/56393",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 103915,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:240850",
+      "org": "mypetition",
+      "title": "Madame la Ministre, ne trahissez pas les cétacés du Marineland",
+      "url": "https://www.mypetition.org/petition/animaux/madame-ministre-trahissez-cetaces-marineland/240850",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Sea Shepherd France.",
+      "signatures": 103595,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "oceans-peche"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:94600",
+      "org": "mypetition",
+      "title": "Pour une interdiction de l’expérimentation animale",
+      "url": "https://www.mypetition.org/petition/animaux/interdiction-l-experimentation-animale/94600",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 103383,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:38157",
+      "org": "mypetition",
+      "title": "Sauvons les grenouilles de Grignols (Dordogne)",
+      "url": "https://www.mypetition.org/petition/nature-environnement/sauvons-grenouilles-grignols-24110/38157",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 103354,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "climat-energie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:37080",
+      "org": "mypetition",
+      "title": "Cet ours polaire mourant est devenu le triste symbole du réchauffement climatique",
+      "url": "https://www.mypetition.org/petition/nature-environnement/ours-polaire-mourant-devenu-triste-symbole/37080",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 103311,
+      "scope": "International",
+      "themes": [
+        "climat-energie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:24610",
+      "org": "mypetition",
+      "title": "Pour qu’un homme politique mis en examen ne puisse pas se présenter à une élection",
+      "url": "https://www.mypetition.org/petition/politique/qu-homme-politique-mis-examen-puisse/24610",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 102851,
+      "scope": "France",
+      "themes": [
+        "democratie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:27607",
+      "org": "mypetition",
+      "title": "Pour un ministère ou un secrétariat d’État en faveur des animaux",
+      "url": "https://www.mypetition.org/petition/animaux/ministere-secretariat-d-etat-faveur-animaux/27607",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 102587,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:166603",
+      "org": "mypetition",
+      "title": "Cesser l’expérimentation sur des chiens (ou tout autre animal) dans la lutte contre les myopathies",
+      "url": "https://www.mypetition.org/petition/animaux/cesser-experimentation-chiens-animal-lutte-contre/166603",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 102578,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:114943",
+      "org": "mypetition",
+      "title": "Non aux tirs et au piégeage des renards en forêt de Mormal",
+      "url": "https://www.mypetition.org/petition/animaux/aux-tirs-piegeage-renards-foret-mormal/114943",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Mormal Patrimoine.",
+      "signatures": 102505,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:46691",
+      "org": "mypetition",
+      "title": "Pour une généralisation de la médiation animale dans les EHPAD",
+      "url": "https://www.mypetition.org/petition/sante/generalisation-mediation-animale-ehpad/46691",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 101887,
+      "scope": "France",
+      "themes": [
+        "animaux",
+        "consommation-sante"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:64862",
+      "org": "mypetition",
+      "title": "Stop aux cages pour les truies en France !",
+      "url": "https://www.mypetition.org/petition/animaux/stop-aux-cages-truies-france/64862",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par CIWF France.",
+      "signatures": 101692,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:72071",
+      "org": "mypetition",
+      "title": "Amazon doit cesser la vente de vraie fourrure sur sa plateforme !",
+      "url": "https://www.mypetition.org/petition/animaux/amazon-cesser-vente-vraie-fourrure-lapin/72071",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 101534,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:68088",
+      "org": "mypetition",
+      "title": "Un projet de loi pour lutter contre l’abandon des animaux de compagnie",
+      "url": "https://www.mypetition.org/petition/animaux/o-n-g-animals-society-propose/68088",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Animals Society.",
+      "signatures": 101497,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:98797",
+      "org": "mypetition",
+      "title": "Stop à la chasse près des habitations",
+      "url": "https://www.mypetition.org/petition/animaux/stop-a-chasse-pres-habitations/98797",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 101341,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:74600",
+      "org": "mypetition",
+      "title": "Des refuges et sanctuaires pour les animaux sauvages maintenant en France !",
+      "url": "https://www.mypetition.org/petition/animaux/refuges-sanctuaires-animaux-sauvages-france/74600",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Association Code Animal.",
+      "signatures": 100955,
+      "scope": "France",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:63972",
+      "org": "mypetition",
+      "title": "Hauts fonctionnaires : stop aux salaires indécents à Bercy !",
+      "url": "https://www.mypetition.org/petition/politique/hauts-fonctionnaires-stop-aux-salaires-indecents/63972",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 100909,
+      "scope": "France",
+      "themes": [
+        "democratie"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:28367",
+      "org": "mypetition",
+      "title": "Stop aux violences faites aux enfants",
+      "url": "https://www.mypetition.org/petition/enfants/stop-aux-violences-aux-enfants/28367",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Dre Muriel Salmona.",
+      "signatures": 100719,
+      "scope": "France",
+      "themes": [
+        "droits-humains"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:17785",
+      "org": "mypetition",
+      "title": "Interdire l’importation du cuir provenant de Chine",
+      "url": "https://www.mypetition.org/petition/animaux/interdire-importation-cuir-provenant-chine/17785",
+      "date": "1970-01-01",
+      "summary": "Pétition citoyenne lancée sur mypetition.org par un particulier.",
+      "signatures": 100499,
+      "scope": "International",
+      "themes": [
+        "animaux"
+      ],
+      "dateUnknown": true
+    },
+    {
+      "id": "mypetition:91512",
+      "org": "mypetition",
+      "title": "Soutenez les parlementaires qui veulent interdire la vénerie sous terre",
+      "url": "https://www.mypetition.org/petition/animaux/soutenez-parlementaires-desirant-interdire-venerie-terre/91512",
+      "date": "1970-01-01",
+      "summary": "Pétition lancée sur mypetition.org par Alliance des Opposants à la Chasse.",
+      "signatures": 100362,
+      "scope": "France",
       "themes": [
         "animaux"
       ],
