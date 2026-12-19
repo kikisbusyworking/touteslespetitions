@@ -53,7 +53,7 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
         <form class="hsearch" action="/" method="get" role="search">
           <input type="search" name="q" placeholder="Rechercher une pétition…" aria-label="Rechercher une pétition" />
         </form>
-        <nav><a href="/pourquoi-signer/">Pourquoi signer</a><a href="/associations/">Associations</a><a href="/proposer-une-source/">Ajouter une source</a></nav>
+        <nav><a href="/pourquoi-signer/">Pourquoi signer</a><a href="/associations/">Associations</a><a href="/proposer-une-source/">Ajouter une source</a><a href="/dons/">Dons</a></nav>
       </div>
     </header>
     <slot name="hero" />
@@ -61,7 +61,7 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
     <footer class="foot">
       <p class="thl">Thèmes : {themes.map((t, i) => <>{i > 0 && " · "}<a href={`/themes/${t.slug}/`}>{t.name}</a></>)}</p>
       <p>Les pétitions restent hébergées chez leurs auteurs : ce site liste et renvoie vers l’original, sans collecte de signatures.</p>
-      <p><a href="/pourquoi-signer/">Pourquoi signer</a> · <a href="/associations/">Associations</a> · <a href="/proposer-une-source/">Ajouter ou retirer une source</a> · <a href="/mentions-legales/">Mentions légales</a></p>
+      <p><a href="/pourquoi-signer/">Pourquoi signer</a> · <a href="/associations/">Associations</a> · <a href="/proposer-une-source/">Ajouter ou retirer une source</a> · <a href="/dons/">Dons</a> · <a href="/mentions-legales/">Mentions légales</a></p>
     </footer>
     <script is:inline>
       (() => {
