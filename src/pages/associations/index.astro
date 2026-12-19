@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import OrgLogo from "../../components/OrgLogo.astro";
 import { sources, petitions, nf } from "../../lib/petitions.js";
+const seuil = new Set(["assemblee-nationale", "mypetition", "avaaz"]);
 const rows = sources.map((o) => {
   const l = petitions.filter((p) => p.org === o.id);
   return { o, n: l.length, sig: l.reduce((a, p) => a + (p.signatures ?? 0), 0) };
@@ -10,10 +11,10 @@ const rows = sources.map((o) => {
 <Base title="Associations" description="Les associations dont nous listons les pétitions, avec toutes leurs pétitions en cours.">
   <div class="narrow">
   <h1>Associations</h1>
-  <p class="lead">Les associations dont les pétitions sont listées ici. Chaque page regroupe toutes leurs pétitions en cours.</p>
+  <p class="lead">Les associations qui proposent les pétitions référencées sur ce site. Chaque page regroupe toutes leurs pétitions en cours. Pour les plateformes ouvertes à tous (Assemblée nationale, mypetition.org, Avaaz), nous ne retenons que les pétitions de plus de 100 000 signatures.</p>
   <ul class="orgs">
     {rows.map(({ o, n, sig }) => (
-      <li><a href={`/associations/${o.id}/`}><span class="nm"><OrgLogo id={o.id} name={o.name} size={40} /><strong>{o.name}</strong></span><span class="ct">{n} {n > 1 ? "pétitions" : "pétition"}</span></a></li>
+      <li><a href={`/associations/${o.id}/`}><span class="nm"><OrgLogo id={o.id} name={o.name} size={40} /><span class="tx"><strong>{o.name}</strong>{seuil.has(o.id) && <small class="sg">Uniquement les pétitions de plus de 100 000 signatures</small>}</span></span><span class="ct">{n} {n > 1 ? "pétitions" : "pétition"}</span></a></li>
     ))}
   </ul>
   <p class="more">Une association manque ? <a href="/proposer-une-source/">Proposez-la</a>.</p>
@@ -25,6 +26,8 @@ const rows = sources.map((o) => {
     .orgs strong { font-family:var(--display); font-size:1.25rem; }
     .orgs a:hover strong { color:var(--accent); }
     .orgs .nm { display:flex; align-items:center; gap:14px; color:inherit; }
+    .orgs .tx { display:flex; flex-direction:column; }
+    .orgs .sg { color:var(--muted); font-size:.85rem; margin-top:2px; }
     .orgs .ct { color:var(--muted); align-self:center; }
     .more { margin-top:24px; color:var(--muted); }
   </style>
