@@ -1,4 +1,5 @@
 ---
+import OrgLogo from "../components/OrgLogo.astro";
 import Base from "../layouts/Base.astro";
 import PetitionCard from "../components/PetitionCard.astro";
 import ThemeNav from "../components/ThemeNav.astro";
@@ -40,7 +41,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
                   {r.id === "top" && <span class="num">{i + 1}</span>}
                   <div class="rt">
                     <a class="rtitle" href={`/petitions/${p.slug}/`}>{p.title}</a>
-                    <div class="rmeta"><a class="org" href={`/associations/${p.orgSlug}/`}>{p.orgName}</a>{p.themes.map((t) => <> · <a class="pill" style={`--c:${t.color}`} href={`/themes/${t.slug}/`}><span class="dot"></span>{t.name}</a></>)}</div>
+                    <div class="rmeta"><a class="org" href={`/associations/${p.orgSlug}/`}><OrgLogo id={p.org} name={p.orgName} size={22} />{p.orgName}</a>{p.themes.map((t) => <> · <a class="pill" style={`--c:${t.color}`} href={`/themes/${t.slug}/`}><span class="dot"></span>{t.name}</a></>)}</div>
                   </div>
                   <div class="rv">{r.id === "top" && p.signatures ? <><strong>{nf.format(p.signatures)}</strong><span>signatures</span></> : <strong>{p.dateUnknown ? "" : fmtDate(p.date)}</strong>}</div>
                 </li>

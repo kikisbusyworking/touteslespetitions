@@ -114,7 +114,8 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
       .prose h2 { margin-top:28px; font-size:1.2rem; }
       .prose p, .prose li { max-width:65ch; }
       .todo { background:#fff3cd; border:1px solid #f0d98a; padding:2px 6px; border-radius:4px; }
-      .org { display:inline-block; background:#dcebfa; color:var(--accent); font-weight:700; text-decoration:none; padding:2px 10px; border-radius:99px; font-size:.85rem; }
+      .org { display:inline-flex; align-items:center; gap:7px; background:#dcebfa; color:var(--accent); font-weight:700; text-decoration:none; padding:3px 12px 3px 4px; border-radius:99px; font-size:.85rem; }
+      .org .olg { border-radius:50%; border:0; padding:1px; }
       .org:hover { background:var(--accent); color:#fff; }
       .badge { color:var(--muted); font-weight:500; }
       .dot { display:inline-block; width:9px; height:9px; border-radius:50%; background:var(--c,var(--accent)); margin-right:8px; flex:none; }

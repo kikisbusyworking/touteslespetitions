@@ -1,4 +1,5 @@
 ---
+import OrgLogo from "../components/OrgLogo.astro";
 import { nf, fmtDate } from "../lib/petitions.js";
 const { p } = Astro.props;
 ---
@@ -10,7 +11,7 @@ const { p } = Astro.props;
     data-date={p.date}
     data-sig={p.signatures ?? 0}>
   <div class="meta">
-    <a class="org" href={`/associations/${p.orgSlug}/`}>{p.orgName}</a>
+    <a class="org" href={`/associations/${p.orgSlug}/`}><OrgLogo id={p.org} name={p.orgName} size={22} />{p.orgName}</a>
     {p.scope && <span class="badge">{p.scope}</span>}
     {p.themes.map((t) => <a class="pill" style={`--c:${t.color}`} href={`/themes/${t.slug}/`}><span class="dot"></span>{t.name}</a>)}
     {!p.dateUnknown && <span>{fmtDate(p.date)}</span>}
