@@ -205,5 +205,14 @@
       "animaux"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "avaaz",
+    "name": "Avaaz",
+    "url": "https://secure.avaaz.org/fr/",
+    "defaultThemes": [
+      "climat-energie"
+    ],
+    "defaultScope": "International"
   }
 ]

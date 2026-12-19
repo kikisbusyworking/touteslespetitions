@@ -2032,5 +2032,18 @@
     "themes": [
       "animaux"
     ]
+  },
+  {
+    "id": "avaaz:cop31_2026_fr",
+    "org": "avaaz",
+    "title": "COP31 : pas de retour en arrière sur les énergies fossiles !",
+    "url": "https://secure.avaaz.org/fr/campaigns/cop31_2026_fr/",
+    "date": null,
+    "summary": "Campagne d’Avaaz adressée aux présidences australienne et turque de la COP31 : elle demande une sortie claire et financée des énergies fossiles.",
+    "signatures": 253718,
+    "scope": "International",
+    "themes": [
+      "climat-energie"
+    ]
   }
 ]
