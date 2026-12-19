@@ -48,11 +48,18 @@ const { id, all, plural, options, checked = [] } = Astro.props;
       d.classList.toggle("on", on.length > 0);
       d.querySelector("summary").textContent = on.length === 0 ? d.dataset.all : on.length === 1 ? on[0].nextElementSibling.nextElementSibling?.textContent || on[0].parentElement.textContent : on.length + " " + d.dataset.plural;
     };
-    document.addEventListener("DOMContentLoaded", () => document.querySelectorAll(".mf").forEach(refresh));
+    const sortMf = (d) => {
+      const ls = [...d.querySelectorAll("label")];
+      ls.forEach((l, i) => { if (l.dataset.i === undefined) l.dataset.i = i; });
+      const clr = d.querySelector(".mf-clear");
+      ls.sort((x, y) => (y.querySelector("input").checked - x.querySelector("input").checked) || x.dataset.i - y.dataset.i).forEach((l) => d.querySelector(".mf-panel").insertBefore(l, clr));
+    };
+    document.addEventListener("DOMContentLoaded", () => document.querySelectorAll(".mf").forEach((d) => { refresh(d); sortMf(d); }));
+    document.addEventListener("toggle", (e) => { if (e.target.classList?.contains("mf")) sortMf(e.target); }, true);
     document.addEventListener("change", (e) => { const d = e.target.closest?.(".mf"); if (d) refresh(d); });
     document.addEventListener("click", (e) => {
       const clr = e.target.closest?.(".mf-clear");
-      if (clr) { const d = clr.closest(".mf"); d.querySelectorAll("input").forEach((i) => (i.checked = false)); refresh(d); d.dispatchEvent(new Event("input", { bubbles: true })); return; }
+      if (clr) { const d = clr.closest(".mf"); d.querySelectorAll("input").forEach((i) => (i.checked = false)); refresh(d); sortMf(d); d.dispatchEvent(new Event("input", { bubbles: true })); return; }
       document.querySelectorAll(".mf[open]").forEach((d) => { if (!d.contains(e.target)) d.open = false; });
     });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".mf[open]").forEach((d) => (d.open = false)); });
