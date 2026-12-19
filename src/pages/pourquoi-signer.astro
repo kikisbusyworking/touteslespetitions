@@ -78,6 +78,8 @@ import Base from "../layouts/Base.astro";
   </article>
   <style>
     .why .lead { font-size:1.15rem; color:var(--muted); }
+    .why p, .why li { text-align:justify; hyphens:auto; -webkit-hyphens:auto; }
+    .why .src, .why .src li, .why .stats span, .why .cta { text-align:left; hyphens:none; }
     .why h3 { font-family:var(--display); font-size:1.1rem; margin:22px 0 4px; }
     .stats { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin:24px 0 8px; }
     @media (min-width:700px) { .stats { grid-template-columns:repeat(4,1fr); } }
