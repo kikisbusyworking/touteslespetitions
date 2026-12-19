@@ -222,5 +222,58 @@
     "themes": [
       "animaux"
     ]
+  },
+  {
+    "id": "releve-et-peste:apres-les-mega-feux-de-gironde",
+    "org": "releve-et-peste",
+    "title": "Après les méga-feux de Gironde, créons la plus grande réserve naturelle d’Europe de l’Ouest",
+    "url": "https://lareleveetlapeste.fr/petitions/apres-les-mega-feux-de-gironde/",
+    "date": "2026-11-02",
+    "summary": "Pétition publiée sur la plateforme de La Relève et La Peste : elle demande de créer une très grande réserve naturelle après les incendies de Gironde.",
+    "signatures": 7162,
+    "scope": "France",
+    "themes": [
+      "climat-energie"
+    ]
+  },
+  {
+    "id": "releve-et-peste:madame-la-ministre-de-lagriculture-prote",
+    "org": "releve-et-peste",
+    "title": "Madame la ministre de l’Agriculture, protégez réellement les populations exposées aux pesticides de synthèse !",
+    "url": "https://lareleveetlapeste.fr/petitions/madame-la-ministre-de-lagriculture-protegez-reellement-les-populations-exposees-aux-pesticides-de-synthese/",
+    "date": "2026-10-05",
+    "summary": "Pétition publiée sur la plateforme de La Relève et La Peste : elle demande à la ministre de l’Agriculture de mieux protéger les populations exposées aux pesticides de synthèse.",
+    "signatures": 4282,
+    "scope": "France",
+    "themes": [
+      "consommation-sante"
+    ]
+  },
+  {
+    "id": "releve-et-peste:non-aux-transferts-des-dauphins-et-des-o",
+    "org": "releve-et-peste",
+    "title": "Non aux transferts des dauphins et des orques du Marineland vers l’Espagne",
+    "url": "https://lareleveetlapeste.fr/petitions/non-aux-transferts-des-dauphins-et-des-orques-du-marineland-vers-lespagne/",
+    "date": "2026-03-30",
+    "summary": "Pétition publiée sur la plateforme de La Relève et La Peste : elle s’oppose au transfert des dauphins et des orques du Marineland vers l’Espagne.",
+    "signatures": 116117,
+    "scope": "France",
+    "themes": [
+      "animaux",
+      "oceans-peche"
+    ]
+  },
+  {
+    "id": "releve-et-peste:stop-aux-pratiques-illegales-de-loisirs-",
+    "org": "releve-et-peste",
+    "title": "Stop aux pratiques illégales de loisirs motorisés en montagne",
+    "url": "https://lareleveetlapeste.fr/petitions/stop-aux-pratiques-illegales-de-loisirs-motorises-en-montagne/",
+    "date": "2026-03-01",
+    "summary": "Pétition publiée sur la plateforme de La Relève et La Peste : elle dénonce les pratiques illégales de loisirs motorisés en montagne.",
+    "signatures": 4036,
+    "scope": "France",
+    "themes": [
+      "climat-energie"
+    ]
   }
 ]

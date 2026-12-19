@@ -12,9 +12,9 @@ const related = petitions
   .sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0))
   .slice(0, 3);
 const th = p.themes[0];
-const desc = `${p.summary} Pétition de ${p.orgName}${p.signatures != null ? `, ${nf.format(p.signatures)} signatures` : ""}.`;
+const desc = `Pétition de ${p.orgName} : ${p.summary}${p.signatures != null ? ` ${nf.format(p.signatures)} signatures.` : ""}`;
 ---
-<Base title={p.title} description={desc.slice(0, 300)}>
+<Base title={`Pétition ${p.orgName} : ${p.title}`} description={desc.slice(0, 300)}>
   <nav class="crumbs"><a href="/">Toutes les pétitions</a>{p.themes[0] && <> › <a href={`/themes/${p.themes[0].slug}/`}>{p.themes[0].name}</a></>}</nav>
   <div class="meta">
     <a class="org" href={`/associations/${p.orgSlug}/`}>{p.orgName}</a>

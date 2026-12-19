@@ -187,5 +187,14 @@
       "animaux"
     ],
     "defaultScope": "International"
+  },
+  {
+    "id": "releve-et-peste",
+    "name": "La Relève et La Peste",
+    "url": "https://lareleveetlapeste.fr/petitions/",
+    "defaultThemes": [
+      "climat-energie"
+    ],
+    "defaultScope": "France"
   }
 ]
