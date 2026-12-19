@@ -1,10 +1,11 @@
 ---
-import { themes } from "../lib/petitions.js";
+import { themes, petitions } from "../lib/petitions.js";
 const { current = null } = Astro.props;
 ---
 <aside class="side">
   <h2 class="side-t">Thèmes</h2>
   <ul class="themes">
+    <li><a href="/" aria-current={current === null ? "page" : undefined} style="--c:#1B5FA8"><span class="dot"></span><span class="tn">Tous</span><span class="tc">{petitions.length}</span></a></li>
     {themes.map((t) => (
       <li><a href={`/themes/${t.slug}/`} aria-current={t.slug === current ? "page" : undefined} style={`--c:${t.color}`}><span class="dot"></span><span class="tn">{t.name}</span><span class="tc">{t.petitions.length}</span></a></li>
     ))}
