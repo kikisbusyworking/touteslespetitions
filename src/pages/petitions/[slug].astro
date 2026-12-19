@@ -7,14 +7,16 @@ export function getStaticPaths() {
   return petitions.map((p) => ({ params: { slug: p.slug }, props: { p } }));
 }
 const { p } = Astro.props;
+const shared = (x) => x.themes.filter((t) => p.themes.some((y) => y.slug === t.slug)).length;
 const related = petitions
-  .filter((x) => x.slug !== p.slug && x.themes.some((t) => p.themes.some((y) => y.slug === t.slug)))
-  .sort((a, b) => (b.signatures ?? 0) - (a.signatures ?? 0))
-  .slice(0, 3);
+  .filter((x) => x.slug !== p.slug && shared(x) > 0)
+  .sort((a, b) => shared(b) - shared(a) || (b.signatures ?? 0) - (a.signatures ?? 0))
+  .slice(0, 4);
+const crumbs = [{ name: "Toutes les pétitions", url: "/" }, ...(p.themes[0] ? [{ name: p.themes[0].name, url: `/themes/${p.themes[0].slug}/` }] : []), { name: p.title, url: `/petitions/${p.slug}/` }];
 const th = p.themes[0];
 const desc = `Pétition de ${p.orgName} : ${p.summary}${p.signatures != null ? ` ${nf.format(p.signatures)} signatures.` : ""}`;
 ---
-<Base title={`Pétition ${p.orgName} : ${p.title}`} description={desc.slice(0, 300)}>
+<Base title={`Pétition ${p.orgName} : ${p.title}`} description={desc.slice(0, 300)} crumbs={crumbs}>
   <nav class="crumbs"><a href="/">Toutes les pétitions</a>{p.themes[0] && <> › <a href={`/themes/${p.themes[0].slug}/`}>{p.themes[0].name}</a></>}</nav>
   <div class="meta">
     <a class="org" href={`/associations/${p.orgSlug}/`}>{p.orgName}</a>

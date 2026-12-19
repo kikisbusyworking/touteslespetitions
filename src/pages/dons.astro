@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 ---
-<Base title="Dons aux associations : réduction d’impôt et simulateur (66 % et 75 %)" description="Combien coûte vraiment un don à une association ou à un média indépendant ? Simulateur de réduction d’impôt (66 % et 75 %), cases à remplir dans la déclaration et liens vers les pages de don.">
+<Base crumbs={[{ name: "Toutes les pétitions", url: "/" }, { name: "Dons", url: "/dons/" }]} title="Dons aux associations : réduction d’impôt et simulateur (66 % et 75 %)" description="Combien coûte vraiment un don à une association ou à un média indépendant ? Simulateur de réduction d’impôt (66 % et 75 %), cases à remplir dans la déclaration et liens vers les pages de don.">
   <div slot="hero" class="dhero"><div class="dhin"><h1>Soutenir une association, c’est (en partie) remboursé</h1><p>Un don à une association d’intérêt général réduit votre impôt sur le revenu.</p></div></div>
   <article class="dons">
 <h2>Combien l’État vous rembourse ?</h2>

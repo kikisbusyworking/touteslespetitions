@@ -3,9 +3,17 @@ import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/inter";
 import { themes, sources } from "../lib/petitions.js";
 import MultiFilter from "../components/MultiFilter.astro";
-const { title, description = "Toutes les pétitions au même endroit : recherche, filtres et tri.", } = Astro.props;
+const { title, description = "Toutes les pétitions au même endroit : recherche, filtres et tri.", crumbs = [] } = Astro.props;
 const siteName = import.meta.env.PUBLIC_SITE_NAME || "Toutes les pétitions";
 const indexable = import.meta.env.PUBLIC_INDEXABLE === "true";
+const siteUrl = Astro.site ? String(Astro.site).replace(/\/$/, "") : "";
+const abs = (u) => (u.startsWith("http") ? u : siteUrl + u);
+const ld = [];
+if (Astro.url.pathname === "/") {
+  ld.push({ "@context": "https://schema.org", "@type": "WebSite", name: siteName, url: siteUrl + "/", inLanguage: "fr", description });
+  ld.push({ "@context": "https://schema.org", "@type": "Organization", name: siteName, url: siteUrl + "/", logo: siteUrl + "/apple-touch-icon.png" });
+}
+if (crumbs.length) ld.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: abs(c.url) })) });
 const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les pétitions au même endroit`;
 ---
 <!doctype html>
@@ -30,6 +38,7 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
     <meta property="og:site_name" content={siteName} />
     <meta property="og:image" content={new URL("/og-image.png", Astro.site)} />
     <meta name="twitter:card" content="summary_large_image" />
+    {ld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
   </head>
   <body>
     <header class="top">
