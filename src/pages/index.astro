@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import PetitionCard from "../components/PetitionCard.astro";
 import ThemeNav from "../components/ThemeNav.astro";
 import MultiFilter from "../components/MultiFilter.astro";
+import events from "../data/events.json";
 import { petitions, themes, sources, generatedAt, totalSignatures, showCounter, nf, fmtDate } from "../lib/petitions.js";
 
 const topSigned = [...petitions].filter((p) => p.signatures).sort((a, b) => b.signatures - a.signatures).slice(0, 5);
@@ -31,6 +32,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     <ThemeNav />
 
     <div class="content">
+      <aside class="evt" id="evt" hidden data-events={JSON.stringify(events)}><div><b id="evt-t"></b><span id="evt-d"></span></div><a class="btn" id="evt-a" href="/">Voir les pétitions</a></aside>
       <div id="featured">
         {rails.map((r) => (
           <section class="rank" aria-labelledby={`rail-${r.id}`}>
@@ -78,6 +80,10 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     .hero h1 { margin-top:0; max-width:18ch; }
     @media (min-width:760px) { .hero-in { padding:56px 20px 48px; } .hero h1 { max-width:20ch; } }
     #q { width:100%; max-width:560px; font:inherit; padding:14px 18px; border:2px solid var(--accent); border-radius:10px; background:#fff; color:var(--ink); }
+    .evt { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; justify-content:space-between; background:#fff7e6; border:1px solid #f3d9a4; border-radius:12px; padding:12px 16px; margin:0 0 24px; }
+    .evt[hidden] { display:none; }
+    .evt b { display:block; font-family:var(--display); font-size:1.05rem; color:#92400E; }
+    .evt span { font-size:.92rem; }
     .rank h2, .all-t { font-size:1.6rem; font-weight:800; letter-spacing:-.01em; margin:0 0 4px; }
     .rank { margin-bottom:36px; }
     .all-t { margin-top:8px; }
@@ -100,6 +106,26 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     .count { color:var(--muted); font-size:.85rem; margin:8px 0 0; }
     .empty { color:var(--muted); text-align:center; padding:32px 0; }
   </style>
+
+  <script is:inline>
+    (function () {
+      var el = document.getElementById("evt"); if (!el) return;
+      var ev = JSON.parse(el.dataset.events), p = {};
+      new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date()).forEach(function (x) { p[x.type] = +x.value; });
+      var today = Date.UTC(p.year, p.month - 1, p.day), best = null, bestAbs = 99;
+      ev.forEach(function (e) {
+        var diff = Math.round((Date.UTC(p.year, e.m - 1, e.d) - today) / 864e5);
+        if (diff <= 7 && diff >= -1 && Math.abs(diff) < bestAbs) { best = { e: e, diff: diff }; bestAbs = Math.abs(diff); }
+      });
+      if (!best) return;
+      var mois = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+      var when = best.diff === 0 ? "Aujourd’hui" : best.diff === -1 ? "Hier" : "Le " + best.e.d + (best.e.d === 1 ? "er " : " ") + mois[best.e.m - 1];
+      document.getElementById("evt-t").textContent = when + " : " + best.e.label;
+      document.getElementById("evt-d").textContent = best.e.text;
+      document.getElementById("evt-a").href = best.e.href;
+      el.hidden = false;
+    })();
+  </script>
 
   <script is:inline>
     const $ = (id) => document.getElementById(id);
