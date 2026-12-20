@@ -250,5 +250,32 @@
       "droits-humains"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "rsf",
+    "name": "Reporters sans frontières (RSF)",
+    "url": "https://rsf.org/fr",
+    "defaultThemes": [
+      "democratie"
+    ],
+    "defaultScope": "International"
+  },
+  {
+    "id": "oxfam-france",
+    "name": "Oxfam France",
+    "url": "https://www.oxfamfrance.org/",
+    "defaultThemes": [
+      "social-travail"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "fondation-pour-le-logement",
+    "name": "Fondation pour le Logement (ex-Fondation Abbé Pierre)",
+    "url": "https://www.fondationpourlelogement.fr/",
+    "defaultThemes": [
+      "social-travail"
+    ],
+    "defaultScope": "France"
   }
 ]

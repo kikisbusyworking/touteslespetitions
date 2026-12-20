@@ -2096,5 +2096,45 @@
     "themes": [
       "droits-humains"
     ]
+  },
+  {
+    "id": "rsf:liberation-christophe-gleizes",
+    "org": "rsf",
+    "title": "Pour la libération immédiate du journaliste sportif français Christophe Gleizes",
+    "url": "https://rsf.org/fr/petition-nous-appelons-%C3%A0-la-lib%C3%A9ration-imm%C3%A9diate-du-journaliste-sportif-fran%C3%A7ais-christophe-gleizes",
+    "date": null,
+    "summary": "Reporters sans frontières appelle à la libération immédiate d’un journaliste sportif français détenu. L’objectif de 40 000 signatures est dépassé.",
+    "signatures": 40714,
+    "scope": "International",
+    "themes": [
+      "droits-humains"
+    ]
+  },
+  {
+    "id": "oxfam-france:impots-injustes-le-proces",
+    "org": "oxfam-france",
+    "title": "Impôts injustes : le procès !",
+    "url": "https://www.oxfamfrance.org/inegalites-et-justice-fiscale/petition-impots-injustes/",
+    "date": "2026-10-13",
+    "summary": "Oxfam France attaque l’État en justice pour inégalité face à l’impôt et demande un système plus juste : une contribution plus forte des milliardaires, une lutte renforcée contre la fraude et l’évasion fiscales, et plus de transparence sur les politiques fiscales.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "social-travail"
+    ]
+  },
+  {
+    "id": "fondation-pour-le-logement:pas-de-volets-pas-de-loyer",
+    "org": "fondation-pour-le-logement",
+    "title": "Pas de volets, pas de loyer",
+    "url": "https://www.change.org/p/pas-de-volets-pas-de-loyer-fb133bc9-c67c-48ce-9c47-3567fd80b92a",
+    "date": null,
+    "summary": "Cette pétition soutient la proposition de loi « Zéro logement bouilloire » de la Fondation pour le Logement, qui vise à protéger les habitants des fortes chaleurs dans leur logement, notamment par des protections solaires comme les volets.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "social-travail",
+      "climat-energie"
+    ]
   }
 ]
