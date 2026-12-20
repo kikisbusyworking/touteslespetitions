@@ -52,7 +52,7 @@ calc();
 function paris(){var o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){o[x.type]=+x.value});return o}
 function pad(n){return (n<10?'0':'')+n}
 function tick(){var p=paris(),y=p.year;if(p.month<11){el.hidden=true;return}var ms=Date.UTC(y,11,31,24,0,0)-Date.UTC(y,p.month-1,p.day,p.hour,p.minute,p.second);if(ms<0){el.hidden=true;return}var sc=Math.floor(ms/1000),mn=Math.floor(sc/60),d=Math.floor(mn/1440),h=Math.floor(mn%1440/60),m=mn%60,s=sc%60;
-j.textContent=(d>0?'Plus que '+d+' j '+pad(h)+' h '+pad(m)+' min '+pad(s)+' s':'Dernier jour : plus que '+pad(h)+' h '+pad(m)+' min '+pad(s)+' s')+' pour donner en '+y;
+j.textContent=(d>0?'Plus que '+d+' j '+pad(h)+' h '+pad(m)+' min '+pad(s)+' s':'Dernier jour : plus que '+pad(h)+' h '+pad(m)+' min '+pad(s)+' s')+' pour défiscaliser vos dons '+y;
 t.textContent=' Un don fait jusqu’au 31 décembre '+y+' inclus réduit l’impôt que vous déclarerez au printemps '+(y+1)+'. Après, il compte pour l’année suivante.';el.hidden=false}
 tick();setInterval(tick,1000)})();
 </script>
