@@ -1,80 +1,80 @@
 {
-  "generatedAt": "2026-12-19T22:10:44.790Z",
+  "generatedAt": "2026-12-20T05:46:07.398Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-19T22:09:40.613Z"
+      "at": "2026-12-20T05:45:18.061Z"
     },
     "amnesty": {
       "ok": true,
       "count": 14,
-      "at": "2026-12-19T22:09:44.241Z"
+      "at": "2026-12-20T05:45:21.330Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-19T22:09:46.134Z"
+      "at": "2026-12-20T05:45:24.117Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-19T22:09:49.718Z"
+      "at": "2026-12-20T05:45:27.652Z"
     },
     "wwf": {
       "ok": true,
       "count": 5,
-      "at": "2026-12-19T22:09:51.783Z"
+      "at": "2026-12-20T05:45:29.598Z"
     },
     "medecins-du-monde": {
       "ok": true,
       "count": 1,
-      "at": "2026-12-19T22:09:53.484Z"
+      "at": "2026-12-20T05:45:31.280Z"
     },
     "trente-millions": {
       "ok": true,
       "count": 18,
-      "at": "2026-12-19T22:10:00.146Z"
+      "at": "2026-12-20T05:45:38.438Z"
     },
     "foodwatch": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-19T22:10:02.804Z"
+      "at": "2026-12-20T05:45:40.389Z"
     },
     "sortir-du-nucleaire": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-19T22:10:04.779Z"
+      "at": "2026-12-20T05:45:41.968Z"
     },
     "lpo": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-19T22:10:06.865Z"
+      "at": "2026-12-20T05:45:43.890Z"
     },
     "sea-shepherd": {
       "ok": true,
       "count": 3,
-      "at": "2026-12-19T22:10:07.976Z"
+      "at": "2026-12-20T05:45:44.793Z"
     },
     "one-voice": {
       "ok": true,
       "count": 10,
-      "at": "2026-12-19T22:10:10.989Z"
+      "at": "2026-12-20T05:45:47.043Z"
     },
     "pollinis": {
       "ok": true,
       "count": 8,
-      "at": "2026-12-19T22:10:13.796Z"
+      "at": "2026-12-20T05:45:49.274Z"
     },
     "quechoisir": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-19T22:10:15.717Z"
+      "at": "2026-12-20T05:45:51.012Z"
     },
     "fondation-brigitte-bardot": {
       "ok": true,
       "count": 15,
-      "at": "2026-12-19T22:10:44.779Z"
+      "at": "2026-12-20T05:46:07.383Z"
     }
   },
   "petitions": [
@@ -83,7 +83,7 @@
       "org": "l214",
       "title": "Non aux projets de fermes usines de saumons en France",
       "url": "https://www.l214.com/agir/stop-fermes-usines-saumons/",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "summary": "2 fermes-usines de saumons menacent de voir le jour en France. Agissons avec L214, mobilisons nous contre les projets d’élevages intensifs.",
       "signatures": null
     },
@@ -156,7 +156,7 @@
       "url": "https://petitions.bloomassociation.org/fr/measure-33m",
       "date": "2026-11-02",
       "summary": "Seulement 1% des navires de l’UE capturent 55 % des poissons. Exigeons l’adoption de la Mesure 33 et le démantèlement des navires de plus de 33 mètres",
-      "signatures": 986,
+      "signatures": 989,
       "scope": "Europe",
       "themes": [
         "oceans-peche"
@@ -221,15 +221,6 @@
       "signatures": 43593
     },
     {
-      "id": "amnesty:ruth-lopez",
-      "org": "amnesty",
-      "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
-      "url": "https://www.amnesty.fr/petitions/ruth-lopez/",
-      "date": "2026-10-16",
-      "summary": "Ruth López est une avocate, enseignante et défenseure des droits humains salvadorienne, actuellement en détention provisoire pour avoir dénoncé la corruption dans son pays.",
-      "signatures": 46115
-    },
-    {
       "id": "amnesty:owen-chow",
       "org": "amnesty",
       "title": "Liberté pour Owen Chow, condamné à plus de 12 ans de prison pour avoir défendu la démocratie à Hong Kong",
@@ -246,6 +237,15 @@
       "date": "2026-10-16",
       "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
       "signatures": 48779
+    },
+    {
+      "id": "amnesty:ruth-lopez",
+      "org": "amnesty",
+      "title": "Liberté pour Ruth López, détenue au Salvador pour sa lutte contre la corruption",
+      "url": "https://www.amnesty.fr/petitions/ruth-lopez/",
+      "date": "2026-10-16",
+      "summary": "Ruth López est une avocate, enseignante et défenseure des droits humains salvadorienne, actuellement en détention provisoire pour avoir dénoncé la corruption dans son pays.",
+      "signatures": 46115
     },
     {
       "id": "greenpeace:petition-hexane",
@@ -340,7 +340,7 @@
       "url": "https://www.30millionsdamis.fr/petition/pour-linterdiction-ferme-et-definitive-des-salons-du-chiot-et-du-chaton/",
       "date": "2026-09-14",
       "summary": "",
-      "signatures": 40287
+      "signatures": 40290
     },
     {
       "id": "l214:enquetes-2026-abattoir-perpignan",
@@ -544,7 +544,7 @@
       "url": "https://www.30millionsdamis.fr/petition/28-pour-la-fermeture-des-fermes-a-fourrure-en-europe/",
       "date": "2026-03-04",
       "summary": "",
-      "signatures": 345908
+      "signatures": 345910
     },
     {
       "id": "releve-et-peste:stop-aux-pratiques-illegales-de-loisirs-",
@@ -579,7 +579,7 @@
       "url": "https://www.30millionsdamis.fr/petition/42-accelerons-la-fin-de-la-captivite-des-animaux-sauvages-a-des-fins-commerciales/",
       "date": "2026-02-17",
       "summary": "",
-      "signatures": 16251
+      "signatures": 16252
     },
     {
       "id": "bloom:ingerence-americaine-europe",
@@ -601,7 +601,7 @@
       "url": "https://petitions.bloomassociation.org/fr/quotas-peche-francaise",
       "date": "2026-02-04",
       "summary": "Dans la pêche, les plus gros navires, qui ne représentent que 3% de la flotte française accaparent… 50% de tous les poissons capturés chaque année ! Une poignée d’industriels confisquent la ressource, détruisent l’océan et les emplois…",
-      "signatures": 8864,
+      "signatures": 8865,
       "scope": "France",
       "themes": [
         "oceans-peche",
@@ -674,7 +674,7 @@
       "url": "https://www.30millionsdamis.fr/petition/47-mettre-fin-au-trafic-despeces-sauvages/",
       "date": "2025-11-12",
       "summary": "",
-      "signatures": 5034
+      "signatures": 5035
     },
     {
       "id": "trente-millions:39-pour-instaurer-un-permis-de-detention-dun-animal-de-compagnie",
@@ -683,7 +683,7 @@
       "url": "https://www.30millionsdamis.fr/petition/39-pour-instaurer-un-permis-de-detention-dun-animal-de-compagnie/",
       "date": "2025-11-07",
       "summary": "",
-      "signatures": 266079
+      "signatures": 266080
     },
     {
       "id": "one-voice:non-a-un-nouveau-delphinarium-a-beauval-la-france-doit-tenir-ses-promesses-envers-les-dauphins",
@@ -715,7 +715,7 @@
       "url": "https://www.30millionsdamis.fr/petition/35-pour-la-reconnaissance-de-la-personnalite-juridique-de-lanimal/",
       "date": "2025-10-23",
       "summary": "",
-      "signatures": 275960,
+      "signatures": 275961,
       "themes": [
         "animaux",
         "droits-humains"
@@ -831,7 +831,7 @@
       "url": "https://www.30millionsdamis.fr/petition/31-pour-labolition-definitive-de-la-corrida-en-france/",
       "date": "2025-04-22",
       "summary": "",
-      "signatures": 426057
+      "signatures": 426059
     },
     {
       "id": "one-voice:non-a-lagrandissement-du-laboratoire-de-rousset",
@@ -871,7 +871,7 @@
       "url": "https://petitions.bloomassociation.org/fr/mercure",
       "date": "2024-10-29",
       "summary": "Le thon est un des poissons les plus contaminés au mercure. Or, les normes sur le mercure aujourd’hui en vigueur sont de véritables permis de contaminer : elles protègent les ventes de thon au détriment de la santé publique. Demandez aux…",
-      "signatures": 64030,
+      "signatures": 64031,
       "scope": "France",
       "themes": [
         "consommation-sante",
@@ -958,7 +958,7 @@
       "url": "https://petitions.bloomassociation.org/fr/stop-mega-trawlers",
       "date": "2023-03-13",
       "summary": "Saviez-vous que 1% de la flotte de pêche européenne capture la moitié des poissons en Europe ? Ces navires-usines peuvent mesurer jusqu’à 144 mètres de long et capturer 400 000 kilos de poissons par jour ! C’est autant que 1000 navires de…",
-      "signatures": 97804,
+      "signatures": 97806,
       "themes": [
         "oceans-peche"
       ],
@@ -1016,7 +1016,7 @@
       "url": "https://www.30millionsdamis.fr/petition/44-pour-harmoniser-les-tarifs-de-sterilisation-et-didentification-des-animaux/",
       "date": "2022-09-05",
       "summary": "",
-      "signatures": 7325
+      "signatures": 7326
     },
     {
       "id": "trente-millions:23-protegeons-les-animaux-sauvages-libres-contre-les-actes-de-cruaute",
@@ -1025,7 +1025,7 @@
       "url": "https://www.30millionsdamis.fr/petition/23-protegeons-les-animaux-sauvages-libres-contre-les-actes-de-cruaute/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 179151
+      "signatures": 179152
     },
     {
       "id": "trente-millions:33-pour-labolition-de-la-chasse-a-courre",
@@ -1034,7 +1034,7 @@
       "url": "https://www.30millionsdamis.fr/petition/33-pour-labolition-de-la-chasse-a-courre/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 263386
+      "signatures": 263387
     },
     {
       "id": "trente-millions:41-interdisons-la-venerie-sous-terre",
@@ -1061,7 +1061,7 @@
       "url": "https://www.30millionsdamis.fr/petition/26-contre-labattage-sans-etourdissement-des-animaux-de-ferme/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 232378
+      "signatures": 232379
     },
     {
       "id": "trente-millions:34-ete-pour-la-suspension-des-transports-danimaux-de-boucherie",
@@ -1097,7 +1097,7 @@
       "url": "https://www.30millionsdamis.fr/petition/18-sauvons-les-galgos/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 276241
+      "signatures": 276242
     },
     {
       "id": "bloom:protect-mpa",
@@ -1106,7 +1106,7 @@
       "url": "https://petitions.bloomassociation.org/fr/protect-mpa",
       "date": "2022-04-22",
       "summary": "Les aires marines dites « protégées » ne le sont pas du tout. Il est parfaitement possible d’y extraire des ressources ou d’y pêcher avec des engins tractés qui raclent les fonds marins. Demandez au président de la république d'interdire…",
-      "signatures": 311204,
+      "signatures": 311208,
       "themes": [
         "oceans-peche"
       ],
@@ -1246,7 +1246,7 @@
       "url": "https://seashepherd.fr/petitions/petition/13",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 2103,
+      "signatures": 2104,
       "dateUnknown": true
     },
     {
