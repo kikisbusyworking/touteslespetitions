@@ -15,6 +15,7 @@ const { p } = Astro.props;
     {p.scope && <span class="badge">{p.scope}</span>}
     {p.themes.map((t) => <a class="pill" style={`--c:${t.color}`} href={`/themes/${t.slug}/`}><span class="dot"></span>{t.name}</a>)}
     {!p.dateUnknown && <span>{fmtDate(p.date)}</span>}
+    {!p.dateUnknown && <span class="new" data-d={p.date}>Nouveau</span>}
   </div>
   <h2><a href={`/petitions/${p.slug}/`}>{p.title}</a></h2>
   {p.summary && <p class="sum">{p.summary}</p>}
@@ -24,6 +25,8 @@ const { p } = Astro.props;
   </div>
 </li>
 <style is:global>
+  .new { display:none; background:#16A34A; color:#fff; font-weight:700; font-size:.72rem; letter-spacing:.03em; text-transform:uppercase; padding:2px 8px; border-radius:99px; }
+  .new.on { display:inline-block; }
   .list { list-style:none; padding:0; margin:12px 0 0; display:grid; gap:12px; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
   .meta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; color:var(--muted); font-size:.82rem; }
@@ -38,3 +41,12 @@ const { p } = Astro.props;
   .chips a { display:inline-flex; align-items:center; padding:6px 12px; border:1px solid var(--line); border-radius:99px; background:var(--card); color:var(--ink); text-decoration:none; font-size:.9rem; }
   .chips a:hover { border-color:var(--accent); }
 </style>
+<script is:inline>
+  if (!window.__new) {
+    window.__new = true;
+    document.addEventListener("DOMContentLoaded", () => {
+      const lim = Date.now() - 30 * 864e5;
+      document.querySelectorAll(".new[data-d]").forEach((e) => { const t = Date.parse(e.dataset.d); if (t >= lim && t <= Date.now() + 864e5) e.classList.add("on"); });
+    });
+  }
+</script>
