@@ -223,5 +223,32 @@
       "democratie"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "aspas",
+    "name": "ASPAS",
+    "url": "https://www.aspas-nature.org/",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "code-animal",
+    "name": "Code Animal",
+    "url": "https://www.code-animal.com/",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "ldh",
+    "name": "Ligue des droits de l’Homme (LDH)",
+    "url": "https://www.ldh-france.org/",
+    "defaultThemes": [
+      "droits-humains"
+    ],
+    "defaultScope": "France"
   }
 ]

@@ -2057,5 +2057,44 @@
     "themes": [
       "democratie"
     ]
+  },
+  {
+    "id": "aspas:justice-renards",
+    "org": "aspas",
+    "title": "Justice pour les renards : signez la pétition de l’ASPAS",
+    "url": "https://www.aspas-nature.org/petition-renards/",
+    "date": null,
+    "summary": "L’ASPAS demande à l’État de revoir sa politique de gestion des renards : mettre fin aux pratiques les plus cruelles et aux destructions systématiques au profit de la prévention. La pétition est adressée au ministre de la Transition écologique.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "code-animal:pop-corn-zoo-palmyre",
+    "org": "code-animal",
+    "title": "Pop-corn au zoo de La Palmyre : demandons des réponses",
+    "url": "https://www.mypetition.org/petition/animaux/petition-fin-pop-corn-zoo-palmyr",
+    "date": "2026-11-27",
+    "summary": "Code Animal demande au zoo de La Palmyre de suspendre la vente de pop-corn tant qu’il n’a pas publié le poids et la composition d’un sachet, le nombre de sachets vendus et la façon dont ces apports sont comptés dans les rations des animaux.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "ldh:ecole-pas-un-champ-de-bataille",
+    "org": "ldh",
+    "title": "Stop à la répression des jeunes : l’école n’est pas un champ de bataille",
+    "url": "https://petitions.assemblee-nationale.fr/initiatives/i-7242",
+    "date": "2026-10-08",
+    "summary": "Cette pétition, déposée sur le site de l’Assemblée nationale et relayée par la LDH, demande de privilégier le dialogue avec les lycéens qui manifestent et d’en finir avec les armes de guerre, les gaz lacrymogènes et les arrestations massives lors des rassemblements.",
+    "signatures": 7630,
+    "scope": "France",
+    "themes": [
+      "droits-humains"
+    ]
   }
 ]
