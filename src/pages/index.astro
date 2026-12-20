@@ -43,7 +43,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
                     <a class="rtitle" href={`/petitions/${p.slug}/`}>{p.title}</a>
                     <div class="rmeta"><a class="org" href={`/associations/${p.orgSlug}/`}><OrgLogo id={p.org} name={p.orgName} size={22} />{p.orgName}</a>{p.themes.map((t) => <> · <a class="pill" style={`--c:${t.color}`} href={`/themes/${t.slug}/`}><span class="dot"></span>{t.name}</a></>)}{!p.dateUnknown && <> <span class="new" data-d={p.date}>Nouveau</span></>}</div>
                   </div>
-                  <div class="rv">{r.id === "top" && p.signatures ? <><strong>{nf.format(p.signatures)}</strong><span>signatures</span></> : <strong>{p.dateUnknown ? "" : fmtDate(p.date)}</strong>}</div>
+                  <div class="rv">{r.id === "top" && p.signatures ? <><strong>{nf.format(p.signatures)}</strong><span>signatures</span></> : <strong>{p.dateUnknown ? "" : fmtDate(p.date)}</strong>}<a class="btn sbtn" href={p.url} target="_blank" rel="noopener" aria-label={`Voir et signer : ${p.title}`}>Signer</a></div>
                 </li>
               ))}
             </ol>
@@ -91,6 +91,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     .rv { text-align:right; flex:none; }
     .rv strong { display:block; font-family:var(--display); font-size:1.1rem; }
     .rv span { font-size:.75rem; color:var(--muted); }
+    .rv .sbtn { display:inline-block; margin-top:8px; padding:7px 16px; font-size:.9rem; color:#fff; }
     @media (min-width:760px) { .rtitle { font-size:1.25rem; } .rv strong { font-size:1.35rem; } .num { font-size:1.8rem; width:44px; } }
     .filters { position:sticky; top:0; background:var(--bg); padding:8px 0 4px; z-index:2; }
     .row select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
