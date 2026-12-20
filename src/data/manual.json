@@ -2018,5 +2018,44 @@
     "themes": [
       "climat-energie"
     ]
+  },
+  {
+    "id": "transparence-citoyenne:frais-mandat-parlementaires",
+    "org": "transparence-citoyenne",
+    "title": "Pour la transparence des frais de mandat des parlementaires",
+    "url": "https://transparencecitoyenne.fr/petitions/frais-mandat-parlementaires/",
+    "date": null,
+    "summary": "Transparence Citoyenne demande la publication détaillée de l’usage des frais de mandat des députés et des sénateurs, quelle que soit leur appartenance politique.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "democratie"
+    ]
+  },
+  {
+    "id": "transparence-citoyenne:subventions-mairie-paris",
+    "org": "transparence-citoyenne",
+    "title": "Pour un encadrement strict des subventions de la Mairie de Paris",
+    "url": "https://transparencecitoyenne.fr/petitions/subventions-mairie-paris/",
+    "date": null,
+    "summary": "La pétition demande des critères d’attribution clairs, fondés sur l’intérêt général, et des comptes rendus publics sur l’usage des subventions de la Ville de Paris.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "democratie"
+    ]
+  },
+  {
+    "id": "transparence-citoyenne:sincerite-comptes-publics",
+    "org": "transparence-citoyenne",
+    "title": "Sincérité des comptes publics : une enquête sur le budget 2023-2024",
+    "url": "https://transparencecitoyenne.fr/petitions/sincerite-comptes-publics-cjr/",
+    "date": null,
+    "summary": "Transparence Citoyenne demande une enquête de la Cour de justice de la République sur les prévisions de déficit présentées au Parlement, et une règle claire pour l’avenir.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "democratie"
+    ]
   }
 ]

@@ -214,5 +214,14 @@
       "climat-energie"
     ],
     "defaultScope": "International"
+  },
+  {
+    "id": "transparence-citoyenne",
+    "name": "Transparence Citoyenne",
+    "url": "https://transparencecitoyenne.fr/",
+    "defaultThemes": [
+      "democratie"
+    ],
+    "defaultScope": "France"
   }
 ]
