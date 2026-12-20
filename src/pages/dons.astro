@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 <Base crumbs={[{ name: "Toutes les pétitions", url: "/" }, { name: "Dons", url: "/dons/" }]} title="Dons aux associations : réduction d’impôt et simulateur (66 % et 75 %)" description="Combien coûte vraiment un don à une association ou à un média indépendant ? Simulateur de réduction d’impôt (66 % et 75 %), cases à remplir dans la déclaration et liens vers les pages de don.">
   <div slot="hero" class="dhero"><div class="dhin"><h1>Soutenir une association, c’est (en partie) remboursé</h1><p>Un don à une association d’intérêt général réduit votre impôt sur le revenu.</p></div></div>
   <article class="dons">
+<div class="fin" id="fin" hidden><b id="fin-j"></b><span id="fin-t"></span></div>
 <h2>Combien l’État vous rembourse ?</h2>
 <div class="two"><div><div class="big">75 % remboursés</div><b>Ça vous coûte 25 %.</b> Pour les associations d’aide aux personnes en difficulté (repas, soins, logement) et aux victimes de violences conjugales, sur les premiers 2 000 € de dons par an (dons depuis le 14 oct. 2025). Au-delà : 66 %.<br><small>Ex. : 100 € donnés = 75 € remboursés, 25 € réels.</small></div>
 <div><div class="big">66 % remboursés</div><b>Ça vous coûte 34 %.</b> Toutes les autres associations d’intérêt général, dans la limite de 20 % de votre revenu imposable (l’excédent est reportable 5 ans).<br><small>Ex. : 100 € donnés = 66 € remboursés, 34 € réels.</small></div></div>
@@ -47,11 +48,15 @@ document.getElementById('ib').addEventListener('click',function(){var t=document
 calc();
 </script>
 <script is:inline>
+(function(){var el=document.getElementById('fin');if(!el)return;var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('-').map(Number),y=p[0],m=p[1],d=p[2];if(m<11)return;var left=Math.round((Date.UTC(y,11,31)-Date.UTC(y,m-1,d))/864e5);var j=document.getElementById('fin-j'),t=document.getElementById('fin-t');j.textContent=left===0?'Dernier jour pour donner en '+y+' !':'Plus que '+left+' jour'+(left>1?'s':'')+' pour donner en '+y;t.textContent=' Un don fait jusqu’au 31 décembre '+y+' inclus réduit l’impôt que vous déclarerez au printemps '+(y+1)+'. Après, il compte pour l’année suivante.';el.hidden=false})();
+</script>
+<script is:inline>
 (function(){var bar=document.getElementById('dth');if(!bar)return;var cards=[].slice.call(document.querySelectorAll('.dons .card[data-th]')),blks=[].slice.call(document.querySelectorAll('.dons .blk')),med=document.getElementById('dmed'),cnt=document.getElementById('dcnt'),sel=[];
 function ap(){var all=sel.length===0,n=0;cards.forEach(function(c){var th=' '+c.dataset.th+' ';var on=all||sel.some(function(f){return th.indexOf(' '+f+' ')>-1});c.style.display=on?'':'none';if(on)n++});blks.forEach(function(b){var v=[].some.call(b.querySelectorAll('.card'),function(c){return c.style.display!=='none'});b.style.display=v?'':'none'});if(med)med.style.display=all?'':'none';cnt.textContent=n+(n>1?' organismes':' organisme');[].forEach.call(bar.querySelectorAll('button'),function(x){var f=x.dataset.f;x.setAttribute('aria-pressed',(f==='all'?all:sel.indexOf(f)>-1)?'true':'false')})}
 bar.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var f=b.dataset.f;if(f==='all')sel=[];else{var k=sel.indexOf(f);if(k>-1)sel.splice(k,1);else sel.push(f)}ap()});ap()})();
 </script>
   <style is:global>
+.dons .fin{background:#fff7e6;border:1px solid #f3d9a4;border-radius:12px;padding:12px 14px;margin:14px 0;font-size:15px}.dons .fin b{display:block;font-size:18px;color:#92400E}.dons .fin[hidden]{display:none}
 .dons .dth{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
 .dons .dth button{display:flex;align-items:center;gap:7px;padding:7px 13px;border-radius:99px;border:1px solid #dce6f1;background:#fff;color:inherit;font:inherit;font-size:.88rem;cursor:pointer}
 .dons .dth .dot{width:9px;height:9px;border-radius:50%;background:var(--c)}
