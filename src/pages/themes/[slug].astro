@@ -15,7 +15,7 @@ const near = themes.filter((x) => x.slug !== t.slug)
   .map((x) => ({ x, n: list.filter((p) => p.themes.some((y) => y.slug === x.slug)).length }))
   .filter((o) => o.n > 0).sort((a, b) => b.n - a.n).slice(0, 3).map((o) => o.x);
 const cnt = {};
-list.forEach((p) => { const n = p.orgName; if (n) cnt[n] = (cnt[n] ?? 0) + 1; });
+list.forEach((p) => { const n = ["mypetition","assemblee-nationale","change-org","senat"].includes(p.org) ? null : p.orgName; if (n) cnt[n] = (cnt[n] ?? 0) + 1; });
 const orgs = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 6).map((e) => e[0]);
 const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
 ---
@@ -29,7 +29,7 @@ const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
     <ListTools petitions={list} preset={{ theme: t.slug }} />
     <ul class="list">{list.map((p) => <PetitionCard p={p} />)}</ul>
     <section class="about">
-      <h2>À propos des pétitions {t.name.toLowerCase()}</h2>
+      <h2>À propos des pétitions {t.slug === "lgbtqi" ? t.name : t.name.toLowerCase()}</h2>
       {t.about.split("\n").map((x) => <p>{x}</p>)}
       {orgs.length > 0 && <p>Parmi les organisations présentes sur ce thème : {orgs.join(", ")}.</p>}
       <p>Pour savoir comment fonctionnent les pétitions, consultez <a href="/pourquoi-signer/">pourquoi signer</a> et les <a href="/faq/">questions fréquentes</a>. Les critères de sélection sont expliqués dans la <a href="/methodologie/">méthodologie</a>.</p>
