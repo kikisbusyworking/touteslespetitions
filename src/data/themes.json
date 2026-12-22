@@ -3,54 +3,63 @@
     "slug": "climat-energie",
     "name": "Climat et énergie",
     "intro": "Pétitions sur le dérèglement climatique, les énergies fossiles et les politiques énergétiques, en France, en Europe et dans le monde.",
-    "color": "#16A34A"
+    "color": "#16A34A",
+    "about": "Ce thème rassemble les pétitions sur le climat, les énergies fossiles et renouvelables, les transports et les lois environnementales. Elles s’adressent à l’État, au Parlement, à l’Union européenne ou à des entreprises.\nSelon les cas, elles demandent d’abandonner un projet, de renforcer une règle ou d’empêcher un recul. Les positions varient d’une organisation à l’autre : chaque fiche renvoie vers la page d’origine, où l’argumentaire complet est détaillé."
   },
   {
     "slug": "oceans-peche",
     "name": "Océans et pêche",
     "intro": "Pétitions pour la protection des océans, des aires marines et de la pêche artisanale, face à la pêche industrielle.",
-    "color": "#0891B2"
+    "color": "#0891B2",
+    "about": "Ce thème regroupe les pétitions sur la protection des océans et du littoral : aires marines protégées, pêche industrielle et pêche artisanale, pollution plastique, exploitation des fonds marins.\nElles visent le plus souvent des décisions nationales ou européennes, et parfois des négociations internationales. La page d’origine de chaque pétition précise la demande exacte et l’organisation qui la porte."
   },
   {
     "slug": "democratie",
     "name": "Démocratie",
     "intro": "Pétitions sur les institutions, le rôle des lobbies et la protection des droits et des lois qui nous protègent.",
-    "color": "#1D4ED8"
+    "color": "#1D4ED8",
+    "about": "Ce thème couvre les pétitions sur le fonctionnement des institutions et la vie démocratique : transparence, influence des lobbies, élections, libertés publiques, liberté de la presse et lois qui protègent les citoyens.\nOn y trouve des pétitions d’associations, mais aussi des pétitions déposées sur la plateforme de l’Assemblée nationale lorsqu’elles ont recueilli un large soutien. Aucune n’oblige les pouvoirs publics à agir : la page « Pourquoi signer » détaille ce qu’elles peuvent obtenir."
   },
   {
     "slug": "consommation-sante",
     "name": "Consommation et santé",
     "intro": "Pétitions sur les produits du quotidien, la grande distribution et la santé des consommateurs.",
-    "color": "#92400E"
+    "color": "#92400E",
+    "about": "Ce thème rassemble les pétitions sur les produits du quotidien, l’alimentation, les pesticides, la grande distribution et la santé publique. Elles s’adressent à des entreprises, à des ministères ou au législateur.\nUne pétition n’a pas valeur d’avis scientifique ni médical : elle exprime une demande. Pour juger du fond, reportez-vous aux sources et études citées sur la page de l’organisation qui la publie."
   },
   {
     "slug": "social-travail",
     "name": "Social et travail",
     "intro": "Pétitions sur les conditions de vie et de travail, et sur l’avenir des métiers et des territoires.",
-    "color": "#DB2777"
+    "color": "#DB2777",
+    "about": "Ce thème regroupe les pétitions sur le logement, le travail, les inégalités, la fiscalité, la pauvreté et l’accès aux droits sociaux. Elles sont publiées surtout par des associations de solidarité et des fondations.\nElles visent le plus souvent le gouvernement, le Parlement ou des employeurs. Chaque fiche indique l’organisation à l’origine de la demande et renvoie vers sa page, où l’on signe."
   },
   {
     "slug": "animaux",
     "name": "Animaux",
     "intro": "Pétitions pour la protection des animaux.",
-    "color": "#E8590C"
+    "color": "#E8590C",
+    "about": "Ce thème rassemble les pétitions pour la protection des animaux : élevage, animaux sauvages, chasse, zoos et cirques, expérimentation animale.\nLes associations qui les publient défendent des positions différentes, certaines visant à améliorer les conditions de vie des animaux, d’autres à mettre fin à une pratique. L’argumentaire complet figure sur la page d’origine de chaque pétition."
   },
   {
     "slug": "droits-des-femmes",
     "name": "Droits des femmes",
     "intro": "Pétitions pour l’égalité et contre les violences faites aux femmes.",
-    "color": "#7C3AED"
+    "color": "#7C3AED",
+    "about": "Ce thème regroupe les pétitions sur l’égalité entre les femmes et les hommes, les violences sexistes et sexuelles, l’accès à la santé reproductive et les droits des femmes en France et à l’étranger.\nElles s’adressent au gouvernement, au Parlement ou à des institutions européennes et internationales. Chaque fiche renvoie vers la page de l’organisation qui porte la demande."
   },
   {
     "slug": "lgbtqi",
     "name": "LGBTQI+",
     "intro": "Pétitions pour les droits des personnes LGBTQI+.",
-    "color": "#EF4444"
+    "color": "#EF4444",
+    "about": "Ce thème rassemble les pétitions sur les droits des personnes lesbiennes, gays, bisexuelles, trans, queer et intersexes : lutte contre les discriminations et les violences, reconnaissance juridique, santé et prévention.\nElles sont publiées par des associations spécialisées et visent des décisions françaises, européennes ou internationales. Chaque fiche renvoie vers la page d’origine, où l’on signe."
   },
   {
     "slug": "droits-humains",
     "name": "Droits humains",
     "intro": "Pétitions pour les libertés fondamentales et les droits humains dans le monde.",
-    "color": "#F2A900"
+    "color": "#F2A900",
+    "about": "Ce thème regroupe les pétitions sur les droits fondamentaux : liberté d’expression et de la presse, droit d’asile et migrations, détention arbitraire, conflits armés et protection des civils.\nElles sont portées par des organisations de défense des droits humains, des organisations humanitaires ou des médias. Elles s’adressent le plus souvent à des gouvernements ou à des institutions internationales, et leurs demandes sont détaillées sur la page d’origine."
   }
 ]
