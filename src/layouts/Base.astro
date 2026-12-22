@@ -69,6 +69,8 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
     </footer>
     <script is:inline>
       (() => {
+        const lim = Date.now() - 30 * 864e5;
+        document.querySelectorAll(".new[data-d]").forEach((e) => { const t = Date.parse(e.dataset.d); if (t >= lim && t <= Date.now() + 864e5) e.classList.add("on"); });
         const ms = [...document.querySelectorAll(".menu")];
         document.addEventListener("click", (e) => ms.forEach((m) => { if (m.open && !m.contains(e.target)) m.open = false; }));
         document.addEventListener("keydown", (e) => { if (e.key === "Escape") ms.forEach((m) => (m.open = false)); });

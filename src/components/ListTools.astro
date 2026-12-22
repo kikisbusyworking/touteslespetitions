@@ -28,7 +28,7 @@ const scopes = [...new Set(allPetitions.map((p) => p.scope))].filter(Boolean);
     const list = document.querySelector(".list"); if (!list) return;
     const tpl = document.getElementById("extra-cards");
     if (tpl) list.append(...[...tpl.content.children].map((c) => { c.hidden = true; return c; }));
-    const cards = [...list.children];
+    const cards = [...list.children].filter((c) => c.matches("li.card"));
     const g = (id) => document.getElementById(id)?.value || "";
     const m = (id) => (window.mfVal ? window.mfVal(id) : []);
     function apply() {

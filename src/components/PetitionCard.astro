@@ -41,12 +41,3 @@ const { p } = Astro.props;
   .chips a { display:inline-flex; align-items:center; padding:6px 12px; border:1px solid var(--line); border-radius:99px; background:var(--card); color:var(--ink); text-decoration:none; font-size:.9rem; }
   .chips a:hover { border-color:var(--accent); }
 </style>
-<script is:inline>
-  if (!window.__new) {
-    window.__new = true;
-    document.addEventListener("DOMContentLoaded", () => {
-      const lim = Date.now() - 30 * 864e5;
-      document.querySelectorAll(".new[data-d]").forEach((e) => { const t = Date.parse(e.dataset.d); if (t >= lim && t <= Date.now() + 864e5) e.classList.add("on"); });
-    });
-  }
-</script>

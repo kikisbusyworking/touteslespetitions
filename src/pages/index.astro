@@ -64,12 +64,18 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
           </select>
           <MultiFilter id="scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
         </div>
-        <p class="count" id="count" aria-live="polite"></p>
+        <div class="cbar">
+          <p class="count" id="count" aria-live="polite"></p>
+          <label class="size">Afficher
+            <select id="size" aria-label="Nombre de pétitions affichées"><option value="10" selected>10</option><option value="25">25</option><option value="50">50</option><option value="9999">Toutes</option></select>
+          </label>
+        </div>
       </form>
 
   <ul class="list" id="list">
     {petitions.map((p) => <PetitionCard p={p} />)}
   </ul>
+  <p class="more" id="more-w" hidden><button type="button" id="more" class="btn">Voir plus de pétitions</button></p>
   <p class="empty" id="empty" hidden>Aucune pétition ne correspond. Essayez d’élargir les filtres.</p>
     </div>
   </div>
@@ -99,6 +105,11 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     .rv span { font-size:.75rem; color:var(--muted); }
     .rv .sbtn { display:inline-block; margin-top:8px; padding:7px 16px; font-size:.9rem; color:#fff; }
     @media (min-width:760px) { .rtitle { font-size:1.25rem; } .rv strong { font-size:1.35rem; } .num { font-size:1.8rem; width:44px; } }
+    .cbar { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .cbar .count { margin:0; }
+    .size { font-size:.85rem; color:var(--muted); display:flex; align-items:center; gap:6px; }
+    .size select { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
+    .more { text-align:center; margin:16px 0; }
     .filters { position:sticky; top:0; background:var(--bg); padding:8px 0 4px; z-index:2; }
     .row select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
     .row { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; }
@@ -129,9 +140,10 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
 
   <script is:inline>
     const $ = (id) => document.getElementById(id);
-    const list = $("list"), cards = [...list.children];
+    const list = $("list"), cards = [...list.children].filter((c) => c.matches("li.card"));
     const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
     cards.forEach((c) => (c.dataset.n = norm(c.dataset.text)));
+    let limit = +$("size").value;
     function apply() {
       const q = norm($("q").value.trim()), th = mfVal("theme"), sc = mfVal("scope"), so = mfVal("source"), sort = $("sort").value;
       const shown = cards.filter((c) =>
@@ -142,12 +154,17 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
       cards.forEach((c) => (c.hidden = !shown.includes(c)));
       shown.sort((a, b) => sort === "sig" ? b.dataset.sig - a.dataset.sig : b.dataset.date.localeCompare(a.dataset.date));
       shown.forEach((c) => list.appendChild(c));
+      shown.forEach((c, i) => (c.hidden = i >= limit));
       relatedApply(list, cards, shown, th, !!(th.length || sc.length || so.length));
-      $("count").textContent = shown.length + (shown.length > 1 ? " pétitions" : " pétition");
+      const vis = Math.min(limit, shown.length);
+      $("count").textContent = (vis < shown.length ? vis + " sur " : "") + shown.length + (shown.length > 1 ? " pétitions" : " pétition");
+      $("more-w").hidden = vis >= shown.length;
       $("empty").hidden = shown.length > 0;
       $("featured").hidden = !!(q || th.length || sc.length || so.length);
     }
-    ["q", "theme", "scope", "source", "sort"].forEach((id) => $(id).addEventListener("input", apply));
+    ["q", "theme", "scope", "source", "sort"].forEach((id) => $(id).addEventListener("input", () => { limit = +$("size").value; apply(); }));
+    $("size").addEventListener("input", () => { limit = +$("size").value; apply(); });
+    $("more").addEventListener("click", () => { limit += +$("size").value; apply(); });
     const sp = new URLSearchParams(location.search), q0 = sp.get("q"); if (q0) $("q").value = q0;
     [["theme", "theme"], ["scope", "scope"], ["source", "source"]].forEach(([k, id]) => { const v = (sp.get(k) || "").split(",").filter(Boolean); document.querySelectorAll("#" + id + " input").forEach((i) => (i.checked = v.includes(i.value))); });
     apply();
