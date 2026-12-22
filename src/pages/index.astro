@@ -66,16 +66,18 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
         </div>
         <div class="cbar">
           <p class="count" id="count" aria-live="polite"></p>
-          <label class="size">Afficher
-            <select id="size" aria-label="Nombre de pétitions affichées"><option value="10" selected>10</option><option value="25">25</option><option value="50">50</option><option value="9999">Toutes</option></select>
-          </label>
         </div>
       </form>
 
   <ul class="list" id="list">
     {petitions.map((p) => <PetitionCard p={p} />)}
   </ul>
-  <p class="more" id="more-w" hidden><button type="button" id="more" class="btn">Voir plus de pétitions</button></p>
+  <div class="bbar">
+    <p class="more" id="more-w" hidden><button type="button" id="more" class="btn">Voir plus de pétitions</button></p>
+    <label class="size">Afficher
+      <select id="size" aria-label="Nombre de pétitions affichées"><option value="10" selected>10</option><option value="25">25</option><option value="50">50</option><option value="9999">Toutes</option></select>
+    </label>
+  </div>
   <p class="empty" id="empty" hidden>Aucune pétition ne correspond. Essayez d’élargir les filtres.</p>
     </div>
   </div>
@@ -105,11 +107,12 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     .rv span { font-size:.75rem; color:var(--muted); }
     .rv .sbtn { display:inline-block; margin-top:8px; padding:7px 16px; font-size:.9rem; color:#fff; }
     @media (min-width:760px) { .rtitle { font-size:1.25rem; } .rv strong { font-size:1.35rem; } .num { font-size:1.8rem; width:44px; } }
-    .cbar { display:flex; justify-content:space-between; align-items:center; gap:12px; }
-    .cbar .count { margin:0; }
+    .cbar .count { margin:0 0 8px; }
     .size { font-size:.85rem; color:var(--muted); display:flex; align-items:center; gap:6px; }
     .size select { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
-    .more { text-align:center; margin:16px 0; }
+    .bbar { display:flex; justify-content:flex-end; align-items:center; gap:12px; margin:16px 0; position:relative; }
+    .more { position:absolute; left:50%; transform:translateX(-50%); margin:0; }
+    @media (max-width:520px) { .bbar { flex-direction:column-reverse; align-items:stretch; } .more { position:static; transform:none; text-align:center; } .size { justify-content:flex-end; } }
     .filters { position:sticky; top:0; background:var(--bg); padding:8px 0 4px; z-index:2; }
     .row select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
     .row { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; }
