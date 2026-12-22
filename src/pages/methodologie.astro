@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import { petitions, sources } from "../lib/petitions.js";
+const mail = import.meta.env.PUBLIC_CONTACT_EMAIL || "contact@touteslespetitions.fr";
+const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Méthodologie", url: "/methodologie/" }];
+---
+<Base title="Méthodologie : comment nous choisissons les pétitions" description="D’où viennent les pétitions listées, comment nous choisissons les sources, ce que nous écartons et comment les chiffres sont relevés." crumbs={crumbs}>
+  <article class="prose">
+    <h1>Méthodologie</h1>
+    <p>Ce site rassemble {petitions.length} pétitions publiées par {sources.length} organisations. Cette page explique comment elles sont choisies et présentées.</p>
+    <h2>Ce que fait ce site, et ce qu’il ne fait pas</h2>
+    <p>Nous listons des pétitions hébergées ailleurs et renvoyons vers la page d’origine. La signature se fait chez l’organisation qui la publie : nous ne collectons ni signature ni donnée de signataire.</p>
+    <h2>Comment nous choisissons les sources</h2>
+    <ul>
+      <li>Nous ajoutons une source après avoir vérifié sa nature : association, fondation, média ou institution identifiable, avec une page de pétitions publique.</li>
+      <li>Nous écartons par principe les plateformes où n’importe qui peut publier, car nous ne pouvons pas y garantir l’origine d’une pétition.</li>
+      <li>Exception : une pétition très signée (plus de 100 000 signatures) peut être listée même si elle vient d’une plateforme ouverte. Ces cas sont choisis un par un.</li>
+      <li>Nous ne listons pas les pétitions qui mettent en cause des personnes nommées.</li>
+    </ul>
+    <h2>Comment les pétitions sont présentées</h2>
+    <ul>
+      <li>Le titre est celui de l’organisation qui publie la pétition. Nous ne le modifions pas.</li>
+      <li>Le résumé est rédigé de façon neutre : il décrit la demande, sans prendre position.</li>
+      <li>Les thèmes sont attribués par nos soins, à partir de l’objet de la pétition. Une pétition peut en avoir plusieurs.</li>
+    </ul>
+    <h2>Comment les chiffres sont relevés</h2>
+    <p>Quand une organisation publie un flux ou un compteur lisible, le nombre de signatures est relevé automatiquement, et la fiche l’affiche « au dernier relevé ». Quand ce n’est pas possible, il est saisi à la main et peut être en retard. Si une organisation n’affiche pas de nombre, nous n’en affichons pas.</p>
+    <h2>Une erreur, une pétition à ajouter ou à retirer ?</h2>
+    <p>Écrivez-nous à <a href={`mailto:${mail}`}>{mail}</a> ou passez par la page <a href="/proposer-une-source/">Ajouter ou retirer une source</a>. Voir aussi les <a href="/faq/">questions fréquentes</a>.</p>
+  </article>
+</Base>

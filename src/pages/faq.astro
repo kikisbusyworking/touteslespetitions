@@ -1,0 +1,23 @@
+---
+import Base from "../layouts/Base.astro";
+const mail = import.meta.env.PUBLIC_CONTACT_EMAIL || "contact@touteslespetitions.fr";
+const qa = [
+  ["Comment signer une pétition listée sur ce site ?", "Ouvrez la fiche de la pétition, puis cliquez sur « Lire et signer ». Vous arrivez sur la page de l’association (ou de l’institution) qui l’héberge : c’est là que vous signez. Ce site ne collecte aucune signature."],
+  ["Mes données sont-elles collectées quand je signe ?", "Pas par ce site, qui ne reçoit rien de votre signature. Les informations que vous saisissez sont recueillies par l’organisation qui héberge la pétition, selon sa propre politique de confidentialité. Avant de signer, vous pouvez la consulter sur sa page."],
+  ["Signer une pétition est-il gratuit ?", "Oui, signer ne coûte rien. Une association peut vous proposer un don après votre signature : c’est facultatif, et sans lien avec la validité de la signature."],
+  ["Une pétition en ligne a-t-elle une valeur légale ?", "Une pétition lancée par une association ou sur une plateforme n’oblige personne à agir. Le droit de pétition existe en revanche devant l’Assemblée nationale et le Sénat, avec des seuils fixés par leurs règlements : sur la plateforme de l’Assemblée, chaque pétition affiche un objectif de 100 000 signatures, et au-delà de 500 000 signatures issues d’au moins 30 départements ou collectivités d’outre-mer, la Conférence des présidents peut organiser un débat dans l’hémicycle. Au Sénat, le seuil d’examen est de 100 000 signatures."],
+  ["Qu’est-ce qu’une initiative citoyenne européenne (ICE) ?", "C’est un dispositif de l’Union européenne : une initiative qui recueille un million de signatures de ressortissants d’au moins sept États membres oblige la Commission européenne à l’examiner et à y répondre de façon motivée. Elle n’est toutefois pas tenue d’y donner suite."],
+  ["Les nombres de signatures sont-ils à jour ?", "Ils correspondent au dernier relevé effectué sur la page d’origine, et peuvent avoir évolué depuis. Pour certaines pétitions, le nombre n’est pas affiché par l’organisation : nous ne l’inventons pas."],
+  ["Pourquoi telle pétition ou telle association n’apparaît-elle pas ?", "Nous ne listons que des pétitions publiées par des organisations dont nous avons vérifié la nature, et nous écartons celles qui visent des personnes nommées. Les critères sont détaillés dans la page Méthodologie. Si une pétition manque, vous pouvez nous la signaler."],
+  ["Comment faire apparaître ou retirer une pétition ?", `Rendez-vous sur la page « Ajouter ou retirer une source », ou écrivez à ${mail}.`],
+];
+const jsonld = [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: qa.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }];
+const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Questions fréquentes", url: "/faq/" }];
+---
+<Base title="Questions fréquentes sur les pétitions" description="Comment signer une pétition, valeur légale, seuils à l’Assemblée et au Sénat, initiative citoyenne européenne, données personnelles : les réponses." crumbs={crumbs} jsonld={jsonld}>
+  <article class="prose">
+    <h1>Questions fréquentes</h1>
+    {qa.map(([q, a]) => <><h2>{q}</h2><p>{a}</p></>)}
+    <p>Pour aller plus loin : <a href="/pourquoi-signer/">pourquoi signer une pétition</a> · <a href="/methodologie/">notre méthodologie</a>.</p>
+  </article>
+</Base>
