@@ -1,4 +1,6 @@
 ---
+const de = (n) => (/^[AEIOUYÉÈÀÂÊÎÔÛaeiouyéèàâêîôû]/.test(n) ? "d’" : "de ");
+
 import Base from "../../layouts/Base.astro";
 import PetitionCard from "../../components/PetitionCard.astro";
 import OrgLogo from "../../components/OrgLogo.astro";
@@ -13,10 +15,10 @@ const list = petitions.filter((p) => p.org === o.id).sort((a, b) => b.date.local
 const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
 const orgThemes = themes.filter((t) => list.some((p) => p.themes.some((x) => x.slug === t.slug)));
 ---
-<Base title={`Pétitions de ${o.name}`} description={`Toutes les pétitions de ${o.name} : ${list.length} à signer, classées par nombre de signatures.`} crumbs={[{ name: "Toutes les pétitions", url: "/" }, { name: "Associations", url: "/associations/" }, { name: o.name, url: `/associations/${o.id}/` }]}>
+<Base title={`Pétitions ${de(o.name)}${o.name}`} description={`Toutes les pétitions ${de(o.name)}${o.name} : ${list.length} à signer, classées par nombre de signatures.`} crumbs={[{ name: "Toutes les pétitions", url: "/" }, { name: "Associations", url: "/associations/" }, { name: o.name, url: `/associations/${o.id}/` }]}>
   <div class="narrow">
   <nav class="crumbs"><a href="/">Toutes les pétitions</a> › <a href="/associations/">Associations</a> › {o.name}</nav>
-  <h1 class="oh"><OrgLogo id={o.id} name={o.name} size={48} /><span>Pétitions de {o.name}</span></h1>
+  <h1 class="oh"><OrgLogo id={o.id} name={o.name} size={48} /><span>Pétitions {de(o.name)}{o.name}</span></h1>
   <p class="lead">{list.length} {list.length > 1 ? "pétitions" : "pétition"}{total > 0 && <>, {nf.format(total)} signatures au total</>}. <a href={o.url} target="_blank" rel="noopener">Site de l’association</a></p>
   {orgThemes.length > 0 && <p class="ths">{orgThemes.map((t) => <a class="pill" style={`--c:${t.color}`} href={`/themes/${t.slug}/`}><span class="dot"></span>{t.name}</a>)}</p>}
   <ListTools petitions={list} preset={{ source: o.id }} />

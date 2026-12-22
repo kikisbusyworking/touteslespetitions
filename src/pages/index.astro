@@ -17,7 +17,7 @@ const unique = (a) => [...new Set(a)].filter(Boolean);
 const scopes = unique(petitions.map((p) => p.scope));
 const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" });
 ---
-<Base>
+<Base title="Pétitions en cours à signer" description="Les pétitions en cours des associations (Greenpeace, Amnesty, WWF, L214…) au même endroit : filtrez par thème, signez sur le site de l’association.">
   <div slot="hero" class="hero">
     <div class="hero-in">
       <h1>Toutes les pétitions, au même endroit.</h1>

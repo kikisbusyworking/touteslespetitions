@@ -2136,5 +2136,47 @@
       "social-travail",
       "climat-energie"
     ]
+  },
+  {
+    "id": "rsf:arret-massacre-journalistes-gaza",
+    "org": "rsf",
+    "title": "Arrêt du massacre des journalistes palestiniens à Gaza et ouverture immédiate de l’enclave à la presse internationale",
+    "url": "https://rsf.org/fr/petition-nous-appelons-%C3%A0-larr%C3%AAt-du-massacre-des-journalistes-palestiniens-%C3%A0-gaza-et-%C3%A0-louverture",
+    "date": "2025-04-16",
+    "summary": "RSF demande l’arrêt des attaques contre les journalistes palestiniens à Gaza, la fin de l’impunité des responsables, et un accès sans condition pour la presse régionale et internationale.",
+    "signatures": 9141,
+    "scope": "International",
+    "themes": [
+      "droits-humains",
+      "democratie"
+    ]
+  },
+  {
+    "id": "avaaz:laissez-entrer-aide-gaza-avant-hiver",
+    "org": "avaaz",
+    "title": "Laissez entrer l’aide à Gaza avant l’hiver",
+    "url": "https://secure.avaaz.org/fr/campaigns/open_gaza_loc/",
+    "date": "1970-01-01",
+    "dateUnknown": true,
+    "summary": "Avaaz demande de lever les obstacles à l’entrée de l’aide humanitaire et médicale à Gaza, avec des matériaux de construction essentiels et l’évacuation des personnes qui ont besoin de soins urgents.",
+    "signatures": null,
+    "scope": "International",
+    "themes": [
+      "droits-humains"
+    ]
+  },
+  {
+    "id": "amnesty:halte-nettoyage-ethnique-cisjordanie",
+    "org": "amnesty",
+    "title": "Halte au nettoyage ethnique perpétré par Israël en Cisjordanie",
+    "url": "https://www.amnesty.org/fr/petition/stop-israels-ethnic-cleansing-in-the-west-bank/",
+    "date": "1970-01-01",
+    "dateUnknown": true,
+    "summary": "Amnesty International demande aux dirigeants mondiaux des sanctions ciblées contre les responsables israéliens impliqués et l’arrêt des échanges, investissements et aides qui soutiennent l’occupation en Cisjordanie.",
+    "signatures": null,
+    "scope": "International",
+    "themes": [
+      "droits-humains"
+    ]
   }
 ]
