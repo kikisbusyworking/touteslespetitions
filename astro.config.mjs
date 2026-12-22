@@ -3,5 +3,5 @@ import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
   site: process.env.SITE_URL || "https://touteslespetitions.fr",
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.includes("/mon-espace") })],
 });

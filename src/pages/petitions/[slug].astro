@@ -33,7 +33,7 @@ const desc = `Pétition de ${p.orgName} : ${p.summary}${p.signatures != null ? `
   <h1>{p.title}</h1>
   {p.summary && <p class="sum">{p.summary}</p>}
   {p.signatures != null && <p class="big"><strong>{nf.format(p.signatures)}</strong> signatures au dernier relevé</p>}
-  <p><a class="btn" href={p.url} target="_blank" rel="noopener">Lire et signer chez {p.orgName}</a></p>
+  <p class="actions"><a class="btn" href={p.url} target="_blank" rel="noopener">Lire et signer chez {p.orgName}</a> <button type="button" class="signed-btn" data-id={p.id} aria-pressed="false">J’ai signé</button></p>
   <p class="note">La pétition est hébergée par {p.orgName} : la signature se fait sur leur site, nous ne collectons aucune donnée.</p>
   {p.themes.length > 0 && <ul class="chips">{p.themes.map((t) => <li><a href={`/themes/${t.slug}/`}><span class="dot" style={`--c:${t.color}`}></span>{t.name}</a></li>)}</ul>}
 
@@ -45,6 +45,7 @@ const desc = `Pétition de ${p.orgName} : ${p.summary}${p.signatures != null ? `
   <style>
     .crumbs { font-size:.85rem; color:var(--muted); margin:8px 0 12px; }
     .big { font-size:1.1rem; margin:12px 0; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
     .note { color:var(--muted); font-size:.85rem; }
     h2 { font-size:1.15rem; margin-top:32px; }
   </style>

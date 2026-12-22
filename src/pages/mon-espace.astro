@@ -1,0 +1,130 @@
+---
+import Base from "../layouts/Base.astro";
+import { petitions, themes } from "../lib/petitions.js";
+
+const index = petitions.map((p) => ({ id: p.id, slug: p.slug, title: p.title, org: p.orgName }));
+const idx = JSON.stringify(index).replace(/</g, "\\u003c");
+---
+<Base title="Mon espace" description="Vos pétitions signées et vos thèmes, enregistrés uniquement sur votre appareil." noindex={true}>
+  <div class="prose">
+    <h1>Mon espace</h1>
+    <p class="lead">Tout ce qui est ici est enregistré sur votre appareil, dans ce navigateur. Rien n’est envoyé à nos serveurs : pas de compte, pas de suivi.</p>
+
+    <section>
+      <h2>Mes pétitions signées <span class="n" id="n-signed"></span></h2>
+      <p class="muted" id="signed-empty" hidden>Rien pour l’instant. Sur une pétition, touchez « J’ai signé » une fois la signature faite chez l’association.</p>
+      <ul class="sl" id="signed-list"></ul>
+    </section>
+
+    <section>
+      <h2>Mes thèmes</h2>
+      <ul class="tchips" id="theme-list">
+        {themes.map((t) => (
+          <li><label><input type="checkbox" value={t.slug} /><span class="dot" style={`--c:${t.color}`}></span>{t.name}</label></li>
+        ))}
+      </ul>
+      <p><a class="btn" id="my-themes" href="/" hidden>Voir les pétitions de mes thèmes</a></p>
+    </section>
+
+    <section>
+      <h2>Installer sur l’écran d’accueil</h2>
+      <p id="inst-installed" class="muted" hidden>L’app est déjà installée sur cet appareil.</p>
+      <p><button type="button" class="btn-line" id="inst-btn" hidden>Installer l’app</button></p>
+      <ul class="muted" id="inst-help">
+        <li><b>iPhone / iPad (Safari)</b> : touchez le bouton Partager, puis « Sur l’écran d’accueil ».</li>
+        <li><b>Android (Chrome)</b> : menu ⋮, puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Sauvegarde</h2>
+      <p class="muted">Vos données sont perdues si vous changez de téléphone ou videz le navigateur. Exportez-les pour les retrouver.</p>
+      <p class="row-b">
+        <button type="button" class="btn-line" id="exp">Exporter mes données</button>
+        <label class="btn-line" for="imp">Importer un fichier</label>
+        <input type="file" id="imp" accept="application/json,.json" hidden />
+        <button type="button" class="btn-line danger" id="rst">Tout effacer</button>
+      </p>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </section>
+  </div>
+
+  <script type="application/json" id="idx" set:html={idx}></script>
+
+  <style is:global>
+    .prose section { margin-top:28px; }
+    .prose h2 .n { color:var(--muted); font-weight:500; font-size:.9em; }
+    .muted { color:var(--muted); font-size:.92rem; }
+    .sl { list-style:none; margin:0; padding:0; }
+    .sl li { display:flex; gap:12px; align-items:center; justify-content:space-between; padding:12px 0; border-top:1px solid var(--line); max-width:none; }
+    .sl a { color:var(--ink); text-decoration:none; font-weight:600; }
+    .sl a:hover { text-decoration:underline; }
+    .sl small { display:block; color:var(--muted); font-weight:400; }
+    .sl button { flex:none; font:inherit; font-size:.85rem; background:none; border:0; color:var(--accent); cursor:pointer; }
+    .tchips { list-style:none; margin:0 0 14px; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+    .tchips li { max-width:none; }
+    .tchips label { display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border:1px solid var(--line); border-radius:99px; cursor:pointer; font-size:.92rem; }
+    .tchips label:has(input:checked) { background:var(--tint); border-color:var(--accent); font-weight:600; }
+    .tchips input { position:absolute; opacity:0; pointer-events:none; }
+    .tchips .dot { margin:0; }
+    .btn-line { display:inline-block; font:inherit; font-size:.92rem; font-weight:600; color:var(--accent); background:#fff; border:1px solid var(--accent); border-radius:8px; padding:9px 14px; cursor:pointer; }
+    .btn-line.danger { color:#B42318; border-color:#B42318; }
+    .row-b { display:flex; flex-wrap:wrap; gap:10px; }
+    .msg { min-height:1.4em; font-size:.92rem; }
+  </style>
+
+  <script is:inline>
+    (() => {
+      const $ = (id) => document.getElementById(id);
+      const idx = Object.fromEntries(JSON.parse($("idx").textContent).map((p) => [p.id, p]));
+      const fmt = (d) => new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+      const say = (t) => { $("msg").textContent = t; };
+
+      function render() {
+        const d = TLP.get();
+        const ids = Object.keys(d.signed).sort((a, b) => d.signed[b].localeCompare(d.signed[a]));
+        $("n-signed").textContent = ids.length ? "(" + ids.length + ")" : "";
+        $("signed-empty").hidden = ids.length > 0;
+        const ul = $("signed-list"); ul.replaceChildren();
+        ids.forEach((id) => {
+          const p = idx[id], li = document.createElement("li");
+          const left = document.createElement("div");
+          if (p) { const a = document.createElement("a"); a.href = "/petitions/" + p.slug + "/"; a.textContent = p.title; left.append(a); }
+          else left.append(document.createTextNode("Pétition retirée du site"));
+          const sm = document.createElement("small"); sm.textContent = (p ? p.org + " · " : "") + "signée le " + fmt(d.signed[id]); left.append(sm);
+          const rm = document.createElement("button"); rm.type = "button"; rm.textContent = "Retirer"; rm.addEventListener("click", () => TLP.toggleSigned(id));
+          li.append(left, rm); ul.append(li);
+        });
+        document.querySelectorAll("#theme-list input").forEach((i) => (i.checked = d.themes.includes(i.value)));
+        const link = $("my-themes");
+        link.hidden = !d.themes.length;
+        if (d.themes.length) link.href = "/?theme=" + d.themes.map(encodeURIComponent).join(",");
+      }
+
+      $("theme-list").addEventListener("change", () => TLP.setThemes([...document.querySelectorAll("#theme-list input:checked")].map((i) => i.value)));
+      addEventListener("tlp:change", render);
+      render();
+
+      // Installation
+      const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+      if (standalone) { $("inst-installed").hidden = false; $("inst-help").hidden = true; }
+      const showBtn = () => { if (window.__bip) $("inst-btn").hidden = false; };
+      showBtn(); addEventListener("tlp:installable", showBtn);
+      $("inst-btn").addEventListener("click", async () => { const p = window.__bip; if (!p) return; p.prompt(); await p.userChoice; window.__bip = null; $("inst-btn").hidden = true; });
+
+      // Sauvegarde
+      $("exp").addEventListener("click", () => {
+        const url = URL.createObjectURL(new Blob([TLP.exportJson()], { type: "application/json" }));
+        const a = document.createElement("a"); a.href = url; a.download = "mes-petitions.json"; document.body.append(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000); say("Fichier exporté.");
+      });
+      $("imp").addEventListener("change", async (e) => {
+        const f = e.target.files[0]; if (!f) return;
+        try { if (f.size > 1e6) throw new Error("size"); TLP.importJson(await f.text()); say("Données importées."); }
+        catch (err) { say("Ce fichier n’est pas une sauvegarde valide."); }
+        e.target.value = "";
+      });
+      $("rst").addEventListener("click", () => { if (confirm("Effacer toutes vos données sur cet appareil ?")) { TLP.reset(); say("Données effacées."); } });
+    })();
+  </script>
+</Base>

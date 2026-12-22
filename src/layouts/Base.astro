@@ -3,7 +3,7 @@ import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/inter";
 import { themes, sources } from "../lib/petitions.js";
 import MultiFilter from "../components/MultiFilter.astro";
-const { title, description = "Toutes les pétitions au même endroit : recherche, filtres et tri.", crumbs = [] } = Astro.props;
+const { title, description = "Toutes les pétitions au même endroit : recherche, filtres et tri.", crumbs = [], noindex = false } = Astro.props;
 const siteName = import.meta.env.PUBLIC_SITE_NAME || "Toutes les pétitions";
 const indexable = import.meta.env.PUBLIC_INDEXABLE === "true";
 const siteUrl = Astro.site ? String(Astro.site).replace(/\/$/, "") : "";
@@ -29,7 +29,12 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#1b5fa8" />
-    {!indexable && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Pétitions" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    {(!indexable || noindex) && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
@@ -38,6 +43,62 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
     <meta property="og:site_name" content={siteName} />
     <meta property="og:image" content={new URL("/og-image.png", Astro.site)} />
     <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline>
+      // Données personnelles : uniquement dans le navigateur de la personne (localStorage). Rien n'est envoyé.
+      (() => {
+        const KEY = "tlp:v1";
+        const empty = () => ({ signed: {}, themes: [], hideSigned: false });
+        const clean = (d) => {
+          const o = empty();
+          if (!d || typeof d !== "object") return o;
+          if (d.signed && typeof d.signed === "object") for (const [k, v] of Object.entries(d.signed)) if (typeof k === "string" && k.length < 120 && typeof v === "string" && v.length < 40) o.signed[k] = v;
+          if (Array.isArray(d.themes)) o.themes = d.themes.filter((x) => typeof x === "string" && x.length < 80).slice(0, 50);
+          o.hideSigned = d.hideSigned === true;
+          return o;
+        };
+        const read = () => { try { return clean(JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) { return empty(); } };
+        const write = (d) => { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} dispatchEvent(new Event("tlp:change")); };
+        window.TLP = {
+          get: read,
+          isSigned: (id) => id in read().signed,
+          toggleSigned(id) { const d = read(); if (id in d.signed) delete d.signed[id]; else d.signed[id] = new Date().toISOString().slice(0, 10); write(d); return id in d.signed; },
+          setThemes(list) { const d = read(); d.themes = clean({ themes: list }).themes; write(d); },
+          setHideSigned(v) { const d = read(); d.hideSigned = !!v; write(d); },
+          exportJson: () => JSON.stringify({ app: "touteslespetitions", version: 1, exportedAt: new Date().toISOString(), data: read() }, null, 2),
+          importJson(txt) { const j = JSON.parse(txt); if (!j || j.app !== "touteslespetitions" || !j.data) throw new Error("format"); write(clean(j.data)); },
+          reset() { try { localStorage.removeItem(KEY); } catch (e) {} dispatchEvent(new Event("tlp:change")); },
+        };
+        function sync() {
+          const d = read();
+          document.querySelectorAll(".signed-btn").forEach((b) => {
+            const on = b.dataset.id in d.signed;
+            b.setAttribute("aria-pressed", on ? "true" : "false");
+            b.textContent = on ? "Signée ✓" : "J’ai signé";
+            b.closest(".card")?.classList.toggle("is-signed", on);
+          });
+        }
+        document.addEventListener("click", (e) => {
+          const b = e.target.closest?.(".signed-btn"); if (!b) return;
+          TLP.toggleSigned(b.dataset.id);
+        });
+        document.addEventListener("DOMContentLoaded", sync);
+        addEventListener("tlp:change", sync);
+        addEventListener("storage", (e) => { if (e.key === KEY) { sync(); dispatchEvent(new Event("tlp:change")); } });
+
+        // Installation : Android/Chrome propose un bouton ; sur iPhone, voir la page « Mon espace ».
+        addEventListener("beforeinstallprompt", (e) => {
+          e.preventDefault(); window.__bip = e;
+          const l = document.getElementById("install-link"), s = document.getElementById("install-sep");
+          if (l) { l.hidden = false; if (s) s.hidden = false; }
+          dispatchEvent(new Event("tlp:installable"));
+        });
+        document.addEventListener("click", async (e) => {
+          if (e.target.id !== "install-link") return;
+          e.preventDefault(); const p = window.__bip; if (!p) return; p.prompt(); await p.userChoice; window.__bip = null; e.target.hidden = true; document.getElementById("install-sep").hidden = true;
+        });
+        if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+      })();
+    </script>
     {ld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
   </head>
   <body>
@@ -64,7 +125,7 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
     <footer class="foot">
       <p class="thl">Thèmes : {themes.map((t, i) => <>{i > 0 && " · "}<a href={`/themes/${t.slug}/`}>{t.name}</a></>)}</p>
       <p>Les pétitions restent hébergées chez leurs auteurs : ce site liste et renvoie vers l’original, sans collecte de signatures.</p>
-      <p><a href="/pourquoi-signer/">Pourquoi signer</a> · <a href="/associations/">Associations</a> · <a href="/proposer-une-source/">Ajouter ou retirer une source</a> · <a href="/dons/">Dons</a> · <a href="/mentions-legales/">Mentions légales</a></p>
+      <p><a href="/pourquoi-signer/">Pourquoi signer</a> · <a href="/associations/">Associations</a> · <a href="/proposer-une-source/">Ajouter ou retirer une source</a> · <a href="/dons/">Dons</a> · <a href="/mon-espace/">Mon espace</a> · <a href="#" id="install-link" hidden>Installer l’app</a><span id="install-sep" hidden> · </span><a href="/mentions-legales/">Mentions légales</a></p>
     </footer>
     <script is:inline>
       (() => {
@@ -113,6 +174,9 @@ const fullTitle = title ? `${title} · ${siteName}` : `${siteName} : toutes les 
       .prose { max-width:760px; }
       .prose h2 { margin-top:28px; font-size:1.2rem; }
       .prose p, .prose li { max-width:65ch; }
+      .signed-btn { font:inherit; font-size:.85rem; font-weight:600; color:var(--accent); background:#fff; border:1px solid var(--accent); border-radius:8px; padding:7px 12px; cursor:pointer; }
+      .signed-btn[aria-pressed="true"] { background:#16A34A; border-color:#16A34A; color:#fff; }
+      .card.is-signed { background:#f4fbf6; border-color:#bfe5c9; }
       .todo { background:#fff3cd; border:1px solid #f0d98a; padding:2px 6px; border-radius:4px; }
       .org { display:inline-flex; align-items:center; gap:7px; background:#dcebfa; color:var(--accent); font-weight:700; text-decoration:none; padding:3px 12px 3px 4px; border-radius:99px; font-size:.85rem; }
       .org .olg { border-radius:50%; border:0; padding:1px; }

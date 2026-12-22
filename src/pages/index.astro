@@ -64,7 +64,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
           </select>
           <MultiFilter id="scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
         </div>
-        <p class="count" id="count" aria-live="polite"></p>
+        <p class="count"><span id="count" aria-live="polite"></span> <label class="hs" id="hs-wrap" hidden><input type="checkbox" id="hs" /> Masquer celles que j’ai signées</label></p>
       </form>
 
   <ul class="list" id="list">
@@ -104,6 +104,8 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     .row { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; }
     @media (min-width:640px) { .row { grid-template-columns:repeat(4,1fr); } }
     .count { color:var(--muted); font-size:.85rem; margin:8px 0 0; }
+    .hs { margin-left:12px; cursor:pointer; }
+    .hs input { accent-color:var(--accent); }
     .empty { color:var(--muted); text-align:center; padding:32px 0; }
   </style>
 
@@ -129,16 +131,17 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
 
   <script is:inline>
     const $ = (id) => document.getElementById(id);
-    const list = $("list"), cards = [...list.children];
+    const list = $("list"), cards = [...list.children].filter((c) => c.classList.contains("card"));
     const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
     cards.forEach((c) => (c.dataset.n = norm(c.dataset.text)));
     function apply() {
-      const q = norm($("q").value.trim()), th = mfVal("theme"), sc = mfVal("scope"), so = mfVal("source"), sort = $("sort").value;
+      const hideSigned = window.TLP && TLP.get().hideSigned, q = norm($("q").value.trim()), th = mfVal("theme"), sc = mfVal("scope"), so = mfVal("source"), sort = $("sort").value;
       const shown = cards.filter((c) =>
         (!q || q.split(/\s+/).every((w) => c.dataset.n.includes(w))) &&
         (!th.length || c.dataset.themes.split("|").some((x) => th.includes(x))) &&
         (!sc.length || sc.includes(c.dataset.scope)) &&
-        (!so.length || so.includes(c.dataset.source)));
+        (!so.length || so.includes(c.dataset.source)) &&
+        !(hideSigned && c.classList.contains("is-signed")));
       cards.forEach((c) => (c.hidden = !shown.includes(c)));
       shown.sort((a, b) => sort === "sig" ? b.dataset.sig - a.dataset.sig : b.dataset.date.localeCompare(a.dataset.date));
       shown.forEach((c) => list.appendChild(c));
@@ -150,6 +153,15 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     ["q", "theme", "scope", "source", "sort"].forEach((id) => $(id).addEventListener("input", apply));
     const sp = new URLSearchParams(location.search), q0 = sp.get("q"); if (q0) $("q").value = q0;
     [["theme", "theme"], ["scope", "scope"], ["source", "source"]].forEach(([k, id]) => { const v = (sp.get(k) || "").split(",").filter(Boolean); document.querySelectorAll("#" + id + " input").forEach((i) => (i.checked = v.includes(i.value))); });
+    const hs = $("hs"), hsw = $("hs-wrap");
+    if (window.TLP) {
+      hs.checked = TLP.get().hideSigned;
+      hs.addEventListener("change", () => TLP.setHideSigned(hs.checked));
+      const showOpt = () => { hsw.hidden = !Object.keys(TLP.get().signed).length; };
+      showOpt();
+      addEventListener("tlp:change", () => { showOpt(); hs.checked = TLP.get().hideSigned; apply(); });
+    }
+    document.addEventListener("DOMContentLoaded", apply);
     apply();
   </script>
 </Base>
