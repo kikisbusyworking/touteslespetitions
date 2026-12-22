@@ -277,5 +277,14 @@
       "social-travail"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "notre-affaire-a-tous",
+    "name": "Notre Affaire à Tous",
+    "url": "https://notreaffaireatous.org/",
+    "defaultThemes": [
+      "climat-energie"
+    ],
+    "defaultScope": "France"
   }
 ]

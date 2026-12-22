@@ -2178,5 +2178,19 @@
     "themes": [
       "droits-humains"
     ]
+  },
+  {
+    "id": "notre-affaire-a-tous:droits-de-la-nature-ice",
+    "org": "notre-affaire-a-tous",
+    "title": "Droits de la Nature : donner aux citoyens le pouvoir de représenter et protéger les écosystèmes",
+    "url": "https://citizens-initiative.europa.eu/initiatives/details/2026/000006_fr",
+    "date": "2026-10-13",
+    "summary": "Initiative citoyenne européenne (collecte jusqu’au 12 octobre 2027) qui demande une directive européenne reconnaissant les écosystèmes comme entités juridiques dotées de droits, et permettant à toute personne ayant un intérêt légitime d’agir en justice en leur nom. Il faut un million de signatures dans au moins sept États membres.",
+    "signatures": null,
+    "scope": "Europe",
+    "themes": [
+      "climat-energie",
+      "democratie"
+    ]
   }
 ]
