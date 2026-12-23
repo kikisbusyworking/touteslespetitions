@@ -21,6 +21,8 @@ const related = petitions
   .slice(0, 4);
 const crumbs = [{ name: "Toutes les pétitions", url: "/" }, ...(p.themes[0] ? [{ name: p.themes[0].name, url: `/themes/${p.themes[0].slug}/` }] : []), { name: p.title, url: `/petitions/${p.slug}/` }];
 const th = p.themes[0];
+const isParl = ["assemblee-nationale", "senat"].includes(p.org);
+const isIce = /eci\.ec\.europa\.eu|citizens-initiative/.test(p.url);
 const desc = `Pétition de ${p.orgName} : ${p.summary}${p.signatures != null ? ` ${nf.format(p.signatures)} signatures.` : ""}`;
 ---
 <Base title={`Pétition ${p.orgName} : ${p.title}`} description={desc.slice(0, 300)} crumbs={crumbs}>
@@ -35,6 +37,8 @@ const desc = `Pétition de ${p.orgName} : ${p.summary}${p.signatures != null ? `
   {p.signatures != null && <p class="big"><strong>{nf.format(p.signatures)}</strong> signatures au dernier relevé</p>}
   <p><a class="btn" href={p.url} target="_blank" rel="noopener">Lire et signer chez {p.orgName}</a></p>
   <p class="note">La pétition est hébergée par {p.orgName} : la signature se fait sur leur site, nous ne collectons aucune donnée.</p>
+  {isParl && <p class="note">Comment fonctionne une pétition à l’Assemblée ou au Sénat, et que se passe-t-il après 100 000 signatures ? Voir le guide <a href="/guides/petition-assemblee-nationale/">Pétition à l’Assemblée nationale : seuils et procédure</a>.</p>}
+  {isIce && <p class="note">Il s’agit d’une initiative citoyenne européenne, pas d’une pétition classique : voir <a href="/guides/petition-ou-initiative-citoyenne-europeenne/">la différence entre pétition et ICE</a>.</p>}
   {p.themes.length > 0 && <ul class="chips">{p.themes.map((t) => <li><a href={`/themes/${t.slug}/`}><span class="dot" style={`--c:${t.color}`}></span>{t.name}</a></li>)}</ul>}
 
 

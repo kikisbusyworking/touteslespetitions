@@ -13,16 +13,17 @@ export function getStaticPaths() {
 const { o } = Astro.props;
 const list = petitions.filter((p) => p.org === o.id).sort((a, b) => b.date.localeCompare(a.date));
 const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
+const itemList = { "@context": "https://schema.org", "@type": "ItemList", itemListElement: list.slice(0, 10).map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.title, url: new URL(`/petitions/${p.slug}/`, Astro.site).href })) };
 const orgThemes = themes.filter((t) => list.some((p) => p.themes.some((x) => x.slug === t.slug)));
 ---
-<Base title={`Pétitions ${de(o.name)}${o.name}`} description={`Toutes les pétitions ${de(o.name)}${o.name} : ${list.length} à signer, classées par nombre de signatures.`} crumbs={[{ name: "Toutes les pétitions", url: "/" }, { name: "Associations", url: "/associations/" }, { name: o.name, url: `/associations/${o.id}/` }]}>
+<Base title={`Pétitions ${de(o.name)}${o.name}`} description={`Toutes les pétitions ${de(o.name)}${o.name} : ${list.length} à signer, classées par nombre de signatures.`} crumbs={[{ name: "Toutes les pétitions", url: "/" }, { name: "Associations", url: "/associations/" }, { name: o.name, url: `/associations/${o.id}/` }]} jsonld={[itemList]}>
   <div class="narrow">
   <nav class="crumbs"><a href="/">Toutes les pétitions</a> › <a href="/associations/">Associations</a> › {o.name}</nav>
   <h1 class="oh"><OrgLogo id={o.id} name={o.name} size={48} /><span>Pétitions {de(o.name)}{o.name}</span></h1>
   <p class="lead">{list.length} {list.length > 1 ? "pétitions" : "pétition"}{total > 0 && <>, {nf.format(total)} signatures au total</>}. <a href={o.url} target="_blank" rel="noopener">Site de l’association</a></p>
   {orgThemes.length > 0 && <p class="ths">{orgThemes.map((t) => <a class="pill" style={`--c:${t.color}`} href={`/themes/${t.slug}/`}><span class="dot"></span>{t.name}</a>)}</p>}
   <ListTools petitions={list} preset={{ source: o.id }} />
-  <ul class="list">{list.map((p) => <PetitionCard p={p} />)}</ul>
+  <ul class="list" data-limit="10">{list.map((p) => <PetitionCard p={p} />)}</ul>
   </div>
   <style>.crumbs { font-size:.85rem; color:var(--muted); margin:16px 0 4px; } .ths { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }  .narrow { max-width:860px; }</style>
   <style>.oh { display:flex; align-items:center; gap:14px; }</style>

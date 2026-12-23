@@ -17,9 +17,10 @@ const near = themes.filter((x) => x.slug !== t.slug)
 const cnt = {};
 list.forEach((p) => { const n = ["mypetition","assemblee-nationale","change-org","senat"].includes(p.org) ? null : p.orgName; if (n) cnt[n] = (cnt[n] ?? 0) + 1; });
 const orgs = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 6).map((e) => e[0]);
+const itemList = { "@context": "https://schema.org", "@type": "ItemList", itemListElement: list.slice(0, 10).map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.title, url: new URL(`/petitions/${p.slug}/`, Astro.site).href })) };
 const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
 ---
-<Base title={`Pétitions ${t.name} à signer`} description={`${t.intro} ${list.length} pétitions à signer.`} crumbs={[{ name: "Toutes les pétitions", url: "/" }, { name: t.name, url: `/themes/${t.slug}/` }]}>
+<Base title={`Pétitions ${t.name} à signer`} description={`${t.intro} ${list.length} pétitions à signer.`} crumbs={[{ name: "Toutes les pétitions", url: "/" }, { name: t.name, url: `/themes/${t.slug}/` }]} jsonld={[itemList]}>
   <div class="layout">
     <ThemeNav current={t.slug} />
     <div class="content">
@@ -27,7 +28,7 @@ const total = list.reduce((n, p) => n + (p.signatures ?? 0), 0);
     <h1><span class="dot big" style={`--c:${t.color}`}></span>Pétitions : {t.name}</h1>
     <p class="lead">{t.intro} {list.length} {list.length > 1 ? "pétitions" : "pétition"}{total > 0 && <>, {nf.format(total)} signatures au total</>}. <span class="upd">Dernière pétition ajoutée le {fmtDate(last)}.</span></p>
     <ListTools petitions={list} preset={{ theme: t.slug }} />
-    <ul class="list">{list.map((p) => <PetitionCard p={p} />)}</ul>
+    <ul class="list" data-limit="10">{list.map((p) => <PetitionCard p={p} />)}</ul>
     <section class="about">
       <h2>À propos des pétitions {t.slug === "lgbtqi" ? t.name : t.name.toLowerCase()}</h2>
       {t.about.split("\n").map((x) => <p>{x}</p>)}

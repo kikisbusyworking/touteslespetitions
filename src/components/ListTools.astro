@@ -21,6 +21,7 @@ const scopes = [...new Set(allPetitions.map((p) => p.scope))].filter(Boolean);
   .tools { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin:0 0 8px; }
   @media (min-width:640px) { .tools { grid-template-columns:repeat(4,1fr); } }
   .tools > select { min-width:0; width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
+  .more { display:block; margin:16px auto 0; font:inherit; font-weight:600; padding:10px 20px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); cursor:pointer; }
   .tcount { color:var(--muted); font-size:.85rem; margin:0 0 12px; }
 </style>
 <script is:inline>
@@ -31,16 +32,25 @@ const scopes = [...new Set(allPetitions.map((p) => p.scope))].filter(Boolean);
     const cards = [...list.children].filter((c) => c.matches("li.card"));
     const g = (id) => document.getElementById(id)?.value || "";
     const m = (id) => (window.mfVal ? window.mfVal(id) : []);
+    let expanded = false;
+    const more = document.createElement("button");
+    more.type = "button"; more.className = "more"; more.hidden = true;
+    more.addEventListener("click", () => { expanded = true; apply(); });
+    list.after(more);
     function apply() {
       const sort = g("t-sort"), th = m("t-theme"), so = m("t-source"), sc = m("t-scope");
       const shown = cards.filter((c) => (!th.length || c.dataset.themes.split("|").some((x) => th.includes(x))) && (!so.length || so.includes(c.dataset.source)) && (!sc.length || sc.includes(c.dataset.scope)));
-      cards.forEach((c) => (c.hidden = !shown.includes(c)));
       shown.sort((a, b) => sort === "date" ? b.dataset.date.localeCompare(a.dataset.date) : (b.dataset.sig - a.dataset.sig || b.dataset.date.localeCompare(a.dataset.date)));
-      shown.forEach((c) => list.appendChild(c));
+      const limit = +(list.dataset.limit || 0);
+      const cut = limit && !expanded && shown.length > limit + 2 ? limit : shown.length;
+      cards.forEach((c) => (c.hidden = true));
+      shown.forEach((c, i) => { c.hidden = i >= cut; list.appendChild(c); });
+      more.hidden = cut >= shown.length;
+      more.textContent = "Voir les " + (shown.length - cut) + " autres pétitions";
       window.relatedApply(list, cards, shown, th, !!(th.length || so.length || sc.length));
       document.getElementById("tcount").textContent = shown.length + (shown.length > 1 ? " pétitions" : " pétition");
     }
-    document.getElementById("tools").addEventListener("input", apply);
+    document.getElementById("tools").addEventListener("input", () => { expanded = false; apply(); });
     apply();
   });
 </script>
