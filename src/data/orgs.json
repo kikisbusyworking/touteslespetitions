@@ -286,5 +286,41 @@
       "climat-energie"
     ],
     "defaultScope": "France"
+  },
+  {
+    "id": "fnh",
+    "name": "Fondation pour la Nature et l’Homme",
+    "url": "https://www.fnh.org/",
+    "defaultThemes": [
+      "climat-energie"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "secours-catholique",
+    "name": "Secours Catholique – Caritas France",
+    "url": "https://www.secours-catholique.org/",
+    "defaultThemes": [
+      "social-travail"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "spa",
+    "name": "SPA (Société protectrice des animaux)",
+    "url": "https://www.la-spa.fr/",
+    "defaultThemes": [
+      "animaux"
+    ],
+    "defaultScope": "France"
+  },
+  {
+    "id": "action-contre-la-faim",
+    "name": "Action contre la Faim",
+    "url": "https://www.actioncontrelafaim.org/",
+    "defaultThemes": [
+      "droits-humains"
+    ],
+    "defaultScope": "International"
   }
 ]

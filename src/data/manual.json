@@ -2192,5 +2192,63 @@
       "climat-energie",
       "democratie"
     ]
+  },
+  {
+    "id": "fnh:mesures-miroirs",
+    "org": "fnh",
+    "title": "Pour des règles du commerce plus juste : des mesures-miroirs",
+    "url": "https://cequinousrapproche.fnh.org/",
+    "date": "1970-01-01",
+    "dateUnknown": true,
+    "summary": "Pétition de la Fondation pour la Nature et l’Homme adressée au gouvernement et aux députés européens. Elle demande d’imposer aux aliments importés les mêmes normes sanitaires et environnementales qu’aux produits européens (« mesures-miroirs »).",
+    "signatures": 105853,
+    "scope": "Europe",
+    "themes": [
+      "consommation-sante",
+      "climat-energie"
+    ]
+  },
+  {
+    "id": "secours-catholique:100-aliments-prix-coutant",
+    "org": "secours-catholique",
+    "title": "100 aliments bons pour la santé à prix coûtant dans les supermarchés",
+    "url": "https://www.secours-catholique.org/agir/porter-nos-messages/une-alimentation-saine-pour-toutes-et-tous",
+    "date": "2026-03-30",
+    "summary": "Pétition du Secours Catholique, de Familles Rurales et de foodwatch, avec une trentaine d’organisations, adressée au Premier ministre. Elle demande que la grande distribution vende à prix coûtant, sans marge, 100 produits alimentaires bons pour la santé, partout en France, sans baisser les prix d’achat aux agriculteurs.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "social-travail",
+      "consommation-sante"
+    ]
+  },
+  {
+    "id": "spa:chats-libres",
+    "org": "spa",
+    "title": "Pour que les communes protègent les chats errants : le statut « chat libre »",
+    "url": "https://lp.la-spa.fr/chats-en-danger/",
+    "date": "1970-01-01",
+    "dateUnknown": true,
+    "summary": "Pétition de la SPA adressée aux maires et aux communes. Elle demande la mise en place de campagnes « chats libres » (stérilisation, identification et remise en liberté des chats errants) pour limiter la prolifération féline. Objectif affiché : 100 000 soutiens.",
+    "signatures": null,
+    "scope": "France",
+    "themes": [
+      "animaux"
+    ]
+  },
+  {
+    "id": "action-contre-la-faim:ice-droit-alimentation",
+    "org": "action-contre-la-faim",
+    "title": "L’alimentation est un droit humain pour toutes et tous : initiative citoyenne européenne",
+    "url": "https://eci.ec.europa.eu/053/public?lg=fr&form=fr",
+    "date": "1970-01-01",
+    "dateUnknown": true,
+    "summary": "Initiative citoyenne européenne soutenue par Action contre la Faim et ses partenaires. Elle demande à la Commission européenne de proposer un cadre législatif garantissant un droit effectif à une alimentation suffisante, saine et durable. Collecte ouverte jusqu’au 31 décembre 2026 ; un million de signatures sont nécessaires.",
+    "signatures": null,
+    "scope": "Europe",
+    "themes": [
+      "droits-humains",
+      "consommation-sante"
+    ]
   }
 ]
