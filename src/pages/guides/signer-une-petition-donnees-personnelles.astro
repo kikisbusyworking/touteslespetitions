@@ -1,0 +1,35 @@
+---
+import Base from "../../layouts/Base.astro";
+const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", url: "/guides/petition-assemblee-nationale/" }, { name: "Signer une pétition et données personnelles", url: "/guides/signer-une-petition-donnees-personnelles/" }];
+---
+<Base title="Signer une pétition : que deviennent vos données ?" description="Quand vous signez une pétition en ligne, qui reçoit vos données ? Ce que recommande la CNIL, quels droits vous avez et comment vous protéger." crumbs={crumbs}>
+  <article class="prose">
+    <h1>Signer une pétition : que deviennent vos données ?</h1>
+    <p>Signer une pétition en ligne demande presque toujours un nom et une adresse e-mail. Ces informations vont à l’organisation qui héberge la pétition, pas à nous. Voici ce qu’il faut savoir avant de signer, d’après les recommandations de la CNIL.</p>
+
+    <h2>Qui reçoit votre signature ?</h2>
+    <p>Sur Toutes les pétitions, vous ne signez jamais chez nous : chaque pétition renvoie vers le site de l’association, de la plateforme ou de l’institution qui l’a lancée. C’est elle qui collecte et conserve vos données. Pour savoir ce qu’elle en fait, lisez sa politique de confidentialité, souvent en bas de la page de signature.</p>
+
+    <h2>Ce que recommande la CNIL</h2>
+    <p>La CNIL, qui veille à la protection des données personnelles en France, s’est penchée sur le cas des pétitions lancées par des élus, des candidats ou des partis. Elle recommande que les signataires ne soient pas considérés automatiquement comme des contacts réguliers ou des sympathisants de l’initiateur. Le fichier de signataires doit être sécurisé et utilisé uniquement pour l’objet de la pétition, sans prospection politique.</p>
+    <p>Cette règle vise les acteurs politiques. Elle donne néanmoins un bon repère : une pétition ne devrait pas servir de prétexte pour vous envoyer autre chose que des nouvelles de la pétition.</p>
+
+    <h2>Cases à cocher : lisez-les</h2>
+    <p>Beaucoup de formulaires proposent de recevoir les actualités de l’organisation, parfois cochées d’avance. Vous pouvez signer sans les accepter. Si vous recevez ensuite des messages que vous ne voulez pas, utilisez le lien de désinscription présent dans l’e-mail.</p>
+
+    <h2>Vos droits</h2>
+    <p>Vous pouvez demander l’accès à vos données, leur correction, leur suppression ou vous opposer à leur usage. Pour cela, écrivez à l’organisation responsable, par courrier ou par e-mail. Elle doit répondre dans les meilleurs délais et sous un mois au maximum, selon la CNIL. Si elle ne répond pas, vous pouvez saisir la CNIL.</p>
+
+    <h2>Quelques bons réflexes</h2>
+    <ul>
+      <li>Vérifier qui porte la pétition et à qui elle est adressée.</li>
+      <li>Ne fournir que ce qui est demandé : une pétition n’a pas besoin de votre date de naissance ou de votre numéro de téléphone.</li>
+      <li>Décocher les cases de réception d’actualités si vous n’en voulez pas.</li>
+      <li>Garder en tête qu’une pétition n’a pas de valeur juridique, comme le rappelle Vie-publique : plus d’informations dans <a href="/pourquoi-signer/">pourquoi signer</a>.</li>
+    </ul>
+
+    <p>Nous ajoutons des pétitions selon des critères publics, expliqués dans la <a href="/methodologie/">méthodologie</a>. Les pétitions des institutions suivent des règles particulières : voir le guide <a href="/guides/petition-assemblee-nationale/">pétition à l’Assemblée nationale</a>.</p>
+
+    <p class="src">Sources : <a href="https://www.cnil.fr/fr/les-fichiers-qui-ne-peuvent-pas-etre-utilises-pour-la-communication-politique" rel="noopener">CNIL, « Les fichiers qui ne peuvent pas être utilisés pour la communication politique »</a> ; <a href="https://www.cnil.fr/fr/elections-et-prospection-politique-vos-droits-sur-vos-donnees-personnelles" rel="noopener">CNIL, « Élections et prospection politique : vos droits sur vos données personnelles »</a> ; <a href="https://www.vie-publique.fr/questions-reponses/288941-le-droit-de-petition-en-huit-questions" rel="noopener">Vie-publique.fr, « Le droit de pétition en huit questions »</a>.</p>
+  </article>
+</Base>
