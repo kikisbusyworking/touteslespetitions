@@ -1,0 +1,44 @@
+---
+import Base from "../../layouts/Base.astro";
+const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", url: "/guides/petition-assemblee-nationale/" }, { name: "Pétition à l’Assemblée nationale", url: "/guides/petition-assemblee-nationale/" }];
+---
+<Base title="Pétition à l’Assemblée nationale : seuils et procédure" description="Qui peut déposer une pétition à l’Assemblée nationale, que se passe-t-il à 100 000 et 500 000 signatures, et en quoi le Sénat diffère. Guide à jour, sources officielles." crumbs={crumbs}>
+  <article class="prose">
+    <h1>Pétition à l’Assemblée nationale : seuils et procédure</h1>
+    <p>Chacun peut adresser une pétition au président de l’Assemblée nationale via sa plateforme officielle. Mais que se passe-t-il ensuite, et à partir de combien de signatures ? Voici les règles, d’après la synthèse de Vie-publique.fr (mise à jour le 8 avril 2026).</p>
+
+    <h2>Qui peut déposer ou signer ?</h2>
+    <p>Il faut être inscrit au répertoire de l’Insee et disposer d’un compte FranceConnect. L’auteur doit être majeur, de nationalité française ou résider régulièrement en France.</p>
+
+    <h2>Quelles pétitions sont recevables ?</h2>
+    <p>La pétition doit être rédigée en français et ne pas contenir de propos diffamatoires, discriminatoires, agressifs, négationnistes, révisionnistes, pornographiques ou incitant à la violence ou à la haine. Elle passe d’abord par un contrôle de recevabilité.</p>
+
+    <h2>Les étapes</h2>
+    <ol>
+      <li>Contrôle de recevabilité.</li>
+      <li>Attribution à l’une des huit commissions permanentes, selon le thème.</li>
+      <li>À partir de 100 000 signatures, la pétition est mise en ligne sur le site de l’Assemblée nationale, ce qui la rend plus visible.</li>
+      <li>Un rapporteur est désigné. Il propose soit un examen suivi d’un rapport parlementaire, soit un classement, qui ferme la pétition à la signature.</li>
+      <li>Après un classement, un député peut demander dans les huit jours un débat en séance publique à la Conférence des présidents.</li>
+    </ol>
+
+    <h2>Que change le seuil de 500 000 signatures ?</h2>
+    <p>Si une pétition réunit au moins 500 000 signatures venant d’au moins 30 départements ou collectivités d’outre-mer, la Conférence des présidents <strong>peut</strong> organiser un débat dans l’hémicycle. Elle décide seule, sans recours possible : aucun seuil n’impose donc un débat, encore moins un vote ou l’adoption de la demande.</p>
+
+    <h2>Ce qu’il faut savoir</h2>
+    <ul>
+      <li>Une pétition n’a pas d’effet juridique direct : elle ne modifie pas la loi.</li>
+      <li>Toutes les pétitions deviennent caduques à la fin de chaque législature, soit au plus tard tous les cinq ans.</li>
+      <li>Exemple récent : la pétition contre la loi Duplomb, déposée le 10 juillet 2025, a dépassé 2 millions de signatures. Un débat sans vote a eu lieu le 11 février 2026, après un rapport de novembre 2025.</li>
+      <li>À l’inverse, la pétition pour la dissolution de la Brav-M (plus de 260 000 signatures) a été classée par la commission des lois.</li>
+    </ul>
+
+    <h2>Et au Sénat ?</h2>
+    <p>Le Sénat a sa propre plateforme, e-pétitions, mais aussi le courrier ou le courriel. La pétition doit relever des compétences du Sénat, faire 10 000 caractères au maximum et ne pas proposer de modifier la Constitution. La Conférence des présidents se saisit si elle atteint 100 000 signatures en six mois et présente un intérêt particulier pour les travaux du Sénat. Les suites possibles : mission d’information, commission d’enquête ou débat public.</p>
+
+    <h2>Quelles pétitions de ce type trouver ici ?</h2>
+    <p>Nous ne listons pas toutes les pétitions de l’Assemblée, ouverte à tous : seulement certaines très signées, choisies une à une (voir la <a href="/methodologie/">méthodologie</a>). Pour comprendre à quoi sert de signer, lisez <a href="/pourquoi-signer/">pourquoi signer</a> et la <a href="/faq/">FAQ</a>. Les pétitions européennes fonctionnent différemment : voir le guide <a href="/guides/petition-ou-initiative-citoyenne-europeenne/">pétition ou initiative citoyenne européenne</a>.</p>
+
+    <p class="src">Sources : <a href="https://www.vie-publique.fr/questions-reponses/288941-le-droit-de-petition-en-huit-questions" rel="noopener">Vie-publique.fr, « Le droit de pétition en huit questions »</a> ; <a href="https://petitions.assemblee-nationale.fr/" rel="noopener">plateforme des pétitions de l’Assemblée nationale</a>.</p>
+  </article>
+</Base>

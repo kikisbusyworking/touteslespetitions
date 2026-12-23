@@ -1,0 +1,30 @@
+---
+import Base from "../../layouts/Base.astro";
+const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", url: "/guides/petition-assemblee-nationale/" }, { name: "Pétition ou initiative citoyenne européenne", url: "/guides/petition-ou-initiative-citoyenne-europeenne/" }];
+---
+<Base title="Pétition ou initiative citoyenne européenne : quelle différence ?" description="Une pétition classique et une initiative citoyenne européenne (ICE) n’ont pas la même portée. Seuils, délais, suites possibles : le guide pour comprendre." crumbs={crumbs}>
+  <article class="prose">
+    <h1>Pétition ou initiative citoyenne européenne : quelle différence ?</h1>
+    <p>Une pétition en ligne exprime un soutien. Une initiative citoyenne européenne (ICE) suit une procédure encadrée par l’Union européenne, avec des seuils et des délais précis. Voici ce qui les distingue, d’après la page officielle de l’ICE.</p>
+
+    <h2>Une pétition classique</h2>
+    <p>Elle est publiée par une association, un média ou une plateforme, sans cadre légal commun. Elle n’impose rien à ses destinataires : son poids dépend du nombre de signatures et de l’attention qu’elle reçoit. À l’Assemblée nationale et au Sénat, des règles propres existent : voir le guide <a href="/guides/petition-assemblee-nationale/">pétition à l’Assemblée nationale</a>.</p>
+
+    <h2>Une initiative citoyenne européenne</h2>
+    <ul>
+      <li><strong>Lancement :</strong> un groupe d’au moins 7 citoyens de l’UE vivant dans 7 pays différents enregistre l’initiative auprès de la Commission européenne.</li>
+      <li><strong>Collecte :</strong> elle dure 12 mois. Il faut au moins 1 million de signatures, avec un seuil minimal à atteindre dans au moins 7 pays de l’UE.</li>
+      <li><strong>Signataires :</strong> des ressortissants de l’UE ayant l’âge de voter aux élections européennes, ou au moins 16 ans dans certains pays.</li>
+      <li><strong>Vérification :</strong> les autorités nationales valident les signatures, ce qui prend jusqu’à 3 mois.</li>
+      <li><strong>Suites :</strong> rencontre avec la Commission dans un délai d’un mois, audition au Parlement européen dans un délai de 3 mois, puis réponse publique de la Commission dans un délai de 6 mois.</li>
+    </ul>
+
+    <h2>Ce que la Commission doit faire, et ce qu’elle peut ne pas faire</h2>
+    <p>Elle doit examiner l’initiative et répondre de façon motivée. Elle peut proposer un acte législatif ou une autre action, mais elle n’y est pas obligée. Exemple : l’ICE « My Voice, My Choice » a déposé plus d’un million de signatures en septembre 2025 ; la Commission a apporté un soutien politique sans débloquer de nouveau financement.</p>
+
+    <h2>Laquelle choisir pour agir ?</h2>
+    <p>Elles ne s’excluent pas. Une ICE vise une décision européenne et demande beaucoup de moyens pour réunir un million de signatures. Une pétition classique est plus rapide et peut cibler le gouvernement, le Parlement ou une entreprise. Pour signer une ICE en cours, consultez les <a href="/methodologie/">pétitions listées ici</a> (thèmes <a href="/themes/democratie/">démocratie</a> et <a href="/themes/climat-energie/">climat et énergie</a>) ou le <a href="https://citizens-initiative.europa.eu/" rel="noopener">registre officiel</a>. La <a href="/faq/">FAQ</a> répond aux autres questions.</p>
+
+    <p class="src">Sources : <a href="https://citizens-initiative.europa.eu/how-it-works_fr" rel="noopener">Initiative citoyenne européenne, « Comment ça marche »</a>.</p>
+  </article>
+</Base>
