@@ -1,0 +1,34 @@
+---
+import Base from "../../layouts/Base.astro";
+const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", url: "/guides/petition-assemblee-nationale/" }, { name: "Reconnaître une pétition sérieuse", url: "/guides/reconnaitre-une-petition-serieuse/" }];
+---
+<Base title="Comment reconnaître une pétition sérieuse ?" description="Qui la porte, à qui s’adresse-t-elle, que demande-t-elle ? Les points à vérifier avant de signer une pétition en ligne, et ce que dit le label du CESE." crumbs={crumbs}>
+  <article class="prose">
+    <h1>Comment reconnaître une pétition sérieuse ?</h1>
+    <p>N’importe qui peut lancer une pétition en ligne, gratuitement et en quelques minutes. Toutes ne se valent donc pas. Voici les points à vérifier avant de signer.</p>
+
+    <h2>Ce qu’une pétition peut et ne peut pas faire</h2>
+    <p>Une pétition n’a pas de valeur juridique : elle reflète l’opinion d’une personne ou d’un groupe, et elle ne contraint personne. Elle peut en revanche alerter l’opinion, les médias et les pouvoirs publics. Elle doit aussi respecter la loi : l’incitation à la haine, par exemple, est interdite. Ne vous attendez donc pas à un résultat automatique, mais à un moyen de peser dans le débat.</p>
+
+    <h2>Les cinq points à vérifier</h2>
+    <ul>
+      <li><strong>Qui la porte ?</strong> Une association, un collectif, une institution ou un particulier identifiable inspire plus confiance qu’un auteur anonyme. Cherchez une page de présentation et des coordonnées.</li>
+      <li><strong>À qui s’adresse-t-elle ?</strong> Un destinataire précis (un ministre, une entreprise, une assemblée) vaut mieux qu’un « aux décideurs » vague. Vérifiez que cette personne ou cette institution a bien le pouvoir de répondre.</li>
+      <li><strong>Que demande-t-elle exactement ?</strong> Une demande claire et réaliste, avec des faits datés et des sources, est un bon signe.</li>
+      <li><strong>Est-elle encore d’actualité ?</strong> Une pétition peut rester en ligne longtemps après la décision qu’elle visait. Regardez la date de lancement et les actualités publiées par ses auteurs.</li>
+      <li><strong>Que deviennent vos données ?</strong> Lisez la politique de confidentialité et décochez les cases de réception de messages si vous n’en voulez pas. Voir le guide <a href="/guides/signer-une-petition-donnees-personnelles/">que deviennent vos données ?</a></li>
+    </ul>
+
+    <h2>Le label du CESE</h2>
+    <p>Le Conseil économique, social et environnemental (CESE) attribue pour un an un label aux plateformes de pétitions qui respectent ses critères : plateforme gratuite, ouverte à tous, neutre, en français, avec une charte des contenus publiés et interdits, et un traitement des données personnelles fondé sur le consentement et la sécurité. Le CESE a labellisé Avaaz, Change.org et Mes Opinions. Le label porte sur la plateforme, pas sur chaque pétition : le CESE n’attend pas que chaque signature soit vérifiée une à une, mais que les plateformes agissent contre les fraudes (signatures multiples, robots, spams).</p>
+    <p>Une pétition publiée sur une plateforme labellisée n’est donc pas contrôlée sur le fond. Le label ne remplace pas votre propre vérification.</p>
+
+    <h2>Les pétitions des institutions</h2>
+    <p>Les pétitions déposées auprès de l’Assemblée nationale, du Sénat ou du CESE suivent des règles de recevabilité propres. Voir le guide <a href="/guides/petition-assemblee-nationale/">pétition à l’Assemblée nationale</a> et celui sur <a href="/guides/petition-ou-initiative-citoyenne-europeenne/">l’initiative citoyenne européenne</a>.</p>
+
+    <h2>Comment nous choisissons les pétitions</h2>
+    <p>Nous ne listons pas toutes les pétitions qui existent. Nous retenons celles d’organisations dont nous avons vérifié la nature, et quelques pétitions individuelles très signées, choisies une à une. Les critères sont détaillés dans la <a href="/methodologie/">méthodologie</a>. Pour savoir pourquoi signer, lisez <a href="/pourquoi-signer/">pourquoi signer</a>.</p>
+
+    <p class="src">Sources : <a href="https://www.vie-publique.fr/questions-reponses/288941-le-droit-de-petition-en-huit-questions" rel="noopener">Vie-publique.fr, « Le droit de pétition en huit questions »</a> ; <a href="https://lecese.fr/print/pdf/node/707" rel="noopener">CESE, « Les plateformes labellisées »</a> ; <a href="https://lecese.fr/print/pdf/node/708" rel="noopener">CESE, « Critères de labellisation des plateformes de pétitions »</a>.</p>
+  </article>
+</Base>
