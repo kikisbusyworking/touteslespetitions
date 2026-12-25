@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-24T05:58:52.137Z",
+  "generatedAt": "2026-12-25T06:01:06.653Z",
   "status": {
     "bloom": {
       "ok": true,
       "count": 16,
-      "at": "2026-12-24T05:58:07.654Z"
+      "at": "2026-12-25T06:00:12.190Z"
     },
     "amnesty": {
       "ok": true,
-      "count": 11,
-      "at": "2026-12-24T05:58:10.246Z"
+      "count": 14,
+      "at": "2026-12-25T06:00:15.348Z"
     },
     "l214": {
       "ok": true,
       "count": 12,
-      "at": "2026-12-24T05:58:11.963Z"
+      "at": "2026-12-25T06:00:17.215Z"
     },
     "greenpeace": {
       "ok": true,
       "count": 4,
-      "at": "2026-12-24T05:58:15.167Z"
+      "at": "2026-12-25T06:00:20.579Z"
     },
     "wwf": {
       "ok": false,
@@ -30,52 +30,52 @@
     "medecins-du-monde": {
       "ok": true,
       "count": 1,
-      "at": "2026-12-24T05:58:16.863Z"
+      "at": "2026-12-25T06:00:22.977Z"
     },
     "trente-millions": {
       "ok": true,
       "count": 18,
-      "at": "2026-12-24T05:58:23.228Z"
+      "at": "2026-12-25T06:00:30.066Z"
     },
     "foodwatch": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-24T05:58:24.775Z"
+      "at": "2026-12-25T06:00:32.003Z"
     },
     "sortir-du-nucleaire": {
       "ok": true,
       "count": 6,
-      "at": "2026-12-24T05:58:26.234Z"
+      "at": "2026-12-25T06:00:33.893Z"
     },
     "lpo": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-24T05:58:27.647Z"
+      "at": "2026-12-25T06:00:35.734Z"
     },
     "sea-shepherd": {
       "ok": true,
       "count": 3,
-      "at": "2026-12-24T05:58:28.829Z"
+      "at": "2026-12-25T06:00:36.714Z"
     },
     "one-voice": {
       "ok": true,
       "count": 10,
-      "at": "2026-12-24T05:58:32.562Z"
+      "at": "2026-12-25T06:00:40.558Z"
     },
     "pollinis": {
       "ok": true,
       "count": 8,
-      "at": "2026-12-24T05:58:34.390Z"
+      "at": "2026-12-25T06:00:42.899Z"
     },
     "quechoisir": {
       "ok": true,
       "count": 2,
-      "at": "2026-12-24T05:58:35.752Z"
+      "at": "2026-12-25T06:00:44.318Z"
     },
     "fondation-brigitte-bardot": {
       "ok": true,
       "count": 15,
-      "at": "2026-12-24T05:58:52.122Z"
+      "at": "2026-12-25T06:01:06.640Z"
     }
   },
   "petitions": [
@@ -84,7 +84,7 @@
       "org": "l214",
       "title": "Non aux projets de fermes usines de saumons en France",
       "url": "https://www.l214.com/agir/stop-fermes-usines-saumons/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "2 fermes-usines de saumons menacent de voir le jour en France. Agissons avec L214, mobilisons nous contre les projets d’élevages intensifs.",
       "signatures": null
     },
@@ -170,7 +170,7 @@
       "url": "https://petitions.bloomassociation.org/fr/measure-33m",
       "date": "2026-11-02",
       "summary": "Seulement 1% des navires de l’UE capturent 55 % des poissons. Exigeons l’adoption de la Mesure 33 et le démantèlement des navires de plus de 33 mètres",
-      "signatures": 1100,
+      "signatures": 1113,
       "scope": "Europe",
       "themes": [
         "oceans-peche"
@@ -199,13 +199,40 @@
       "signatures": null
     },
     {
+      "id": "amnesty:mazarihazir-chattha",
+      "org": "amnesty",
+      "title": "Liberté pour un couple d’avocat·es emprisonné·es au Pakistan !",
+      "url": "https://www.amnesty.fr/petitions/mazarihazir-chattha/",
+      "date": "2026-10-26",
+      "summary": "Imaan Mazari-Hazir et Hadi Ali Chattha ont consacré leur vie à la défense des droits humains. Ils sont aujourd'hui emprisonnés pour avoir osé critiquer l’armée pakistanaise et ont écopé de longues peines de prison. Signez pour demander…",
+      "signatures": 47226
+    },
+    {
       "id": "amnesty:humphrey-polepole",
       "org": "amnesty",
       "title": "Liberté pour un diplomate tanzanien, Humphrey Polepole, enlevé pour avoir critiqué les autorités",
       "url": "https://www.amnesty.fr/petitions/humphrey-polepole/",
       "date": "2026-10-21",
       "summary": "Le 6 octobre 2025, Humphrey Polepole, politicien et ancien diplomate tanzanien, est enlevé à son domicile. Il est victime d’une disparition forcée visant à le faire taire.",
-      "signatures": 45474
+      "signatures": 45503
+    },
+    {
+      "id": "amnesty:ayachi-hammami",
+      "org": "amnesty",
+      "title": "Liberté pour Ayachi Hammami, avocat tunisien emprisonné pour avoir fait son métier",
+      "url": "https://www.amnesty.fr/petitions/ayachi-hammami/",
+      "date": "2026-10-21",
+      "summary": "Le 2 décembre 2025, Ayachi Hammami, est interpellé à son domicile. Il est envoyé en prison après avoir été condamné en appel à cinq ans d'emprisonnement. Il doit être libéré !",
+      "signatures": 44875
+    },
+    {
+      "id": "amnesty:daria-egereva",
+      "org": "amnesty",
+      "title": "Liberté pour Daria Egereva, militante emprisonnée en Russie pour avoir défendu les droits des peuples autochtones",
+      "url": "https://www.amnesty.fr/petitions/daria-egereva/",
+      "date": "2026-10-21",
+      "summary": "Daria Egereva risque jusqu’à 20 ans de prison pour son militantisme en faveur des peuples autochtones et de la justice climatique. Elle doit être libérée !",
+      "signatures": 45800
     },
     {
       "id": "amnesty:owen-chow",
@@ -214,7 +241,7 @@
       "url": "https://www.amnesty.fr/petitions/owen-chow/",
       "date": "2026-10-16",
       "summary": "Owen Chow a été emprisonné et placé à l'isolement pour avoir milité pacifiquement contre la mainmise de la Chine sur Hong Kong.",
-      "signatures": 49700
+      "signatures": 49729
     },
     {
       "id": "amnesty:rokiatou-doumbia",
@@ -223,7 +250,7 @@
       "url": "https://www.amnesty.fr/petitions/rokiatou-doumbia/",
       "date": "2026-10-16",
       "summary": "Rokiatou Doumbia est une militante des droits humains, devenue une cible pour avoir critiqué le gouvernement. En août 2026, elle a été condamnée à 10 ans d’emprisonnement pour son militantisme.",
-      "signatures": 51163
+      "signatures": 51193
     },
     {
       "id": "amnesty:ruth-lopez",
@@ -232,7 +259,7 @@
       "url": "https://www.amnesty.fr/petitions/ruth-lopez/",
       "date": "2026-10-16",
       "summary": "Ruth López est une avocate, enseignante et défenseure des droits humains salvadorienne, actuellement en détention provisoire pour avoir dénoncé la corruption dans son pays.",
-      "signatures": 50077
+      "signatures": 50110
     },
     {
       "id": "greenpeace:petition-hexane",
@@ -253,7 +280,7 @@
       "url": "https://www.amnesty.fr/petitions/marwa-arafa/",
       "date": "2026-10-14",
       "summary": "Arrêtée en avril 2020, Marwa Arafa est détenue arbitrairement depuis six ans dans les geôles égyptiennes. Aujourd'hui, elle risque l'emprisonnement à vie.",
-      "signatures": 54235
+      "signatures": 54264
     },
     {
       "id": "oxfam-france:impots-injustes-le-proces",
@@ -341,7 +368,7 @@
       "url": "https://www.amnesty.fr/petitions/iran-justice-pour-victimes-crimes-contre-humanite/",
       "date": "2026-09-16",
       "summary": "Face aux crimes contre l’humanité commis par les autorités iraniennes, appelez la communauté internationale à agir !",
-      "signatures": 6846,
+      "signatures": 6850,
       "themes": [
         "droits-humains",
         "droits-des-femmes"
@@ -367,7 +394,7 @@
       "url": "https://www.30millionsdamis.fr/petition/pour-linterdiction-ferme-et-definitive-des-salons-du-chiot-et-du-chaton/",
       "date": "2026-09-14",
       "summary": "",
-      "signatures": 40314
+      "signatures": 40317
     },
     {
       "id": "l214:enquetes-2026-abattoir-perpignan",
@@ -421,7 +448,7 @@
       "url": "https://petitions.bloomassociation.org/fr/loi-urgence-climatique",
       "date": "2026-06-27",
       "summary": "Combien de morts encore avant que le gouvernement n’adopte une loi d’urgence nous protégeant de l'hécatombe climatique? Signez cette pétition cruciale",
-      "signatures": 185048,
+      "signatures": 185049,
       "scope": "France",
       "themes": [
         "climat-energie"
@@ -434,7 +461,7 @@
       "url": "https://www.amnesty.fr/petitions/mouvements-anti-genrprotection-associations-feministes-lgbti-france/",
       "date": "2026-06-10",
       "summary": "Parce que les associations féministes et LGBTI+ défendent nos droits les plus fondamentaux, elles sont menacées, harcelées, attaquées. Agissez à nos côté pour exiger leur protection !",
-      "signatures": 54377,
+      "signatures": 54381,
       "themes": [
         "droits-des-femmes",
         "lgbtqi",
@@ -586,7 +613,7 @@
       "url": "https://petitions.bloomassociation.org/fr/ingerence-americaine-europe",
       "date": "2026-02-05",
       "summary": "L’heure est grave. La droite européenne s’est alliée à l’extrême droite et à l’administration Trump pour démanteler les lois qui protègent nos droits, notre santé, notre économie, nos démocraties et le climat. La droite a trahi les…",
-      "signatures": 32624,
+      "signatures": 32625,
       "scope": "Europe",
       "themes": [
         "democratie"
@@ -599,7 +626,7 @@
       "url": "https://petitions.bloomassociation.org/fr/quotas-peche-francaise",
       "date": "2026-02-04",
       "summary": "Dans la pêche, les plus gros navires, qui ne représentent que 3% de la flotte française accaparent… 50% de tous les poissons capturés chaque année ! Une poignée d’industriels confisquent la ressource, détruisent l’océan et les emplois…",
-      "signatures": 8880,
+      "signatures": 8882,
       "scope": "France",
       "themes": [
         "oceans-peche",
@@ -645,7 +672,7 @@
       "url": "https://petitions.bloomassociation.org/fr/danger-omnibus",
       "date": "2025-11-21",
       "summary": "Pendant que les dirigeants du monde actaient la démolition de notre avenir climatique à la COP30 au Brésil, les lobbies pétroliers et les multinationales passaient à l’attaque en Europe. Ursula von der Leyen a offert sur un plateau la tête…",
-      "signatures": 22507,
+      "signatures": 22509,
       "scope": "Europe",
       "themes": [
         "climat-energie",
@@ -672,7 +699,7 @@
       "url": "https://www.30millionsdamis.fr/petition/47-mettre-fin-au-trafic-despeces-sauvages/",
       "date": "2025-11-12",
       "summary": "",
-      "signatures": 5044
+      "signatures": 5045
     },
     {
       "id": "trente-millions:39-pour-instaurer-un-permis-de-detention-dun-animal-de-compagnie",
@@ -699,7 +726,7 @@
       "url": "https://www.amnesty.fr/petitions/exigez-titres-sejour-stables-travailleurs-etrangers/",
       "date": "2025-11-03",
       "summary": "Une réforme du système des carte de séjours est possible ! Nous demandons des titres de séjour stables, de 4 ans minimum. Une mesure simple et efficace, bénéfique pour les personnes concernées, bénéfique pour les employeurs, bénéfique pour…",
-      "signatures": 134593,
+      "signatures": 134604,
       "themes": [
         "droits-humains",
         "social-travail"
@@ -713,7 +740,7 @@
       "url": "https://www.30millionsdamis.fr/petition/35-pour-la-reconnaissance-de-la-personnalite-juridique-de-lanimal/",
       "date": "2025-10-23",
       "summary": "",
-      "signatures": 276007,
+      "signatures": 276012,
       "themes": [
         "animaux",
         "droits-humains"
@@ -797,7 +824,7 @@
       "url": "https://www.amnesty.fr/petitions/genocide-gaza-france-fin-impunite-israel/",
       "date": "2025-06-13",
       "summary": "Un génocide a lieu en direct sur nos écrans. Sous le regard de nos dirigeants qui laissent l’horreur et l’impunité prendre le pas sur notre humanité. La France commence à sortir du silence, qu’elle passe aux actes ! Gaza n’a plus le temps…",
-      "signatures": 163044,
+      "signatures": 163050,
       "scope": "France"
     },
     {
@@ -816,7 +843,7 @@
       "url": "https://petitions.bloomassociation.org/fr/non-proliferation",
       "date": "2025-05-15",
       "summary": "Aujourd’hui, démarrer un nouveau projet d’énergies fossiles, c’est condamner la biosphère et l’humanité à une destruction irréversible. Sortir des énergies fossiles, de façon juste et équitable, st un impératif collectif vital. Demandons…",
-      "signatures": 5442,
+      "signatures": 5443,
       "scope": "International",
       "themes": [
         "climat-energie"
@@ -861,7 +888,7 @@
       "url": "https://petitions.bloomassociation.org/fr/fossilfuelsubsidies",
       "date": "2025-02-04",
       "summary": "Nous appelons les États membres de l'Union européenne à mettre fin aux subventions aux énergies fossiles dans l'UE. La combustion des énergies fossiles est la principale cause du réchauffement climatique. Alors qu'ils le savent depuis des…",
-      "signatures": 10030,
+      "signatures": 10031,
       "scope": "Europe",
       "themes": [
         "climat-energie"
@@ -883,7 +910,7 @@
       "url": "https://petitions.bloomassociation.org/fr/mercure",
       "date": "2024-10-29",
       "summary": "Le thon est un des poissons les plus contaminés au mercure. Or, les normes sur le mercure aujourd’hui en vigueur sont de véritables permis de contaminer : elles protègent les ventes de thon au détriment de la santé publique. Demandez aux…",
-      "signatures": 64042,
+      "signatures": 64044,
       "scope": "France",
       "themes": [
         "consommation-sante",
@@ -897,7 +924,7 @@
       "url": "https://petitions.bloomassociation.org/fr/letter-vonderleyen",
       "date": "2024-10-16",
       "summary": "Nous vous appelons à mettre fin aux bulldozers de l’océan. Nous vous demandons d’imposer l’abandon de la pêche industrielle et la fin des subventions néfastes qui soutiennent et encouragent la destruction de l’océan. De veiller à ce que…",
-      "signatures": 33577,
+      "signatures": 33579,
       "scope": "Europe",
       "themes": [
         "oceans-peche"
@@ -928,7 +955,7 @@
       "url": "https://petitions.bloomassociation.org/fr/protection-houat",
       "date": "2024-03-18",
       "summary": "Aidez-nous à préserver les écosystèmes marins fabuleux de Bretagne et ce qu’il reste de pêche artisanale en France en signant notre pétition adressée au préfet de la région Bretagne pour qu’il fasse interdire le chalutage autour des îles…",
-      "signatures": 8403,
+      "signatures": 8404,
       "scope": "France",
       "themes": [
         "oceans-peche",
@@ -956,7 +983,7 @@
       "url": "https://petitions.bloomassociation.org/fr/carrefour",
       "date": "2023-11-08",
       "summary": "Travail forcé, violences physiques et verbales, privations de liberté, méthodes de pêche destructrices, carnage d’animaux marins, de requins, de raies, de tortues et de récifs coralliens : voilà ce que cachent les boîtes de thon vendues…",
-      "signatures": 49097,
+      "signatures": 49098,
       "scope": "France",
       "themes": [
         "consommation-sante",
@@ -970,7 +997,7 @@
       "url": "https://petitions.bloomassociation.org/fr/stop-mega-trawlers",
       "date": "2023-03-13",
       "summary": "Saviez-vous que 1% de la flotte de pêche européenne capture la moitié des poissons en Europe ? Ces navires-usines peuvent mesurer jusqu’à 144 mètres de long et capturer 400 000 kilos de poissons par jour ! C’est autant que 1000 navires de…",
-      "signatures": 97819,
+      "signatures": 97823,
       "themes": [
         "oceans-peche"
       ],
@@ -983,7 +1010,7 @@
       "url": "https://www.amnesty.fr/petitions/pour-un-controle-des-armes-a-letalite-reduite-en-manifestation/",
       "date": "2023-03-13",
       "summary": "Gaz lacrymogène, balles en caoutchouc, gaz poivre, matraques... Parce que ces armes dites à létalité réduite tuent et sont utilisées pour réprimer des manifestations pacifiques, un cadre doit exister pour encadrer leur commerce !",
-      "signatures": 173160,
+      "signatures": 173182,
       "scope": "International"
     },
     {
@@ -993,7 +1020,7 @@
       "url": "https://petitions.bloomassociation.org/fr/ocean-total-destruction",
       "date": "2022-10-17",
       "summary": "INEDIT : TotalEnergies lance une nouvelle bombe climatique. La major pétrolière irresponsable veut exploiter deux immenses champs gaziers en Afrique du Sud dans des eaux d'une richesse marine spectaculaire, fréquentées par des milliers de…",
-      "signatures": 109548,
+      "signatures": 109549,
       "scope": "International",
       "themes": [
         "oceans-peche",
@@ -1007,7 +1034,7 @@
       "url": "https://petitions.bloomassociation.org/fr/interdiction-senne",
       "date": "2022-09-14",
       "summary": "La senne démersale est une technique de pêche dévastatrice, fruit de l’hyper-efficacité technologique des industriels néerlandais de la pêche. Cinq senneurs ratissent en une seule journée une surface équivalente à celle de Paris. Demandez…",
-      "signatures": 68485,
+      "signatures": 68486,
       "themes": [
         "oceans-peche"
       ]
@@ -1046,7 +1073,7 @@
       "url": "https://www.30millionsdamis.fr/petition/33-pour-labolition-de-la-chasse-a-courre/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 263399
+      "signatures": 263400
     },
     {
       "id": "trente-millions:41-interdisons-la-venerie-sous-terre",
@@ -1064,7 +1091,7 @@
       "url": "https://www.30millionsdamis.fr/petition/27-pour-une-interdiction-definitive-de-lexperimentation-animale/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 327276
+      "signatures": 327277
     },
     {
       "id": "trente-millions:26-contre-labattage-sans-etourdissement-des-animaux-de-ferme",
@@ -1100,7 +1127,7 @@
       "url": "https://www.30millionsdamis.fr/petition/21-contre-le-plumage-des-oies-vivantes/",
       "date": "2022-07-06",
       "summary": "",
-      "signatures": 168064
+      "signatures": 168065
     },
     {
       "id": "trente-millions:18-sauvons-les-galgos",
@@ -1118,7 +1145,7 @@
       "url": "https://petitions.bloomassociation.org/fr/protect-mpa",
       "date": "2022-04-22",
       "summary": "Les aires marines dites « protégées » ne le sont pas du tout. Il est parfaitement possible d’y extraire des ressources ou d’y pêcher avec des engins tractés qui raclent les fonds marins. Demandez au président de la république d'interdire…",
-      "signatures": 311220,
+      "signatures": 311224,
       "themes": [
         "oceans-peche"
       ],
@@ -1258,7 +1285,7 @@
       "url": "https://seashepherd.fr/petitions/petition/13",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 2181,
+      "signatures": 2199,
       "dateUnknown": true
     },
     {
@@ -1268,7 +1295,7 @@
       "url": "https://seashepherd.fr/petitions/petition/11",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 15848,
+      "signatures": 15849,
       "dateUnknown": true
     },
     {
@@ -1278,7 +1305,7 @@
       "url": "https://seashepherd.fr/petitions/petition/4",
       "date": "1970-01-01",
       "summary": "",
-      "signatures": 201792,
+      "signatures": 201794,
       "dateUnknown": true
     },
     {
