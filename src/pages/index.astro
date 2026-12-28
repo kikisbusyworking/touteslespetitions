@@ -33,6 +33,20 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
 
     <div class="content">
       <aside class="evt" id="evt" hidden data-events={JSON.stringify(events)}><div><b id="evt-t"></b><span id="evt-d"></span></div><a class="btn" id="evt-a" href="/">Voir les pétitions</a></aside>
+      <form class="filters" id="filters" onsubmit="return false">
+        <div class="row">
+          <MultiFilter id="theme" all="Thèmes" plural="thèmes" options={themes.map((x) => ({ value: x.slug, label: x.name, color: x.color }))} />
+          <MultiFilter id="source" all="Associations" plural="associations" options={sources.map((o) => ({ value: o.id, label: o.name }))} />
+          <select id="sort" aria-label="Tri">
+            <option value="date">Plus récentes</option>
+            <option value="sig">Plus signées</option>
+          </select>
+          <MultiFilter id="scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
+        </div>
+        <div class="cbar">
+          <p class="count" id="count" aria-live="polite"></p>
+        </div>
+      </form>
       <div id="featured">
         {rails.map((r) => (
           <section class="rank" aria-labelledby={`rail-${r.id}`}>
@@ -54,20 +68,6 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
       </div>
 
       <h2 class="all-t">Toutes les pétitions</h2>
-      <form class="filters" id="filters" onsubmit="return false">
-        <div class="row">
-          <MultiFilter id="theme" all="Thèmes" plural="thèmes" options={themes.map((x) => ({ value: x.slug, label: x.name, color: x.color }))} />
-          <MultiFilter id="source" all="Associations" plural="associations" options={sources.map((o) => ({ value: o.id, label: o.name }))} />
-          <select id="sort" aria-label="Tri">
-            <option value="date">Plus récentes</option>
-            <option value="sig">Plus signées</option>
-          </select>
-          <MultiFilter id="scope" all="Portée" plural="portées" options={scopes.map((s) => ({ value: s, label: s }))} />
-        </div>
-        <div class="cbar">
-          <p class="count" id="count" aria-live="polite"></p>
-        </div>
-      </form>
 
   <ul class="list" id="list">
     {petitions.map((p) => <PetitionCard p={p} />)}
@@ -104,7 +104,7 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
     .rmeta { margin-top:6px; font-size:.82rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:4px 6px; align-items:center; }
     .rv { text-align:right; flex:none; }
     .rv strong { display:block; font-family:var(--display); font-size:1.1rem; }
-    .rv span { font-size:.75rem; color:var(--muted); }
+    .rv span { display:block; font-size:.75rem; color:var(--muted); }
     .rv .sbtn { display:inline-block; margin-top:8px; padding:7px 16px; font-size:.9rem; color:#fff; }
     @media (min-width:760px) { .rtitle { font-size:1.25rem; } .rv strong { font-size:1.35rem; } .num { font-size:1.8rem; width:44px; } }
     .cbar .count { margin:0 0 8px; }
@@ -163,7 +163,8 @@ const updated = new Date(generatedAt).toLocaleDateString("fr-FR", { day: "numeri
       $("count").textContent = (vis < shown.length ? vis + " sur " : "") + shown.length + (shown.length > 1 ? " pétitions" : " pétition");
       $("more-w").hidden = vis >= shown.length;
       $("empty").hidden = shown.length > 0;
-      $("featured").hidden = !!(q || th.length || sc.length || so.length);
+      $("featured").hidden = !!(q || th.length || sc.length || so.length || sort !== "date");
+      $("count").hidden = !$("featured").hidden;
     }
     ["q", "theme", "scope", "source", "sort"].forEach((id) => $(id).addEventListener("input", () => { limit = +$("size").value; apply(); }));
     $("size").addEventListener("input", () => { limit = +$("size").value; apply(); });
