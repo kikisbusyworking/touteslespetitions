@@ -1,8 +1,10 @@
 ---
 import Base from "../../layouts/Base.astro";
 const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", url: "/guides/petition-assemblee-nationale/" }, { name: "Pétition à l’Assemblée nationale", url: "/guides/petition-assemblee-nationale/" }];
+import { faqLd } from "../../lib/faqld.js";
+const faq = [["Une pétition à l’Assemblée nationale oblige-t-elle les députés à agir ?", "Non, une pétition n’a pas de valeur juridique contraignante. À 100 000 signatures, elle est mise en ligne sur le site de l’Assemblée. À 500 000 signatures issues d’au moins 30 départements, la Conférence des présidents peut décider d’organiser un débat."], ["Faut-il s’identifier pour signer sur la plateforme de l’Assemblée ?", "Oui, la plateforme demande de passer par FranceConnect."], ["Quel seuil faut-il atteindre au Sénat ?", "100 000 signatures, à recueillir dans un délai de six mois."]];
 ---
-<Base title="Pétition à l’Assemblée nationale : seuils et procédure" description="Qui peut déposer une pétition à l’Assemblée nationale, que se passe-t-il à 100 000 et 500 000 signatures, et en quoi le Sénat diffère. Guide à jour, sources officielles." crumbs={crumbs}>
+<Base jsonld={[faqLd(faq)]} title="Pétition à l’Assemblée nationale : seuils et procédure" description="Qui peut déposer une pétition à l’Assemblée nationale, que se passe-t-il à 100 000 et 500 000 signatures, et en quoi le Sénat diffère. Guide à jour, sources officielles." crumbs={crumbs}>
   <article class="prose">
     <h1>Pétition à l’Assemblée nationale : seuils et procédure</h1>
     <p>Chacun peut adresser une pétition au président de l’Assemblée nationale via sa plateforme officielle. Mais que se passe-t-il ensuite, et à partir de combien de signatures ? Voici les règles, d’après la synthèse de Vie-publique.fr (mise à jour le 8 avril 2026).</p>
@@ -42,6 +44,9 @@ const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", u
     <p>À signer en ce moment : les pétitions <a href="/themes/democratie/">démocratie</a>, <a href="/themes/consommation-sante/">consommation et santé</a> ou <a href="/themes/animaux/">animaux</a> incluent plusieurs pétitions très signées de la plateforme de l’Assemblée.</p>
 
     <p>Avant de signer, lisez aussi : <a href="/guides/signer-une-petition-donnees-personnelles/">que deviennent vos données ?</a></p>
+
+    <h2>Questions fréquentes</h2>
+    {faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
 
     <p class="src">Sources : <a href="https://www.vie-publique.fr/questions-reponses/288941-le-droit-de-petition-en-huit-questions" rel="noopener">Vie-publique.fr, « Le droit de pétition en huit questions »</a> ; <a href="https://petitions.assemblee-nationale.fr/" rel="noopener">plateforme des pétitions de l’Assemblée nationale</a>.</p>
   </article>

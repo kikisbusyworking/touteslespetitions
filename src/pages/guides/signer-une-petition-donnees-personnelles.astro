@@ -1,8 +1,10 @@
 ---
 import Base from "../../layouts/Base.astro";
 const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", url: "/guides/petition-assemblee-nationale/" }, { name: "Signer une pétition et données personnelles", url: "/guides/signer-une-petition-donnees-personnelles/" }];
+import { faqLd } from "../../lib/faqld.js";
+const faq = [["Le site Toutes les pétitions reçoit-il ma signature ?", "Non. Vous signez sur le site de l’organisation qui porte la pétition, qui est seule à recevoir vos données."], ["Signer une pétition m’expose-t-il à être recontacté ?", "Pas automatiquement : selon la CNIL, les signataires ne deviennent pas d’office des contacts réguliers, et leurs données ne doivent servir qu’à l’objet de la pétition."], ["Comment faire supprimer mes données après une signature ?", "Écrivez à l’organisation qui porte la pétition pour exercer vos droits. Elle doit vous répondre dans un délai d’un mois."]];
 ---
-<Base title="Signer une pétition : que deviennent vos données ?" description="Quand vous signez une pétition en ligne, qui reçoit vos données ? Ce que recommande la CNIL, quels droits vous avez et comment vous protéger." crumbs={crumbs}>
+<Base jsonld={[faqLd(faq)]} title="Signer une pétition : que deviennent vos données ?" description="Quand vous signez une pétition en ligne, qui reçoit vos données ? Ce que recommande la CNIL, quels droits vous avez et comment vous protéger." crumbs={crumbs}>
   <article class="prose">
     <h1>Signer une pétition : que deviennent vos données ?</h1>
     <p>Signer une pétition en ligne demande presque toujours un nom et une adresse e-mail. Ces informations vont à l’organisation qui héberge la pétition, pas à nous. Voici ce qu’il faut savoir avant de signer, d’après les recommandations de la CNIL.</p>
@@ -31,6 +33,9 @@ const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", u
     <p>Nous ajoutons des pétitions selon des critères publics, expliqués dans la <a href="/methodologie/">méthodologie</a>. Les pétitions des institutions suivent des règles particulières : voir le guide <a href="/guides/petition-assemblee-nationale/">pétition à l’Assemblée nationale</a>.</p>
 
     <p>Pour juger une pétition avant de signer : <a href="/guides/reconnaitre-une-petition-serieuse/">comment reconnaître une pétition sérieuse ?</a></p>
+
+    <h2>Questions fréquentes</h2>
+    {faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
 
     <p class="src">Sources : <a href="https://www.cnil.fr/fr/les-fichiers-qui-ne-peuvent-pas-etre-utilises-pour-la-communication-politique" rel="noopener">CNIL, « Les fichiers qui ne peuvent pas être utilisés pour la communication politique »</a> ; <a href="https://www.cnil.fr/fr/elections-et-prospection-politique-vos-droits-sur-vos-donnees-personnelles" rel="noopener">CNIL, « Élections et prospection politique : vos droits sur vos données personnelles »</a> ; <a href="https://www.vie-publique.fr/questions-reponses/288941-le-droit-de-petition-en-huit-questions" rel="noopener">Vie-publique.fr, « Le droit de pétition en huit questions »</a>.</p>
   </article>

@@ -1,8 +1,10 @@
 ---
 import Base from "../../layouts/Base.astro";
 const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", url: "/guides/petition-assemblee-nationale/" }, { name: "Pétition ou initiative citoyenne européenne", url: "/guides/petition-ou-initiative-citoyenne-europeenne/" }];
+import { faqLd } from "../../lib/faqld.js";
+const faq = [["Combien de signatures faut-il pour une initiative citoyenne européenne ?", "Un million de signatures, venant de citoyens d’au moins sept États membres de l’Union européenne."], ["Une initiative citoyenne européenne oblige-t-elle l’Union à légiférer ?", "Non. La Commission européenne doit l’examiner et y répondre, mais elle n’est pas tenue de proposer une loi."]];
 ---
-<Base title="Pétition ou initiative citoyenne européenne : quelle différence ?" description="Une pétition classique et une initiative citoyenne européenne (ICE) n’ont pas la même portée. Seuils, délais, suites possibles : le guide pour comprendre." crumbs={crumbs}>
+<Base jsonld={[faqLd(faq)]} title="Pétition ou initiative citoyenne européenne : quelle différence ?" description="Une pétition classique et une initiative citoyenne européenne (ICE) n’ont pas la même portée. Seuils, délais, suites possibles : le guide pour comprendre." crumbs={crumbs}>
   <article class="prose">
     <h1>Pétition ou initiative citoyenne européenne : quelle différence ?</h1>
     <p>Une pétition en ligne exprime un soutien. Une initiative citoyenne européenne (ICE) suit une procédure encadrée par l’Union européenne, avec des seuils et des délais précis. Voici ce qui les distingue, d’après la page officielle de l’ICE.</p>
@@ -28,6 +30,9 @@ const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", u
     <p>Les pétitions européennes et internationales sont rassemblées sur les pages <a href="/themes/droits-humains/">droits humains</a> et <a href="/themes/climat-energie/">climat et énergie</a>.</p>
 
     <p>Avant de signer, lisez aussi : <a href="/guides/signer-une-petition-donnees-personnelles/">que deviennent vos données ?</a></p>
+
+    <h2>Questions fréquentes</h2>
+    {faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
 
     <p class="src">Sources : <a href="https://citizens-initiative.europa.eu/how-it-works_fr" rel="noopener">Initiative citoyenne européenne, « Comment ça marche »</a>.</p>
   </article>

@@ -1,8 +1,10 @@
 ---
 import Base from "../../layouts/Base.astro";
 const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", url: "/guides/petition-assemblee-nationale/" }, { name: "Reconnaître une pétition sérieuse", url: "/guides/reconnaitre-une-petition-serieuse/" }];
+import { faqLd } from "../../lib/faqld.js";
+const faq = [["Une pétition en ligne a-t-elle une valeur légale ?", "Non, une pétition n’a pas de valeur juridique contraignante : elle montre un soutien, mais n’oblige personne à agir."], ["Que signifie le label du CESE pour une plateforme de pétitions ?", "Le CESE l’attribue pour un an aux plateformes qui respectent ses critères : gratuite, ouverte à tous, neutre, en français, avec une charte des contenus. Il ne garantit pas que chaque signature a été vérifiée une par une."], ["À partir de combien de signatures le CESE examine-t-il une pétition ?", "À 150 000 signatures recueillies en un an sur sa plateforme. Le Bureau du CESE se prononce alors sur la recevabilité dans un délai d’un mois."]];
 ---
-<Base title="Comment reconnaître une pétition sérieuse ?" description="Qui la porte, à qui s’adresse-t-elle, que demande-t-elle ? Les points à vérifier avant de signer une pétition en ligne, et ce que dit le label du CESE." crumbs={crumbs}>
+<Base jsonld={[faqLd(faq)]} title="Comment reconnaître une pétition sérieuse ?" description="Qui la porte, à qui s’adresse-t-elle, que demande-t-elle ? Les points à vérifier avant de signer une pétition en ligne, et ce que dit le label du CESE." crumbs={crumbs}>
   <article class="prose">
     <h1>Comment reconnaître une pétition sérieuse ?</h1>
     <p>N’importe qui peut lancer une pétition en ligne, gratuitement et en quelques minutes. Toutes ne se valent donc pas. Voici les points à vérifier avant de signer.</p>
@@ -29,6 +31,9 @@ const crumbs = [{ name: "Toutes les pétitions", url: "/" }, { name: "Guides", u
 
     <h2>Comment nous choisissons les pétitions</h2>
     <p>Nous ne listons pas toutes les pétitions qui existent. Nous retenons celles d’organisations dont nous avons vérifié la nature, et quelques pétitions individuelles très signées, choisies une à une. Les critères sont détaillés dans la <a href="/methodologie/">méthodologie</a>. Pour savoir pourquoi signer, lisez <a href="/pourquoi-signer/">pourquoi signer</a>.</p>
+
+    <h2>Questions fréquentes</h2>
+    {faq.map(([q, a]) => <><h3>{q}</h3><p>{a}</p></>)}
 
     <p class="src">Sources : <a href="https://www.vie-publique.fr/questions-reponses/288941-le-droit-de-petition-en-huit-questions" rel="noopener">Vie-publique.fr, « Le droit de pétition en huit questions »</a> ; <a href="https://lecese.fr/print/pdf/node/707" rel="noopener">CESE, « Les plateformes labellisées »</a> ; <a href="https://www.lecese.fr/petitions-citoyennes/petitions-mode-demploi" rel="noopener">CESE, « Pétitions : mode d’emploi »</a> ; <a href="https://lecese.fr/print/pdf/node/708" rel="noopener">CESE, « Critères de labellisation des plateformes de pétitions »</a>.</p>
   </article>

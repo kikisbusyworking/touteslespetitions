@@ -1,0 +1,29 @@
+# Toutes les pétitions
+
+> Site français qui rassemble, au même endroit, les pétitions lancées par des associations et des organisations, classées par thème. Le site ne récolte aucune signature : chaque pétition renvoie vers la page de l'organisation qui la porte. Les nombres de signatures sont ceux du dernier relevé sur la page d'origine. Édité par un particulier, sans but lucratif à ce jour.
+
+## Pages principales
+- [Accueil : toutes les pétitions](https://touteslespetitions.fr/): recherche, filtres par thème, association et portée, tri par date ou nombre de signatures
+- [Questions fréquentes](https://touteslespetitions.fr/faq/)
+- [Pourquoi signer une pétition](https://touteslespetitions.fr/pourquoi-signer/)
+- [Méthodologie : comment les pétitions sont choisies](https://touteslespetitions.fr/methodologie/)
+
+## Thèmes
+- [Climat et énergie](https://touteslespetitions.fr/themes/climat-energie/)
+- [Océans et pêche](https://touteslespetitions.fr/themes/oceans-peche/)
+- [Démocratie](https://touteslespetitions.fr/themes/democratie/)
+- [Consommation et santé](https://touteslespetitions.fr/themes/consommation-sante/)
+- [Social et travail](https://touteslespetitions.fr/themes/social-travail/)
+- [Animaux](https://touteslespetitions.fr/themes/animaux/)
+- [Droits des femmes](https://touteslespetitions.fr/themes/droits-des-femmes/)
+- [LGBTQI+](https://touteslespetitions.fr/themes/lgbtqi/)
+- [Droits humains](https://touteslespetitions.fr/themes/droits-humains/)
+
+## Guides
+- [Pétition à l'Assemblée nationale et au Sénat](https://touteslespetitions.fr/guides/petition-assemblee-nationale/)
+- [Pétition ou initiative citoyenne européenne](https://touteslespetitions.fr/guides/petition-ou-initiative-citoyenne-europeenne/)
+- [Signer une pétition : que deviennent vos données ?](https://touteslespetitions.fr/guides/signer-une-petition-donnees-personnelles/)
+- [Comment reconnaître une pétition sérieuse ?](https://touteslespetitions.fr/guides/reconnaitre-une-petition-serieuse/)
+
+## Plan du site
+- [Sitemap XML](https://touteslespetitions.fr/sitemap-index.xml)
