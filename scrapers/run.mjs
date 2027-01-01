@@ -16,6 +16,7 @@ for (const org of orgs.filter((o) => o.scraper)) {
   try {
     const { scrape } = await import(`./${org.scraper}.mjs`);
     const items = await scrape();
+    if (!items.length && previous.petitions.some((p) => p.org === org.id)) throw new Error("aucune pétition trouvée (le site a peut-être changé)");
     all.push(...items);
     status[org.id] = { ok: true, count: items.length, at: new Date().toISOString() };
     ok++;

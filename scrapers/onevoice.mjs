@@ -1,20 +1,32 @@
-// One Voice : pétitions listées sur la page « Pétitions » ; dates lues dans le flux RSS.
+// One Voice : page « Signer une pétition » (première page de la liste) sur agir.one-voice.fr.
 import { get, stripHtml } from "./lib.mjs";
+const BASE = "https://agir.one-voice.fr";
+// Deux fiches affichent un titre générique dans la liste : on garde leur vrai titre.
+const TITRES = {
+  "stop-a-lutilisation-des-primates-dans-les-laboratoires-francais": "Stop à l’utilisation des primates dans les laboratoires français",
+  "pour-la-fermeture-de-lelevage-qui-fournit-le-cice-en-cochons-pour-lexperimentation": "Pour la fermeture de l’élevage qui fournit le CICE en cochons pour l’expérimentation",
+};
 export async function scrape() {
-  const dates = {}, titles = {};
-  for (let p = 1; p <= 3; p++) {
-    let xml;
-    try { xml = await get(`https://one-voice.fr/petition/feed/?paged=${p}`); } catch { break; }
-    const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)];
-    if (!items.length) break;
-    for (const [, b] of items) {
-      const url = ((b.match(/<link>([^<]+)<\/link>/) || [])[1] || "").trim();
-      const d = (b.match(/<pubDate>([^<]+)<\/pubDate>/) || [])[1];
-      titles[url] = stripHtml((b.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || "");
-      if (d) dates[url] = new Date(d).toISOString().slice(0, 10);
-    }
+  const html = await get(`${BASE}/fr/petition.html`);
+  const cards = [...html.matchAll(/<article class='petition-index__card'>([\s\S]*?)<\/article>/g)].map((m) => m[1]);
+  const items = [];
+  for (const b of cards) {
+    const href = (b.match(/href="(\/fr\/petition\/[a-z0-9-]+)\.html"/) || [])[1];
+    const slug = href ? href.split("/").pop() : "";
+    const title = TITRES[slug] || stripHtml((b.match(/<h3>([\s\S]*?)<\/h3>/) || [])[1] || "");
+    if (!href || !title) continue;
+    const sig = (b.match(/petition-index__signatures'>([\d\s  ]+)\s*signatures?/) || [])[1];
+    const d = (b.match(/petition-index__date'>(\d{2})\/(\d{2})\/(\d{4})</) || []).slice(1);
+    const sub = stripHtml((b.match(/petition-index__subtitle'>([\s\S]*?)<\/p>/) || [])[1] || "");
+    items.push({
+      id: `one-voice:${href.split("/").pop()}`,
+      org: "one-voice",
+      title,
+      url: `${BASE}${href}.html`,
+      date: d.length === 3 ? `${d[2]}-${d[1]}-${d[0]}` : null,
+      summary: sub || title,
+      signatures: sig ? Number(sig.replace(/\D/g, "")) : null,
+    });
   }
-  const html = await get("https://one-voice.fr/petition/");
-  const urls = [...new Set([...html.matchAll(/href="(https:\/\/one-voice\.fr\/petition\/[a-z0-9-]+\/)"/g)].map((m) => m[1]))].filter((u) => titles[u]);
-  return urls.map((url) => ({ id: `one-voice:${url.split("/").filter(Boolean).pop()}`, org: "one-voice", title: titles[url], url, date: dates[url] || null, summary: titles[url], signatures: null }));
+  return items;
 }
